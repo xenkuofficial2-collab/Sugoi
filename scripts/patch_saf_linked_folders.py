@@ -25,6 +25,36 @@ if permission not in xml:
     xml = xml.replace(marker, marker + "\n    " + permission, 1)
     manifest.write_text(xml, encoding="utf-8")
 
+# Request the Android 11+ special access from the app's first activity launch.
+activity = ROOT / "smali" / "com" / "zky" / "zscripter" / "MainActivity.smali"
+if not activity.is_file():
+    raise SystemExit("Expected MainActivity.smali for startup permission request")
+activity_source = activity.read_text(encoding="utf-8")
+activity_anchor = "    invoke-super {p0, p1}, Lhd0;->onCreate(Landroid/os/Bundle;)V\n"
+activity_patch = activity_anchor + """
+    # Android 11+: open this app's All files access settings if permission is missing.
+    sget v7, Landroid/os/Build$VERSION;->SDK_INT:I
+    const/16 v8, 0x1e
+    if-lt v7, v8, :sugoi_permission_check_done
+    invoke-static {}, Landroid/os/Environment;->isExternalStorageManager()Z
+    move-result v7
+    if-nez v7, :sugoi_permission_check_done
+    new-instance v7, Landroid/content/Intent;
+    const-string v8, "android.settings.MANAGE_APP_ALL_FILES_ACCESS_PERMISSION"
+    invoke-direct {v7, v8}, Landroid/content/Intent;-><init>(Ljava/lang/String;)V
+    const-string v8, "package"
+    invoke-virtual {p0}, Landroid/app/Activity;->getPackageName()Ljava/lang/String;
+    move-result-object v0
+    invoke-static {v8, v0, v0}, Landroid/net/Uri;->fromParts(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Landroid/net/Uri;
+    move-result-object v0
+    invoke-virtual {v7, v0}, Landroid/content/Intent;->setData(Landroid/net/Uri;)Landroid/content/Intent;
+    invoke-virtual {p0, v7}, Landroid/app/Activity;->startActivity(Landroid/content/Intent;)V
+    :sugoi_permission_check_done
+"""
+if activity_source.count(activity_anchor) != 1:
+    raise SystemExit("Expected exactly one MainActivity.onCreate insertion point")
+activity.write_text(activity_source.replace(activity_anchor, activity_patch, 1), encoding="utf-8")
+
 source = smali.read_text(encoding="utf-8")
 
 # Resolve the SAF tree to a real local path before the staging folder is copied.
@@ -35,11 +65,12 @@ old_target = """    invoke-static {v9, v1}, Lhj0;->D(Ljava/io/File;Ljava/lang/St
 new_target = old_target + """
     # If this is a local external-storage SAF tree and the user has granted
     # all-files access, use its real path instead of the private staging path.
-    move-object v0, v14
-    check-cast v0, Landroid/content/Context;
+    # Do not overwrite v0: it still holds the gx3 storage manager used below.
+    move-object/from16 v36, v14
+    check-cast v36, Landroid/content/Context;
     move-object/from16 v1, v20
     check-cast v1, Landroid/net/Uri;
-    invoke-static {v0, v1}, Lcom/zky/zscripter/storage/SafDirectPath;->resolve(Landroid/content/Context;Landroid/net/Uri;)Ljava/io/File;
+    invoke-static {v36, v1}, Lcom/zky/zscripter/storage/SafDirectPath;->resolve(Landroid/content/Context;Landroid/net/Uri;)Ljava/io/File;
     move-result-object v37
     if-eqz v37, :saf_direct_target_ready
     move-object/from16 v12, v37
