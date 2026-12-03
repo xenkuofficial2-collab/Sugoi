@@ -1,0 +1,106 @@
+name: Build Sugoi APK
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+      - work/storage-access-and-apk-build
+    paths:
+      - "app/**"
+      - ".github/workflows/build-apk.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Repack, align, sign and inspect APK
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Validate extracted APK contents
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -s app/AndroidManifest.xml || { echo "::error::app/AndroidManifest.xml is missing"; exit 1; }
+          test -s app/classes.dex || { echo "::error::app/classes.dex is missing"; exit 1; }
+          test -s app/resources.arsc || { echo "::error::app/resources.arsc is missing"; exit 1; }
+          echo "APK payload files found."
+          du -sh app
+
+      - name: Install Android build tools
+        uses: android-actions/setup-android@v3
+
+      - name: Install zipalign and apksigner
+        shell: bash
+        run: sdkmanager "build-tools;35.0.0"
+
+      - name: Reconstruct unsigned APK from extracted archive
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd app
+          zip -X -r ../Sugoi-unsigned.apk . \
+            -x 'META-INF/*.RSA' 'META-INF/*.DSA' 'META-INF/*.EC' 'META-INF/*.SF' 'META-INF/MANIFEST.MF'
+          cd ..
+          test -s Sugoi-unsigned.apk
+          unzip -t Sugoi-unsigned.apk
+
+      - name: Align APK
+        shell: bash
+        run: |
+          set -euo pipefail
+          "$ANDROID_HOME/build-tools/35.0.0/zipalign" -f -p 4 Sugoi-unsigned.apk Sugoi-aligned.apk
+
+      - name: Create CI signing key
+        shell: bash
+        run: |
+          set -euo pipefail
+          keytool -genkeypair -v \
+            -keystore "$RUNNER_TEMP/sugoi-ci.keystore" \
+            -storepass android -keypass android \
+            -alias sugoi-ci -keyalg RSA -keysize 2048 -validity 10000 \
+            -dname "CN=Sugoi CI, OU=Development, O=Sugoi, C=US"
+
+      - name: Sign APK
+        shell: bash
+        run: |
+          set -euo pipefail
+          "$ANDROID_HOME/build-tools/35.0.0/apksigner" sign \
+            --ks "$RUNNER_TEMP/sugoi-ci.keystore" \
+            --ks-pass pass:android --key-pass pass:android \
+            --out Sugoi-debug-signed.apk Sugoi-aligned.apk
+          "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --verbose --print-certs Sugoi-debug-signed.apk
+          "$ANDROID_HOME/build-tools/35.0.0/zipalign" -c -v 4 Sugoi-debug-signed.apk
+
+      - name: Decode APK for source-level investigation
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p inspection
+          curl -fsSL https://github.com/iBotPeaches/Apktool/releases/latest/download/apktool.jar -o "$RUNNER_TEMP/apktool.jar"
+          java -jar "$RUNNER_TEMP/apktool.jar" d -f Sugoi-debug-signed.apk -o inspection/apktool
+          curl -fsSL https://github.com/skylot/jadx/releases/latest/download/jadx-1.5.1.zip -o "$RUNNER_TEMP/jadx.zip"
+          mkdir -p "$RUNNER_TEMP/jadx"
+          unzip -q "$RUNNER_TEMP/jadx.zip" -d "$RUNNER_TEMP/jadx"
+          "$RUNNER_TEMP/jadx/bin/jadx" --no-res -d inspection/jadx Sugoi-debug-signed.apk
+
+      - name: Upload installable APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: sugoi-debug-apk
+          path: Sugoi-debug-signed.apk
+          if-no-files-found: error
+          retention-days: 14
+
+      - name: Upload decoded investigation sources
+        uses: actions/upload-artifact@v4
+        with:
+          name: sugoi-decoded-sources
+          path: inspection/
+          if-no-files-found: error
+          retention-days: 7
