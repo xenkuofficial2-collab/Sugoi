@@ -1,0 +1,221 @@
+#!/usr/bin/env python3
+"""Patch Sugoi's folder importer with an opt-in direct-path mode.
+
+Only Android's local external-storage DocumentsProvider is eligible, and only
+when MANAGE_EXTERNAL_STORAGE is already granted. All other SAF providers and
+devices keep the original copy-to-staging behavior.
+"""
+from pathlib import Path
+import sys
+
+ROOT = Path(sys.argv[1] if len(sys.argv) > 1 else "patchwork/apktool")
+manifest = ROOT / "AndroidManifest.xml"
+smali = ROOT / "smali" / "hj1.smali"
+helper = ROOT / "smali" / "com" / "zky" / "zscripter" / "storage" / "SafDirectPath.smali"
+
+if not manifest.is_file() or not smali.is_file():
+    raise SystemExit("Expected Apktool-decoded AndroidManifest.xml and smali/hj1.smali")
+
+xml = manifest.read_text(encoding="utf-8")
+permission = '<uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE"/>'
+if permission not in xml:
+    marker = '<uses-permission android:name="android.permission.INTERNET"/>'
+    if marker not in xml:
+        raise SystemExit("Could not find manifest insertion point for all-files permission")
+    xml = xml.replace(marker, marker + "\n    " + permission, 1)
+    manifest.write_text(xml, encoding="utf-8")
+
+source = smali.read_text(encoding="utf-8")
+
+# Resolve the SAF tree to a real local path before the staging folder is copied.
+old_target = """    invoke-static {v3, v1}, Lhj0;->D(Ljava/io/File;Ljava/lang/String;)Ljava/io/File;
+
+    move-result-object v12
+"""
+new_target = old_target + """
+    # If this is a local external-storage SAF tree and the user has granted
+    # all-files access, use its real path instead of the private staging path.
+    move-object v0, v14
+    check-cast v0, Landroid/content/Context;
+    move-object/from16 v1, v20
+    check-cast v1, Landroid/net/Uri;
+    invoke-static {v0, v1}, Lcom/zky/zscripter/storage/SafDirectPath;->resolve(Landroid/content/Context;Landroid/net/Uri;)Ljava/io/File;
+    move-result-object v37
+    if-eqz v37, :saf_direct_target_ready
+    move-object/from16 v12, v37
+    :saf_direct_target_ready
+"""
+if source.count(old_target) != 1:
+    raise SystemExit(f"Expected exactly one target-file construction site; found {source.count(old_target)}")
+source = source.replace(old_target, new_target, 1)
+
+# A direct path is already the game folder. Skip recursive SAF->File copying.
+old_copy = """    :try_start_19
+    invoke-virtual/range {v0 .. v9}, Ls73;->H(Landroid/content/Context;Landroid/net/Uri;Ljava/io/File;Ljava/lang/String;IJLe32;Lll0;)Ljava/lang/Object;
+
+    move-result-object v0
+"""
+new_copy = """    :try_start_19
+    invoke-static {v1, v2}, Lcom/zky/zscripter/storage/SafDirectPath;->resolve(Landroid/content/Context;Landroid/net/Uri;)Ljava/io/File;
+    move-result-object v37
+    if-eqz v37, :saf_copy_from_tree
+    const/4 v0, 0x1
+    invoke-static {v0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+    move-result-object v0
+    goto :saf_copy_complete
+    :saf_copy_from_tree
+    invoke-virtual/range {v0 .. v9}, Ls73;->H(Landroid/content/Context;Landroid/net/Uri;Ljava/io/File;Ljava/lang/String;IJLe32;Lll0;)Ljava/lang/Object;
+
+    move-result-object v0
+    :saf_copy_complete
+"""
+if source.count(old_copy) != 1:
+    raise SystemExit(f"Expected exactly one SAF copy call site; found {source.count(old_copy)}")
+source = source.replace(old_copy, new_copy, 1)
+
+# The import result's cleanup flag must be false for /storage/... source folders;
+# otherwise Sugoi would delete the user's original folder after import.
+old_cleanup = """    const/4 v9, 0x1
+
+    const/4 v10, 0x0
+
+    const/4 v11, 0x0
+
+    const/4 v12, 0x0
+"""
+new_cleanup = """    invoke-virtual {v6}, Ljava/io/File;->getAbsolutePath()Ljava/lang/String;
+    move-result-object v0
+    const-string v1, "/storage/"
+    invoke-virtual {v0, v1}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+    move-result v9
+    if-eqz v9, :saf_cleanup_staged
+    const/4 v9, 0x0
+    goto :saf_cleanup_ready
+    :saf_cleanup_staged
+    const/4 v9, 0x1
+    :saf_cleanup_ready
+
+    const/4 v10, 0x0
+
+    const/4 v11, 0x0
+
+    const/4 v12, 0x0
+"""
+if source.count(old_cleanup) != 1:
+    raise SystemExit(f"Expected exactly one staged-cleanup flag site; found {source.count(old_cleanup)}")
+source = source.replace(old_cleanup, new_cleanup, 1)
+smali.write_text(source, encoding="utf-8")
+
+helper.parent.mkdir(parents=True, exist_ok=True)
+helper.write_text(r""".class public final Lcom/zky/zscripter/storage/SafDirectPath;
+.super Ljava/lang/Object;
+.source "SafDirectPath.java"
+
+.method public static resolve(Landroid/content/Context;Landroid/net/Uri;)Ljava/io/File;
+    .locals 12
+
+    :try_start_0
+    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
+    const/16 v1, 0x1e
+    if-lt v0, v1, :return_null
+
+    invoke-static {}, Landroid/os/Environment;->isExternalStorageManager()Z
+    move-result v0
+    if-eqz v0, :return_null
+
+    invoke-virtual {p1}, Landroid/net/Uri;->getAuthority()Ljava/lang/String;
+    move-result-object v0
+    const-string v1, "com.android.externalstorage.documents"
+    invoke-virtual {v1, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    move-result v0
+    if-eqz v0, :return_null
+
+    invoke-static {p1}, Landroid/provider/DocumentsContract;->getTreeDocumentId(Landroid/net/Uri;)Ljava/lang/String;
+    move-result-object v0
+    if-eqz v0, :return_null
+
+    const-string v1, ":"
+    invoke-virtual {v0, v1}, Ljava/lang/String;->indexOf(Ljava/lang/String;)I
+    move-result v2
+    if-lez v2, :return_null
+
+    const/4 v3, 0x0
+    invoke-virtual {v0, v3, v2}, Ljava/lang/String;->substring(II)Ljava/lang/String;
+    move-result-object v4
+    add-int/lit8 v3, v2, 0x1
+    invoke-virtual {v0, v3}, Ljava/lang/String;->substring(I)Ljava/lang/String;
+    move-result-object v5
+
+    const-string v6, "primary"
+    invoke-virtual {v6, v4}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
+    move-result v6
+    if-eqz v6, :secondary_volume
+
+    invoke-static {}, Landroid/os/Environment;->getExternalStorageDirectory()Ljava/io/File;
+    move-result-object v7
+    goto :base_ready
+
+    :secondary_volume
+    new-instance v7, Ljava/io/File;
+    const-string v8, "/storage"
+    invoke-direct {v7, v8, v4}, Ljava/io/File;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+
+    :base_ready
+    invoke-virtual {v7}, Ljava/io/File;->getCanonicalFile()Ljava/io/File;
+    move-result-object v7
+    new-instance v8, Ljava/io/File;
+    invoke-direct {v8, v7, v5}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
+    invoke-virtual {v8}, Ljava/io/File;->getCanonicalFile()Ljava/io/File;
+    move-result-object v8
+
+    invoke-virtual {v7}, Ljava/io/File;->getPath()Ljava/lang/String;
+    move-result-object v9
+    invoke-virtual {v8}, Ljava/io/File;->getPath()Ljava/lang/String;
+    move-result-object v10
+
+    invoke-virtual {v8, v7}, Ljava/io/File;->equals(Ljava/lang/Object;)Z
+    move-result v11
+    if-nez v11, :inside_root
+
+    new-instance v11, Ljava/lang/StringBuilder;
+    invoke-direct {v11}, Ljava/lang/StringBuilder;-><init>()V
+    invoke-virtual {v11, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    const-string v0, "/"
+    invoke-virtual {v11, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v11}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    move-result-object v0
+    invoke-virtual {v10, v0}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+    move-result v11
+    if-eqz v11, :return_null
+
+    :inside_root
+    invoke-virtual {v8}, Ljava/io/File;->exists()Z
+    move-result v0
+    if-eqz v0, :return_null
+    invoke-virtual {v8}, Ljava/io/File;->isDirectory()Z
+    move-result v0
+    if-eqz v0, :return_null
+    invoke-virtual {v8}, Ljava/io/File;->canRead()Z
+    move-result v0
+    if-eqz v0, :return_null
+    invoke-virtual {v8}, Ljava/io/File;->canWrite()Z
+    move-result v0
+    if-eqz v0, :return_null
+
+    move-object v0, v8
+    :try_end_0
+    .catch Ljava/lang/Throwable; {:try_start_0 .. :try_end_0} :catch_all
+    return-object v0
+
+    :return_null
+    const/4 v0, 0x0
+    return-object v0
+
+    :catch_all
+    move-exception v0
+    const/4 v0, 0x0
+    return-object v0
+.end method
+""", encoding="utf-8")
+
+print("Patched manifest and folder importer: local SAF folder direct-path mode is opt-in; all other sources retain the original staging copy.")
