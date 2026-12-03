@@ -77,18 +77,6 @@ jobs:
           "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --verbose --print-certs Sugoi-debug-signed.apk
           "$ANDROID_HOME/build-tools/35.0.0/zipalign" -c -v 4 Sugoi-debug-signed.apk
 
-      - name: Decode APK for source-level investigation
-        shell: bash
-        run: |
-          set -euo pipefail
-          mkdir -p inspection
-          curl -fsSL https://github.com/iBotPeaches/Apktool/releases/latest/download/apktool.jar -o "$RUNNER_TEMP/apktool.jar"
-          java -jar "$RUNNER_TEMP/apktool.jar" d -f Sugoi-debug-signed.apk -o inspection/apktool
-          curl -fsSL https://github.com/skylot/jadx/releases/latest/download/jadx-1.5.1.zip -o "$RUNNER_TEMP/jadx.zip"
-          mkdir -p "$RUNNER_TEMP/jadx"
-          unzip -q "$RUNNER_TEMP/jadx.zip" -d "$RUNNER_TEMP/jadx"
-          "$RUNNER_TEMP/jadx/bin/jadx" --no-res -d inspection/jadx Sugoi-debug-signed.apk
-
       - name: Upload installable APK
         uses: actions/upload-artifact@v4
         with:
