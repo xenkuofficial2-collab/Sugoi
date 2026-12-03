@@ -1,1 +1,1 @@
-Rebuild after enabling APK signature schemes v1, v2, and v3.
+Rebuild after explicitly setting APK signing minimum compatibility. Build revision 2.
