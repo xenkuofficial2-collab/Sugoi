@@ -102,6 +102,36 @@ jobs:
           test -s patchwork/verify/smali/com/zky/zscripter/storage/SafDirectPath.smali
           grep -q "SafDirectPath;->resolve" patchwork/verify/smali/hj1.smali
 
+      - name: Normalize Android-required uncompressed entries
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          from pathlib import Path
+          from zipfile import ZipFile, ZIP_STORED
+          src = Path("Sugoi-patched-unsigned.apk")
+          tmp = Path("Sugoi-normalized-unsigned.apk")
+          required = []
+          with ZipFile(src, "r") as zin, ZipFile(tmp, "w", allowZip64=True) as zout:
+              for info in zin.infolist():
+                  data = zin.read(info.filename)
+                  critical = (info.filename == "resources.arsc"
+                              or info.filename.endswith(".dex")
+                              or info.filename.endswith(".so"))
+                  if critical:
+                      info.compress_type = ZIP_STORED
+                      required.append(info.filename)
+                  zout.writestr(info, data)
+          tmp.replace(src)
+          with ZipFile(src, "r") as apk:
+              bad = [n for n in required if apk.getinfo(n).compress_type != ZIP_STORED]
+              if bad:
+                  raise SystemExit(f"Required APK entries remain compressed: {bad}")
+              print(f"Stored without compression: {len(required)} Android runtime entries")
+          PY
+          unzip -t Sugoi-patched-unsigned.apk
+          test -s Sugoi-patched-unsigned.apk
+
       - name: Align APK
         shell: bash
         run: |
