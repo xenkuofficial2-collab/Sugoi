@@ -53,3 +53,27 @@ The CI APK is a development reconstruction signed with a temporary CI key. It is
 - Workflow run `47206163595` completed successfully on branch `work/storage-access-and-apk-build`.
 - The uploaded APK archive was downloaded and inspected: the APK ZIP integrity test passed, it contains both DEX files and 17 ARM64 native libraries, and all 17 native libraries are stored uncompressed as required by the manifest's `extractNativeLibs=false` setting.
 - GitHub Actions also completed the signing verification and `zipalign -c` checks. This confirms packaging integrity, not runtime behavior on a physical device.
+
+
+## Experimental no-copy folder path (under test)
+
+A constrained route out of the native-path/SAF mismatch has now been prototyped in `scripts/patch_saf_linked_folders.py`:
+
+- For Android 11+ only, the patch recognizes the platform's local `com.android.externalstorage.documents` provider.
+- If the user has explicitly enabled Android's **All files access** special permission for Sugoi, it maps a SAF tree document ID such as `primary:Games/Title` to the corresponding real `/storage/...` directory.
+- It validates the canonical path stays inside the selected storage volume and checks that the folder exists and is readable/writable.
+- For an eligible folder, it skips the SAF-to-staging recursive copy and returns the original folder path as the import source. The cleanup flag is disabled for `/storage/...` paths so a failed or completed import must not delete the user's source folder.
+- If the provider is cloud/remote, the path cannot be resolved, the special permission is absent, or the directory is not writable, the original SAF staging/copy path remains the fallback.
+
+This is deliberately not presented as universal zero-copy SAF support. It is an opt-in local-storage bridge that lets the existing native engines continue receiving ordinary paths. The special permission is sensitive, may be inappropriate for Google Play distribution without an applicable policy basis, and must be enabled by the device owner in Android Settings. The app's existing SAF folder grant is still used for validation and metadata scanning.
+
+### Required runtime verification before calling this fixed
+
+1. Install the rebuilt APK on Android 11+ and grant Sugoi All files access in Settings.
+2. Import a game folder on primary shared storage and confirm import completes without staging the game's bytes.
+3. Confirm a game appears in the library and launches.
+4. Save progress, create/write files, close and relaunch the game, and verify data persists in the original folder.
+5. Revoke All files access and verify the app fails safely without deleting or corrupting the source; confirm the existing copy fallback works.
+6. Repeat with an SD-card volume and with a non-local/cloud SAF provider to confirm unsupported cases take the fallback.
+
+Until those checks pass on a device, this remains an experimental APK patch, not a confirmed feature.
