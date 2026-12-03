@@ -68,9 +68,9 @@ new_target = old_target + """
     # Do not overwrite v0: it still holds the gx3 storage manager used below.
     move-object/from16 v36, v14
     check-cast v36, Landroid/content/Context;
-    move-object/from16 v1, v20
-    check-cast v1, Landroid/net/Uri;
-    invoke-static {v36, v1}, Lcom/zky/zscripter/storage/SafDirectPath;->resolve(Landroid/content/Context;Landroid/net/Uri;)Ljava/io/File;
+    move-object/from16 v37, v20
+    check-cast v37, Landroid/net/Uri;
+    invoke-static/range {v36 .. v37}, Lcom/zky/zscripter/storage/SafDirectPath;->resolve(Landroid/content/Context;Landroid/net/Uri;)Ljava/io/File;
     move-result-object v37
     if-eqz v37, :saf_direct_target_ready
     move-object/from16 v12, v37
