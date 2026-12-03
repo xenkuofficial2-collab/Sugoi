@@ -45,7 +45,7 @@ activity_patch = activity_anchor + """
     const-string v8, "package"
     invoke-virtual {p0}, Landroid/app/Activity;->getPackageName()Ljava/lang/String;
     move-result-object v0
-    invoke-static {v8, v0, v0}, Landroid/net/Uri;->fromParts(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Landroid/net/Uri;
+    const/4 v1, 0x0\n    invoke-static {v8, v0, v1}, Landroid/net/Uri;->fromParts(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Landroid/net/Uri;
     move-result-object v0
     invoke-virtual {v7, v0}, Landroid/content/Intent;->setData(Landroid/net/Uri;)Landroid/content/Intent;
     invoke-virtual {p0, v7}, Landroid/app/Activity;->startActivity(Landroid/content/Intent;)V
