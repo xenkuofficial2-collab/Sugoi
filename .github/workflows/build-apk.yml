@@ -81,6 +81,7 @@ jobs:
           APKTOOL_URL="$(printf '%s' "$APKTOOL_RELEASE" | jq -r '.assets[] | select(.name | test("^apktool.*\\.jar$")) | .browser_download_url' | head -n 1)"
           test -n "$APKTOOL_URL" || { echo "::error::No Apktool JAR found"; exit 1; }
           curl -fsSL "$APKTOOL_URL" -o "$RUNNER_TEMP/apktool.jar"
+          mkdir -p patchwork
           java -jar "$RUNNER_TEMP/apktool.jar" d -f Sugoi-unsigned.apk -o patchwork/apktool
 
       - name: Apply opt-in local SAF linked-folder patch
