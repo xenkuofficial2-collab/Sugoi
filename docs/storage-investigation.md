@@ -40,3 +40,16 @@ A real no-copy library mode must therefore provide a filesystem-compatible acces
 ## Build artifact caveats
 
 The CI APK is a development reconstruction signed with a temporary CI key. It is useful for packaging checks, but it will not update an already-installed copy signed with the original developer key. A stable release requires a user-controlled signing keystore stored as GitHub Actions secrets.
+
+
+## Copy/paste investigation
+
+- The decoded resources contain a localized generic `zs_ui_common_copy` label. Its inspected call site is a text-selection/copy action in the UI toolkit, not evidence of a game-file copy operation.
+- The decoded app code also contains standard Android text paste handling and paste controls for text-entry fields (for example, direct-URL entry). These are separate from copying or pasting game files.
+- No dedicated game-file paste workflow has been established from the inspected strings and call sites so far. A reliable fix needs the exact screen/action where copy or paste fails; changing generic clipboard handling would risk breaking normal text fields without addressing file operations.
+
+## Current verified artifact
+
+- Workflow run `47206163595` completed successfully on branch `work/storage-access-and-apk-build`.
+- The uploaded APK archive was downloaded and inspected: the APK ZIP integrity test passed, it contains both DEX files and 17 ARM64 native libraries, and all 17 native libraries are stored uncompressed as required by the manifest's `extractNativeLibs=false` setting.
+- GitHub Actions also completed the signing verification and `zipalign -c` checks. This confirms packaging integrity, not runtime behavior on a physical device.
