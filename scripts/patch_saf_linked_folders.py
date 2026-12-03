@@ -155,6 +155,36 @@ if source.count(old_cleanup) != 1:
 source = source.replace(old_cleanup, new_cleanup, 1)
 smali.write_text(source, encoding="utf-8")
 
+# A direct linked folder is already the final game location. The original
+# importer capacity guard still insists on having the entire game size plus
+# reserve available, even though this mode does not copy the game. Skip only
+# that guard for verified /storage paths; retain it for staged/archive imports.
+capacity = ROOT / "smali" / "wa1.smali"
+if not capacity.is_file():
+    raise SystemExit("Expected wa1.smali storage-capacity helper")
+capacity_source = capacity.read_text(encoding="utf-8")
+capacity_anchor = """    invoke-virtual {p0}, Ljava/lang/Object;->getClass()V
+
+    const-wide/16 v0, 0x0
+"""
+capacity_patch = """    invoke-virtual {p0}, Ljava/lang/Object;->getClass()V
+
+    # Direct external-storage folders need no import copy-space reservation.
+    invoke-virtual {p0}, Ljava/io/File;->getAbsolutePath()Ljava/lang/String;
+    move-result-object v2
+    const-string v3, "/storage/"
+    invoke-virtual {v2, v3}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+    move-result v2
+    if-eqz v2, :sugoi_capacity_check_normal
+    return-void
+    :sugoi_capacity_check_normal
+
+    const-wide/16 v0, 0x0
+"""
+if capacity_source.count(capacity_anchor) != 1:
+    raise SystemExit(f"Expected exactly one wa1 capacity guard; found {capacity_source.count(capacity_anchor)}")
+capacity.write_text(capacity_source.replace(capacity_anchor, capacity_patch, 1), encoding="utf-8")
+
 helper.parent.mkdir(parents=True, exist_ok=True)
 helper.write_text(r""".class public final Lcom/zky/zscripter/storage/SafDirectPath;
 .super Ljava/lang/Object;
