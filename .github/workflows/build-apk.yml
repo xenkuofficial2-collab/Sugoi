@@ -33,11 +33,15 @@ jobs:
           du -sh app
 
       - name: Install Android build tools
-        uses: android-actions/setup-android@v3
-
-      - name: Install zipalign and apksigner
         shell: bash
-        run: sdkmanager "build-tools;35.0.0"
+        run: |
+          set -euo pipefail
+          SDK_ROOT="${ANDROID_HOME:-/usr/local/lib/android/sdk}"
+          SDKMANAGER="$(find "$SDK_ROOT/cmdline-tools" -type f -name sdkmanager -print -quit)"
+          test -n "$SDKMANAGER" || { echo "::error::Android SDK manager was not found"; exit 1; }
+          "$SDKMANAGER" --install "build-tools;35.0.0"
+          test -x "$SDK_ROOT/build-tools/35.0.0/zipalign"
+          test -x "$SDK_ROOT/build-tools/35.0.0/apksigner"
 
       - name: Reconstruct unsigned APK from extracted archive
         shell: bash
