@@ -28,7 +28,7 @@ if permission not in xml:
 source = smali.read_text(encoding="utf-8")
 
 # Resolve the SAF tree to a real local path before the staging folder is copied.
-old_target = """    invoke-static {v3, v1}, Lhj0;->D(Ljava/io/File;Ljava/lang/String;)Ljava/io/File;
+old_target = """    invoke-static {v9, v1}, Lhj0;->D(Ljava/io/File;Ljava/lang/String;)Ljava/io/File;
 
     move-result-object v12
 """
