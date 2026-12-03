@@ -47,10 +47,28 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          cd app
-          zip -X -r ../Sugoi-unsigned.apk . \
-            -x 'META-INF/*.RSA' 'META-INF/*.DSA' 'META-INF/*.EC' 'META-INF/*.SF' 'META-INF/MANIFEST.MF'
-          cd ..
+          python3 - <<'PY'
+          from pathlib import Path
+          from zipfile import ZipFile, ZIP_DEFLATED, ZIP_STORED
+
+          root = Path("app")
+          output = Path("Sugoi-unsigned.apk")
+          excluded = {"MANIFEST.MF"}
+          with ZipFile(output, "w", allowZip64=True) as apk:
+              for path in sorted(root.rglob("*")):
+                  if not path.is_file():
+                      continue
+                  name = path.relative_to(root).as_posix()
+                  upper = name.upper()
+                  if upper.startswith("META-INF/") and (
+                      Path(name).name.upper() in excluded
+                      or upper.endswith((".RSA", ".DSA", ".EC", ".SF"))
+                  ):
+                      continue
+                  compression = ZIP_STORED if name.lower().endswith(".so") else ZIP_DEFLATED
+                  apk.write(path, name, compress_type=compression)
+          print(f"Created {output} ({output.stat().st_size:,} bytes)")
+          PY
           test -s Sugoi-unsigned.apk
           unzip -t Sugoi-unsigned.apk
 
@@ -89,10 +107,35 @@ jobs:
           if-no-files-found: error
           retention-days: 14
 
+      - name: Decode APK for source investigation (best effort)
+        continue-on-error: true
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p inspection
+          APKTOOL_RELEASE="$(curl -fsSL https://api.github.com/repos/iBotPeaches/Apktool/releases/latest)"
+          APKTOOL_URL="$(printf '%s' "$APKTOOL_RELEASE" | jq -r '.assets[] | select(.name | test("^apktool.*\\.jar$")) | .browser_download_url' | head -n 1)"
+          test -n "$APKTOOL_URL" || { echo "No Apktool JAR found in latest release"; exit 1; }
+          curl -fsSL "$APKTOOL_URL" -o "$RUNNER_TEMP/apktool.jar"
+          java -jar "$RUNNER_TEMP/apktool.jar" d -f Sugoi-debug-signed.apk -o inspection/apktool
+          JADX_RELEASE="$(curl -fsSL https://api.github.com/repos/skylot/jadx/releases/latest)"
+          JADX_URL="$(printf '%s' "$JADX_RELEASE" | jq -r '.assets[] | select(.name | test("^jadx-[0-9].*\\.zip$")) | .browser_download_url' | head -n 1)"
+          if [ -n "$JADX_URL" ]; then
+            curl -fsSL "$JADX_URL" -o "$RUNNER_TEMP/jadx.zip"
+            mkdir -p "$RUNNER_TEMP/jadx"
+            unzip -q "$RUNNER_TEMP/jadx.zip" -d "$RUNNER_TEMP/jadx"
+            JADX_BIN="$(find "$RUNNER_TEMP/jadx" -type f -path '*/bin/jadx' -print -quit)"
+            test -n "$JADX_BIN"
+            "$JADX_BIN" --no-res -d inspection/jadx Sugoi-debug-signed.apk
+          else
+            echo "JADX release archive unavailable; Apktool output is still available."
+          fi
+
       - name: Upload decoded investigation sources
+        if: always()
         uses: actions/upload-artifact@v4
         with:
           name: sugoi-decoded-sources
           path: inspection/
-          if-no-files-found: error
+          if-no-files-found: ignore
           retention-days: 7
