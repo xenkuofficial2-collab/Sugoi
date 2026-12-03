@@ -77,3 +77,12 @@ This is deliberately not presented as universal zero-copy SAF support. It is an 
 6. Repeat with an SD-card volume and with a non-local/cloud SAF provider to confirm unsupported cases take the fallback.
 
 Until those checks pass on a device, this remains an experimental APK patch, not a confirmed feature.
+
+
+## Experimental patched APK build result
+
+- Run `47208011816` completed successfully on 2026-12-03.
+- Apktool decoded the original APK, the patch script modified the manifest and folder-import smali, Apktool rebuilt the APK, and the rebuilt APK passed ZIP integrity, signature verification, and `zipalign -c` checks.
+- The final decoded investigation artifact contains `com.zky.zscripter.storage.SafDirectPath`, and the decoded manifest contains `android.permission.MANAGE_EXTERNAL_STORAGE`.
+- The final APK contains both DEX files and all 17 ARM64 native libraries; all native libraries remain uncompressed.
+- This verifies that the patched package can be rebuilt and signed. It does **not** prove the linked-folder flow works on a physical Android device; the test matrix in `docs/linked-folder-test.md` is still required.
