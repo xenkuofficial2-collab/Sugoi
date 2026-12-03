@@ -80,6 +80,24 @@ if source.count(old_target) != 1:
     raise SystemExit(f"Expected exactly one target-file construction site; found {source.count(old_target)}")
 source = source.replace(old_target, new_target, 1)
 
+# Check free space on the selected destination, not always app-private storage.
+# This matters when the SAF folder resolves to a large external-storage game.
+old_capacity_target = """    move-object/from16 v37, v4
+
+    move-object v4, v0
+
+    move-object/from16 v0, v37
+"""
+new_capacity_target = """    move-object/from16 v37, v4
+
+    move-object v4, v12
+
+    move-object/from16 v0, v37
+"""
+if source.count(old_capacity_target) != 1:
+    raise SystemExit(f"Expected exactly one capacity-check destination argument; found {source.count(old_capacity_target)}")
+source = source.replace(old_capacity_target, new_capacity_target, 1)
+
 # A direct path is already the game folder. Skip recursive SAF->File copying.
 old_copy = """    :try_start_19
     invoke-virtual/range {v0 .. v9}, Ls73;->H(Landroid/content/Context;Landroid/net/Uri;Ljava/io/File;Ljava/lang/String;IJLe32;Lll0;)Ljava/lang/Object;
