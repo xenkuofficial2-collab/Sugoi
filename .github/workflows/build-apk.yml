@@ -140,8 +140,14 @@ jobs:
             --ks "$KEYSTORE" \
             --ks-key-alias "$KEY_ALIAS" \
             --ks-pass "pass:$KS_PASS" --key-pass "pass:$KEY_PASS" \
+            --v1-signing-enabled true \
+            --v2-signing-enabled true \
+            --v3-signing-enabled true \
             --out Sugoi-debug-signed.apk Sugoi-aligned.apk
-          "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --verbose --print-certs Sugoi-debug-signed.apk
+          "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --verbose --print-certs Sugoi-debug-signed.apk | tee signing-verification.txt
+          grep -q "Verified using v1 scheme (JAR signing): true" signing-verification.txt
+          grep -q "Verified using v2 scheme (APK Signature Scheme v2): true" signing-verification.txt
+          grep -q "Verified using v3 scheme (APK Signature Scheme v3): true" signing-verification.txt
           "$ANDROID_HOME/build-tools/35.0.0/zipalign" -c -v 4 Sugoi-debug-signed.apk
 
       - name: Upload installable APK
