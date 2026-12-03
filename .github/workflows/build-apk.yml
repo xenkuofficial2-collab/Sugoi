@@ -9,6 +9,7 @@ on:
     paths:
       - "app/**"
       - ".github/workflows/build-apk.yml"
+      - "scripts/**"
 
 permissions:
   contents: read
@@ -72,11 +73,39 @@ jobs:
           test -s Sugoi-unsigned.apk
           unzip -t Sugoi-unsigned.apk
 
+      - name: Decode APK for linked-folder patch
+        shell: bash
+        run: |
+          set -euo pipefail
+          APKTOOL_RELEASE="$(curl -fsSL https://api.github.com/repos/iBotPeaches/Apktool/releases/latest)"
+          APKTOOL_URL="$(printf '%s' "$APKTOOL_RELEASE" | jq -r '.assets[] | select(.name | test("^apktool.*\\.jar$")) | .browser_download_url' | head -n 1)"
+          test -n "$APKTOOL_URL" || { echo "::error::No Apktool JAR found"; exit 1; }
+          curl -fsSL "$APKTOOL_URL" -o "$RUNNER_TEMP/apktool.jar"
+          java -jar "$RUNNER_TEMP/apktool.jar" d -f Sugoi-unsigned.apk -o patchwork/apktool
+
+      - name: Apply opt-in local SAF linked-folder patch
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 scripts/patch_saf_linked_folders.py patchwork/apktool
+
+      - name: Rebuild patched APK
+        shell: bash
+        run: |
+          set -euo pipefail
+          java -jar "$RUNNER_TEMP/apktool.jar" b patchwork/apktool -o Sugoi-patched-unsigned.apk
+          test -s Sugoi-patched-unsigned.apk
+          unzip -t Sugoi-patched-unsigned.apk
+          java -jar "$RUNNER_TEMP/apktool.jar" d -f Sugoi-patched-unsigned.apk -o patchwork/verify
+          grep -q "android.permission.MANAGE_EXTERNAL_STORAGE" patchwork/verify/AndroidManifest.xml
+          test -s patchwork/verify/smali/com/zky/zscripter/storage/SafDirectPath.smali
+          grep -q "SafDirectPath;->resolve" patchwork/verify/smali/hj1.smali
+
       - name: Align APK
         shell: bash
         run: |
           set -euo pipefail
-          "$ANDROID_HOME/build-tools/35.0.0/zipalign" -f -p 4 Sugoi-unsigned.apk Sugoi-aligned.apk
+          "$ANDROID_HOME/build-tools/35.0.0/zipalign" -f -p 4 Sugoi-patched-unsigned.apk Sugoi-aligned.apk
 
       - name: Sign APK
         shell: bash
