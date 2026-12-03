@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "provenance": "Known-issue fixes for WebGAL web and Electron games.",
+  "extensions": [
+    "js",
+    "mjs",
+    "html",
+    "htm",
+    "css",
+    "scss",
+    "json",
+    "txt"
+  ],
+  "pluginDirectories": [
+    "lib/"
+  ],
+  "patches": [],
+  "neutralizations": []
+}

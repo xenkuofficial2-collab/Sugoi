@@ -1,0 +1,5 @@
+This source code is public domain.
+
+Authors: Rani Assaf <rani@magic.metawire.com>,
+Olivier Lapicque <olivierl@jps.net>,
+Adam Goode       <adam@evdebs.org> (endian and char fixes for PPC)

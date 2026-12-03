@@ -1,0 +1,5 @@
+The codepage, CP932, CP936, CP949, western-encoding, and rlBabel DLL behavior
+is derived from work copyright © 2006 Peter Jolly, originally distributed
+under LGPL-2.1-or-later with the RealLive-program special exception printed in
+the pinned source headers. The CP932 transition tables are probably copyright
+© 2001-2005, 2007 SADAHIRO Tomoyuki.

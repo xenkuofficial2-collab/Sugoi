@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "engineID": "html5-web",
+  "displayName": "HTML5",
+  "variants": [
+    "html5",
+    "twine",
+    "construct",
+    "godot-web",
+    "cocos-web",
+    "nwjs",
+    "electron"
+  ],
+  "exactSuppliedRuntime": true,
+  "bridgeNamespace": "html5",
+  "services": [
+    "detector",
+    "importer",
+    "executionBinding",
+    "launchPreparer",
+    "sessionFactory",
+    "metadata",
+    "gameData",
+    "saves",
+    "screenshots",
+    "controls",
+    "settings",
+    "diagnostics",
+    "persistentWebState"
+  ],
+  "capabilities": [
+    "canvas",
+    "webaudio",
+    "video",
+    "indexedDB",
+    "screenshots",
+    "controllers",
+    "keyboard",
+    "pointer",
+    "touch",
+    "ime"
+  ],
+  "profileCatalog": "profiles/catalog.json",
+  "overlayCatalog": "overlays/catalog.json",
+  "patchCatalog": "patches/catalog.json",
+  "settings": [
+    {
+      "key": "html5.platform",
+      "type": "enum",
+      "default": "desktop",
+      "values": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "key": "html5.consoleCapture",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "key": "html5.compatibilityFixes",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "key": "html5.screenFilter",
+      "type": "enum",
+      "default": "automatic",
+      "values": [
+        "automatic",
+        "nearest",
+        "bilinear",
+        "scanlines"
+      ]
+    }
+  ]
+}

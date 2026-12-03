@@ -1,0 +1,212 @@
+[
+  {
+    "name": "android-activity",
+    "file": "android-activity",
+    "platform": "android",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "android-properties",
+    "file": "android-properties",
+    "platform": "android",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "android_liblog-sys",
+    "file": "android_liblog-sys",
+    "platform": "android",
+    "engineID": "fvp",
+    "kind": "rust"
+  },
+  {
+    "name": "android_log",
+    "file": "android_log",
+    "platform": "android",
+    "engineID": "fvp",
+    "kind": "rust"
+  },
+  {
+    "name": "android_log-sys",
+    "file": "android_log-sys",
+    "platform": "android",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "android_logger",
+    "file": "android_logger",
+    "platform": "android",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "android_system_properties",
+    "file": "android_system_properties",
+    "platform": "android",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "AndroidX",
+    "file": "AndroidX",
+    "platform": "android",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "cesu8",
+    "file": "cesu8",
+    "platform": "android",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "Coil",
+    "file": "Coil",
+    "platform": "android",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "errno",
+    "file": "errno",
+    "platform": "android",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "Google Oboe",
+    "file": "Google-Oboe",
+    "platform": "android",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "javavm",
+    "file": "javavm",
+    "platform": "android",
+    "engineID": "fvp",
+    "kind": "rust"
+  },
+  {
+    "name": "jni",
+    "file": "jni",
+    "platform": "android",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "jni-sys",
+    "file": "jni-sys",
+    "platform": "android",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "jpeg-encoder",
+    "file": "jpeg-encoder",
+    "platform": "android",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "JSch",
+    "file": "JSch",
+    "platform": "android",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "kotlinx.coroutines",
+    "file": "kotlinx-coroutines",
+    "platform": "android",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "kotlinx.serialization",
+    "file": "kotlinx-serialization",
+    "platform": "android",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "linux-raw-sys",
+    "file": "linux-raw-sys",
+    "platform": "android",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "mediacodec",
+    "file": "mediacodec",
+    "platform": "android",
+    "engineID": "fvp",
+    "kind": "rust"
+  },
+  {
+    "name": "ndk",
+    "file": "ndk",
+    "platform": "android",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "ndk-context",
+    "file": "ndk-context",
+    "platform": "android",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "ndk-sys",
+    "file": "ndk-sys",
+    "platform": "android",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "oboe (Rust)",
+    "file": "oboe-rs",
+    "platform": "android",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "oboe-sys",
+    "file": "oboe-sys",
+    "platform": "android",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "OkHttp",
+    "file": "OkHttp",
+    "platform": "android",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "rustix",
+    "file": "rustix",
+    "platform": "android",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "simd_cesu8",
+    "file": "simd_cesu8",
+    "platform": "android",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "SMBJ",
+    "file": "SMBJ",
+    "platform": "android",
+    "engineID": null,
+    "kind": "curated"
+  }
+]

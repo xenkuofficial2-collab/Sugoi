@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "provenance": "Known-issue fixes for Adobe Flash (Ruffle) titles.",
+  "extensions": [
+    "js",
+    "html",
+    "htm",
+    "css",
+    "json"
+  ],
+  "pluginDirectories": [],
+  "patches": [],
+  "neutralizations": []
+}

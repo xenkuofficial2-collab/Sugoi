@@ -1,0 +1,1233 @@
+{
+  "version": 1,
+  "updatedAt": "2026-09-30",
+  "providers": {
+    "gemini": [
+      {
+        "id": "gemini-3.8-flash",
+        "name": "Gemini 3.8 Flash",
+        "release_date": "2026-09-02",
+        "context_length": 1048576,
+        "pricing": {
+          "prompt": "0.00000075",
+          "completion": "0.00000375",
+          "input_cache_read": "0.000000075",
+          "cache_storage_per_million_hour": "0.5"
+        },
+        "supported_parameters": [
+          "structured_outputs"
+        ],
+        "top_provider": {
+          "max_completion_tokens": 65536
+        },
+        "sources": {
+          "model": "https://ai.google.dev/gemini-api/docs/models/gemini-3.8-flash",
+          "pricing": "https://ai.google.dev/gemini-api/docs/pricing",
+          "release": "https://ai.google.dev/gemini-api/docs/changelog"
+        },
+        "verified_date": "2026-09-07",
+        "price_tiers": [
+          {
+            "kind": "scheduled",
+            "starts_on": "2027-01-01",
+            "pricing": {
+              "prompt": "0.0000015",
+              "completion": "0.0000075",
+              "input_cache_read": "0.00000015",
+              "cache_storage_per_million_hour": "1"
+            }
+          }
+        ],
+        "pricing_note": "translation.models.geminiPromotion"
+      },
+      {
+        "id": "gemini-3.7-flash",
+        "name": "Gemini 3.7 Flash",
+        "release_date": "2026-08-13",
+        "context_length": 1048576,
+        "pricing": {
+          "prompt": "0.00000075",
+          "completion": "0.00000375",
+          "input_cache_read": "0.000000075",
+          "cache_storage_per_million_hour": "0.5"
+        },
+        "supported_parameters": [
+          "structured_outputs"
+        ],
+        "top_provider": {
+          "max_completion_tokens": 65536
+        },
+        "sources": {
+          "model": "https://ai.google.dev/gemini-api/docs/models/gemini-3.7-flash",
+          "pricing": "https://ai.google.dev/gemini-api/docs/pricing",
+          "release": "https://ai.google.dev/gemini-api/docs/changelog"
+        },
+        "verified_date": "2026-09-07",
+        "price_tiers": [
+          {
+            "kind": "scheduled",
+            "starts_on": "2027-01-01",
+            "pricing": {
+              "prompt": "0.0000015",
+              "completion": "0.0000075",
+              "input_cache_read": "0.00000015",
+              "cache_storage_per_million_hour": "1"
+            }
+          }
+        ],
+        "pricing_note": "translation.models.geminiPromotion"
+      },
+      {
+        "id": "gemini-3.6-flash",
+        "name": "Gemini 3.6 Flash",
+        "release_date": "2026-07-21",
+        "context_length": 1048576,
+        "pricing": {
+          "prompt": "0.00000075",
+          "completion": "0.00000375",
+          "input_cache_read": "0.000000075",
+          "cache_storage_per_million_hour": "0.5"
+        },
+        "supported_parameters": [
+          "structured_outputs"
+        ],
+        "top_provider": {
+          "max_completion_tokens": 65536
+        },
+        "sources": {
+          "model": "https://ai.google.dev/gemini-api/docs/models/gemini-3.6-flash",
+          "pricing": "https://ai.google.dev/gemini-api/docs/pricing",
+          "release": "https://ai.google.dev/gemini-api/docs/changelog"
+        },
+        "verified_date": "2026-09-07",
+        "price_tiers": [
+          {
+            "kind": "scheduled",
+            "starts_on": "2027-01-01",
+            "pricing": {
+              "prompt": "0.0000015",
+              "completion": "0.0000075",
+              "input_cache_read": "0.00000015",
+              "cache_storage_per_million_hour": "1"
+            }
+          }
+        ],
+        "pricing_note": "translation.models.geminiPromotion"
+      },
+      {
+        "id": "gemini-3.5-flash-lite",
+        "name": "Gemini 3.5 Flash-Lite",
+        "release_date": "2026-07-21",
+        "context_length": 1048576,
+        "pricing": {
+          "prompt": "0.0000003",
+          "completion": "0.0000025",
+          "input_cache_read": "0.00000003",
+          "cache_storage_per_million_hour": "1"
+        },
+        "supported_parameters": [
+          "structured_outputs"
+        ],
+        "top_provider": {
+          "max_completion_tokens": 65536
+        },
+        "sources": {
+          "model": "https://ai.google.dev/gemini-api/docs/models/gemini-3.5-flash-lite",
+          "pricing": "https://ai.google.dev/gemini-api/docs/pricing",
+          "release": "https://ai.google.dev/gemini-api/docs/changelog"
+        },
+        "verified_date": "2026-09-07"
+      },
+      {
+        "id": "gemini-3.5-flash",
+        "name": "Gemini 3.5 Flash",
+        "release_date": "2026-05-19",
+        "context_length": 1048576,
+        "pricing": {
+          "prompt": "0.0000015",
+          "completion": "0.000009",
+          "input_cache_read": "0.00000015",
+          "cache_storage_per_million_hour": "1"
+        },
+        "supported_parameters": [
+          "structured_outputs"
+        ],
+        "top_provider": {
+          "max_completion_tokens": 65536
+        },
+        "sources": {
+          "model": "https://ai.google.dev/gemini-api/docs/models/gemini-3.5-flash",
+          "pricing": "https://ai.google.dev/gemini-api/docs/pricing",
+          "release": "https://ai.google.dev/gemini-api/docs/changelog"
+        },
+        "verified_date": "2026-09-07"
+      },
+      {
+        "id": "gemini-3.1-flash-lite",
+        "name": "Gemini 3.1 Flash-Lite",
+        "release_date": "2026-05-07",
+        "context_length": 1048576,
+        "pricing": {
+          "prompt": "0.00000025",
+          "completion": "0.0000015",
+          "input_cache_read": "0.000000025",
+          "cache_storage_per_million_hour": "1"
+        },
+        "supported_parameters": [
+          "structured_outputs"
+        ],
+        "top_provider": {
+          "max_completion_tokens": 65536
+        },
+        "sources": {
+          "model": "https://ai.google.dev/gemini-api/docs/models/gemini-3.1-flash-lite",
+          "pricing": "https://ai.google.dev/gemini-api/docs/pricing",
+          "release": "https://ai.google.dev/gemini-api/docs/changelog"
+        },
+        "verified_date": "2026-09-07"
+      },
+      {
+        "id": "gemini-3.1-pro-preview",
+        "name": "Gemini 3.1 Pro Preview",
+        "release_date": "2026-02-19",
+        "context_length": 1048576,
+        "pricing": {
+          "prompt": "0.000002",
+          "completion": "0.000012",
+          "input_cache_read": "0.0000002",
+          "cache_storage_per_million_hour": "4.5"
+        },
+        "supported_parameters": [
+          "structured_outputs"
+        ],
+        "top_provider": {
+          "max_completion_tokens": 65536
+        },
+        "sources": {
+          "model": "https://ai.google.dev/gemini-api/docs/models/gemini-3.1-pro-preview",
+          "pricing": "https://ai.google.dev/gemini-api/docs/pricing",
+          "release": "https://ai.google.dev/gemini-api/docs/changelog"
+        },
+        "verified_date": "2026-09-07",
+        "price_tiers": [
+          {
+            "kind": "longContext",
+            "threshold": 200000,
+            "pricing": {
+              "prompt": "0.000004",
+              "completion": "0.000018",
+              "input_cache_read": "0.0000004",
+              "cache_storage_per_million_hour": "4.5"
+            }
+          }
+        ]
+      },
+      {
+        "id": "gemini-3.1-pro-preview-customtools",
+        "name": "Gemini 3.1 Pro Preview (Custom Tools)",
+        "release_date": "2026-02-19",
+        "context_length": 1048576,
+        "pricing": {
+          "prompt": "0.000002",
+          "completion": "0.000012",
+          "input_cache_read": "0.0000002",
+          "cache_storage_per_million_hour": "4.5"
+        },
+        "supported_parameters": [
+          "structured_outputs"
+        ],
+        "top_provider": {
+          "max_completion_tokens": 65536
+        },
+        "sources": {
+          "model": "https://ai.google.dev/gemini-api/docs/models/gemini-3.1-pro-preview",
+          "pricing": "https://ai.google.dev/gemini-api/docs/pricing",
+          "release": "https://ai.google.dev/gemini-api/docs/changelog"
+        },
+        "verified_date": "2026-09-07",
+        "price_tiers": [
+          {
+            "kind": "longContext",
+            "threshold": 200000,
+            "pricing": {
+              "prompt": "0.000004",
+              "completion": "0.000018",
+              "input_cache_read": "0.0000004",
+              "cache_storage_per_million_hour": "4.5"
+            }
+          }
+        ]
+      },
+      {
+        "id": "gemini-3-flash-preview",
+        "name": "Gemini 3 Flash Preview",
+        "release_date": "2025-12-17",
+        "context_length": 1048576,
+        "pricing": {
+          "prompt": "0.0000005",
+          "completion": "0.000003",
+          "input_cache_read": "0.00000005",
+          "cache_storage_per_million_hour": "1"
+        },
+        "supported_parameters": [
+          "structured_outputs"
+        ],
+        "top_provider": {
+          "max_completion_tokens": 65536
+        },
+        "sources": {
+          "model": "https://ai.google.dev/gemini-api/docs/models/gemini-3-flash-preview",
+          "pricing": "https://ai.google.dev/gemini-api/docs/pricing",
+          "release": "https://ai.google.dev/gemini-api/docs/changelog"
+        },
+        "verified_date": "2026-09-07"
+      },
+      {
+        "id": "gemini-2.5-flash-lite",
+        "name": "Gemini 2.5 Flash-Lite",
+        "release_date": "2025-07-22",
+        "context_length": 1048576,
+        "pricing": {
+          "prompt": "0.0000001",
+          "completion": "0.0000004",
+          "input_cache_read": "0.00000001",
+          "cache_storage_per_million_hour": "1"
+        },
+        "supported_parameters": [
+          "structured_outputs"
+        ],
+        "top_provider": {
+          "max_completion_tokens": 65536
+        },
+        "sources": {
+          "model": "https://ai.google.dev/gemini-api/docs/models/gemini-2.5-flash-lite",
+          "pricing": "https://ai.google.dev/gemini-api/docs/pricing",
+          "release": "https://ai.google.dev/gemini-api/docs/changelog"
+        },
+        "verified_date": "2026-09-07"
+      },
+      {
+        "id": "gemini-2.5-flash",
+        "name": "Gemini 2.5 Flash",
+        "release_date": "2025-06-17",
+        "context_length": 1048576,
+        "pricing": {
+          "prompt": "0.0000003",
+          "completion": "0.0000025",
+          "input_cache_read": "0.00000003",
+          "cache_storage_per_million_hour": "1"
+        },
+        "supported_parameters": [
+          "structured_outputs"
+        ],
+        "top_provider": {
+          "max_completion_tokens": 65536
+        },
+        "sources": {
+          "model": "https://ai.google.dev/gemini-api/docs/models/gemini-2.5-flash",
+          "pricing": "https://ai.google.dev/gemini-api/docs/pricing",
+          "release": "https://ai.google.dev/gemini-api/docs/changelog"
+        },
+        "verified_date": "2026-09-07"
+      },
+      {
+        "id": "gemini-2.5-pro",
+        "name": "Gemini 2.5 Pro",
+        "release_date": "2025-06-17",
+        "context_length": 1048576,
+        "pricing": {
+          "prompt": "0.00000125",
+          "completion": "0.00001",
+          "input_cache_read": "0.000000125",
+          "cache_storage_per_million_hour": "4.5"
+        },
+        "supported_parameters": [
+          "structured_outputs"
+        ],
+        "top_provider": {
+          "max_completion_tokens": 65536
+        },
+        "sources": {
+          "model": "https://ai.google.dev/gemini-api/docs/models/gemini-2.5-pro",
+          "pricing": "https://ai.google.dev/gemini-api/docs/pricing",
+          "release": "https://ai.google.dev/gemini-api/docs/changelog"
+        },
+        "verified_date": "2026-09-07",
+        "price_tiers": [
+          {
+            "kind": "longContext",
+            "threshold": 200000,
+            "pricing": {
+              "prompt": "0.0000025",
+              "completion": "0.000015",
+              "input_cache_read": "0.00000025",
+              "cache_storage_per_million_hour": "4.5"
+            }
+          }
+        ]
+      }
+    ],
+    "openai": [
+      {
+        "id": "gpt-6-astra",
+        "name": "GPT-6 Astra",
+        "context_length": 1050000,
+        "pricing": {
+          "prompt": "0.00001",
+          "completion": "0.00005",
+          "input_cache_read": "0.000001",
+          "input_cache_write": "0.0000125"
+        },
+        "supported_parameters": [
+          "structured_outputs"
+        ],
+        "top_provider": {
+          "max_completion_tokens": 128000
+        },
+        "sources": {
+          "model": "https://developers.openai.com/api/docs/models/gpt-6-astra",
+          "pricing": "https://developers.openai.com/api/docs/pricing",
+          "release": "https://developers.openai.com/api/docs/changelog"
+        },
+        "verified_date": "2026-09-30",
+        "release_date": "2026-09-03",
+        "translation_reasoning_effort": "low",
+        "price_tiers": [
+          {
+            "kind": "longContext",
+            "threshold": 272000,
+            "pricing": {
+              "prompt": "0.00002",
+              "completion": "0.000075",
+              "input_cache_read": "0.000002",
+              "input_cache_write": "0.000025"
+            }
+          }
+        ]
+      },
+      {
+        "id": "gpt-6.1-sol",
+        "name": "GPT-6.1 Sol",
+        "context_length": 1050000,
+        "pricing": {
+          "prompt": "0.000002",
+          "completion": "0.00001",
+          "input_cache_read": "0.0000001",
+          "input_cache_write": "0.0000025"
+        },
+        "supported_parameters": [
+          "structured_outputs"
+        ],
+        "top_provider": {
+          "max_completion_tokens": 128000
+        },
+        "sources": {
+          "model": "https://developers.openai.com/api/docs/models/gpt-6.1-sol",
+          "pricing": "https://developers.openai.com/api/docs/pricing",
+          "release": "https://developers.openai.com/api/docs/changelog"
+        },
+        "verified_date": "2026-09-30",
+        "release_date": "2026-09-29",
+        "translation_reasoning_effort": "low",
+        "price_tiers": [
+          {
+            "kind": "longContext",
+            "threshold": 272000,
+            "pricing": {
+              "prompt": "0.000004",
+              "completion": "0.000015",
+              "input_cache_read": "0.0000002",
+              "input_cache_write": "0.000005"
+            }
+          }
+        ]
+      },
+      {
+        "id": "gpt-6-sol",
+        "name": "GPT-6 Sol",
+        "context_length": 1050000,
+        "pricing": {
+          "prompt": "0.000002",
+          "completion": "0.00001",
+          "input_cache_read": "0.0000002",
+          "input_cache_write": "0.0000025"
+        },
+        "supported_parameters": [
+          "structured_outputs"
+        ],
+        "top_provider": {
+          "max_completion_tokens": 128000
+        },
+        "sources": {
+          "model": "https://developers.openai.com/api/docs/models/gpt-6-sol",
+          "pricing": "https://developers.openai.com/api/docs/pricing",
+          "release": "https://developers.openai.com/api/docs/changelog"
+        },
+        "verified_date": "2026-09-30",
+        "release_date": "2026-09-22",
+        "translation_reasoning_effort": "none",
+        "price_tiers": [
+          {
+            "kind": "longContext",
+            "threshold": 272000,
+            "pricing": {
+              "prompt": "0.000004",
+              "completion": "0.000015",
+              "input_cache_read": "0.0000004",
+              "input_cache_write": "0.000005"
+            }
+          }
+        ]
+      },
+      {
+        "id": "gpt-6-luna",
+        "name": "GPT-6 Luna",
+        "context_length": 1050000,
+        "pricing": {
+          "prompt": "0.0000001",
+          "completion": "0.0000005",
+          "input_cache_read": "0.00000001",
+          "input_cache_write": "0.000000125"
+        },
+        "supported_parameters": [
+          "structured_outputs"
+        ],
+        "top_provider": {
+          "max_completion_tokens": 128000
+        },
+        "sources": {
+          "model": "https://developers.openai.com/api/docs/models/gpt-6-luna",
+          "pricing": "https://developers.openai.com/api/docs/pricing",
+          "release": "https://developers.openai.com/api/docs/changelog"
+        },
+        "verified_date": "2026-09-30",
+        "release_date": "2026-09-22",
+        "translation_reasoning_effort": "none",
+        "price_tiers": [
+          {
+            "kind": "longContext",
+            "threshold": 272000,
+            "pricing": {
+              "prompt": "0.0000002",
+              "completion": "0.00000075",
+              "input_cache_read": "0.00000002",
+              "input_cache_write": "0.00000025"
+            }
+          }
+        ]
+      },
+      {
+        "id": "gpt-5.6-sol",
+        "name": "GPT-5.6 Sol",
+        "context_length": 1050000,
+        "pricing": {
+          "prompt": "0.000004",
+          "completion": "0.00002",
+          "input_cache_read": "0.0000004",
+          "input_cache_write": "0.000005"
+        },
+        "supported_parameters": [
+          "structured_outputs"
+        ],
+        "top_provider": {
+          "max_completion_tokens": 128000
+        },
+        "sources": {
+          "model": "https://developers.openai.com/api/docs/models/gpt-5.6-sol",
+          "pricing": "https://developers.openai.com/api/docs/pricing",
+          "release": "https://developers.openai.com/api/docs/changelog"
+        },
+        "verified_date": "2026-09-07",
+        "release_date": "2026-07-09",
+        "translation_reasoning_effort": "none",
+        "price_tiers": [
+          {
+            "kind": "longContext",
+            "threshold": 272000,
+            "pricing": {
+              "prompt": "0.000008",
+              "completion": "0.00003",
+              "input_cache_read": "0.0000008",
+              "input_cache_write": "0.00001"
+            }
+          }
+        ],
+        "pricing_note": "translation.models.solPromotion"
+      },
+      {
+        "id": "gpt-5.6-terra",
+        "name": "GPT-5.6 Terra",
+        "context_length": 1050000,
+        "pricing": {
+          "prompt": "0.000002",
+          "completion": "0.000012",
+          "input_cache_read": "0.0000002",
+          "input_cache_write": "0.0000025"
+        },
+        "supported_parameters": [
+          "structured_outputs"
+        ],
+        "top_provider": {
+          "max_completion_tokens": 128000
+        },
+        "sources": {
+          "model": "https://developers.openai.com/api/docs/models/gpt-5.6-terra",
+          "pricing": "https://developers.openai.com/api/docs/pricing",
+          "release": "https://developers.openai.com/api/docs/changelog"
+        },
+        "verified_date": "2026-09-07",
+        "release_date": "2026-07-09",
+        "translation_reasoning_effort": "none",
+        "price_tiers": [
+          {
+            "kind": "longContext",
+            "threshold": 272000,
+            "pricing": {
+              "prompt": "0.000004",
+              "completion": "0.000018",
+              "input_cache_read": "0.0000004",
+              "input_cache_write": "0.000005"
+            }
+          }
+        ]
+      },
+      {
+        "id": "gpt-5.6-luna",
+        "name": "GPT-5.6 Luna",
+        "context_length": 1050000,
+        "pricing": {
+          "prompt": "0.0000002",
+          "completion": "0.0000012",
+          "input_cache_read": "0.00000002",
+          "input_cache_write": "0.00000025"
+        },
+        "supported_parameters": [
+          "structured_outputs"
+        ],
+        "top_provider": {
+          "max_completion_tokens": 128000
+        },
+        "sources": {
+          "model": "https://developers.openai.com/api/docs/models/gpt-5.6-luna",
+          "pricing": "https://developers.openai.com/api/docs/pricing",
+          "release": "https://developers.openai.com/api/docs/changelog"
+        },
+        "verified_date": "2026-09-07",
+        "release_date": "2026-07-09",
+        "translation_reasoning_effort": "none",
+        "price_tiers": [
+          {
+            "kind": "longContext",
+            "threshold": 272000,
+            "pricing": {
+              "prompt": "0.0000004",
+              "completion": "0.0000018",
+              "input_cache_read": "0.00000004",
+              "input_cache_write": "0.0000005"
+            }
+          }
+        ]
+      },
+      {
+        "id": "gpt-5.5",
+        "name": "GPT-5.5",
+        "context_length": 1050000,
+        "pricing": {
+          "prompt": "0.000005",
+          "completion": "0.00003",
+          "input_cache_read": "0.0000005"
+        },
+        "supported_parameters": [
+          "structured_outputs"
+        ],
+        "top_provider": {
+          "max_completion_tokens": 128000
+        },
+        "sources": {
+          "model": "https://developers.openai.com/api/docs/models/gpt-5.5",
+          "pricing": "https://developers.openai.com/api/docs/pricing",
+          "release": "https://developers.openai.com/api/docs/changelog"
+        },
+        "verified_date": "2026-09-07",
+        "release_date": "2026-04-24",
+        "translation_reasoning_effort": "none",
+        "price_tiers": [
+          {
+            "kind": "longContext",
+            "threshold": 272000,
+            "pricing": {
+              "prompt": "0.00001",
+              "completion": "0.000045",
+              "input_cache_read": "0.000001"
+            }
+          }
+        ]
+      },
+      {
+        "id": "gpt-5.5-pro",
+        "name": "GPT-5.5 Pro",
+        "context_length": 1050000,
+        "pricing": {
+          "prompt": "0.00003",
+          "completion": "0.00018"
+        },
+        "supported_parameters": [
+          "structured_outputs"
+        ],
+        "top_provider": {
+          "max_completion_tokens": 128000
+        },
+        "sources": {
+          "model": "https://developers.openai.com/api/docs/models/gpt-5.5-pro",
+          "pricing": "https://developers.openai.com/api/docs/pricing",
+          "release": "https://developers.openai.com/api/docs/changelog"
+        },
+        "verified_date": "2026-09-07",
+        "release_date": "2026-04-24",
+        "translation_reasoning_effort": "medium",
+        "price_tiers": [
+          {
+            "kind": "longContext",
+            "threshold": 272000,
+            "pricing": {
+              "prompt": "0.00006",
+              "completion": "0.00027"
+            }
+          }
+        ]
+      },
+      {
+        "id": "gpt-5.4",
+        "name": "GPT-5.4",
+        "context_length": 1050000,
+        "pricing": {
+          "prompt": "0.0000025",
+          "completion": "0.000015",
+          "input_cache_read": "0.00000025"
+        },
+        "supported_parameters": [
+          "structured_outputs"
+        ],
+        "top_provider": {
+          "max_completion_tokens": 128000
+        },
+        "sources": {
+          "model": "https://developers.openai.com/api/docs/models/gpt-5.4",
+          "pricing": "https://developers.openai.com/api/docs/pricing",
+          "release": "https://developers.openai.com/api/docs/changelog"
+        },
+        "verified_date": "2026-09-07",
+        "release_date": "2026-03-05",
+        "translation_reasoning_effort": "none",
+        "price_tiers": [
+          {
+            "kind": "longContext",
+            "threshold": 272000,
+            "pricing": {
+              "prompt": "0.000005",
+              "completion": "0.0000225",
+              "input_cache_read": "0.0000005"
+            }
+          }
+        ]
+      },
+      {
+        "id": "gpt-5.4-pro",
+        "name": "GPT-5.4 Pro",
+        "context_length": 1050000,
+        "pricing": {
+          "prompt": "0.00003",
+          "completion": "0.00018"
+        },
+        "supported_parameters": [],
+        "top_provider": {
+          "max_completion_tokens": 128000
+        },
+        "sources": {
+          "model": "https://developers.openai.com/api/docs/models/gpt-5.4-pro",
+          "pricing": "https://developers.openai.com/api/docs/pricing",
+          "release": "https://developers.openai.com/api/docs/changelog"
+        },
+        "verified_date": "2026-09-07",
+        "release_date": "2026-03-05",
+        "translation_reasoning_effort": "medium",
+        "price_tiers": [
+          {
+            "kind": "longContext",
+            "threshold": 272000,
+            "pricing": {
+              "prompt": "0.00006",
+              "completion": "0.00027"
+            }
+          }
+        ]
+      },
+      {
+        "id": "gpt-5.4-mini",
+        "name": "GPT-5.4 Mini",
+        "context_length": 400000,
+        "pricing": {
+          "prompt": "0.00000075",
+          "completion": "0.0000045",
+          "input_cache_read": "0.000000075"
+        },
+        "supported_parameters": [
+          "structured_outputs"
+        ],
+        "top_provider": {
+          "max_completion_tokens": 128000
+        },
+        "sources": {
+          "model": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+          "pricing": "https://developers.openai.com/api/docs/pricing",
+          "release": "https://developers.openai.com/api/docs/changelog"
+        },
+        "verified_date": "2026-09-07",
+        "release_date": "2026-03-17",
+        "translation_reasoning_effort": "none"
+      },
+      {
+        "id": "gpt-5.4-nano",
+        "name": "GPT-5.4 nano",
+        "context_length": 400000,
+        "pricing": {
+          "prompt": "0.0000002",
+          "completion": "0.00000125",
+          "input_cache_read": "0.00000002"
+        },
+        "supported_parameters": [
+          "structured_outputs"
+        ],
+        "top_provider": {
+          "max_completion_tokens": 128000
+        },
+        "sources": {
+          "model": "https://developers.openai.com/api/docs/models/gpt-5.4-nano",
+          "pricing": "https://developers.openai.com/api/docs/pricing",
+          "release": "https://developers.openai.com/api/docs/changelog"
+        },
+        "verified_date": "2026-09-07",
+        "release_date": "2026-03-17",
+        "translation_reasoning_effort": "none"
+      },
+      {
+        "id": "gpt-5.3-codex",
+        "name": "GPT-5.3-Codex",
+        "context_length": 400000,
+        "pricing": {
+          "prompt": "0.00000175",
+          "completion": "0.000014",
+          "input_cache_read": "0.000000175"
+        },
+        "supported_parameters": [
+          "structured_outputs"
+        ],
+        "top_provider": {
+          "max_completion_tokens": 128000
+        },
+        "sources": {
+          "model": "https://developers.openai.com/api/docs/models/gpt-5.3-codex",
+          "pricing": "https://developers.openai.com/api/docs/pricing",
+          "release": "https://developers.openai.com/api/docs/changelog"
+        },
+        "verified_date": "2026-09-07",
+        "release_date": "2026-02-24",
+        "translation_reasoning_effort": "low"
+      },
+      {
+        "id": "gpt-5.2",
+        "name": "GPT-5.2",
+        "context_length": 400000,
+        "pricing": {
+          "prompt": "0.00000175",
+          "completion": "0.000014",
+          "input_cache_read": "0.000000175"
+        },
+        "supported_parameters": [
+          "structured_outputs"
+        ],
+        "top_provider": {
+          "max_completion_tokens": 128000
+        },
+        "sources": {
+          "model": "https://developers.openai.com/api/docs/models/gpt-5.2",
+          "pricing": "https://developers.openai.com/api/docs/pricing",
+          "release": "https://developers.openai.com/api/docs/changelog"
+        },
+        "verified_date": "2026-09-07",
+        "release_date": "2025-12-11",
+        "translation_reasoning_effort": "none"
+      },
+      {
+        "id": "gpt-5.2-pro",
+        "name": "GPT-5.2 Pro",
+        "context_length": 400000,
+        "pricing": {
+          "prompt": "0.000021",
+          "completion": "0.000168"
+        },
+        "supported_parameters": [],
+        "top_provider": {
+          "max_completion_tokens": 128000
+        },
+        "sources": {
+          "model": "https://developers.openai.com/api/docs/models/gpt-5.2-pro",
+          "pricing": "https://developers.openai.com/api/docs/pricing",
+          "release": "https://developers.openai.com/api/docs/changelog"
+        },
+        "verified_date": "2026-09-07",
+        "release_date": "2025-12-11"
+      },
+      {
+        "id": "gpt-5.1",
+        "name": "GPT-5.1",
+        "context_length": 400000,
+        "pricing": {
+          "prompt": "0.00000125",
+          "completion": "0.00001",
+          "input_cache_read": "0.000000125"
+        },
+        "supported_parameters": [
+          "structured_outputs"
+        ],
+        "top_provider": {
+          "max_completion_tokens": 128000
+        },
+        "sources": {
+          "model": "https://developers.openai.com/api/docs/models/gpt-5.1",
+          "pricing": "https://developers.openai.com/api/docs/pricing",
+          "release": "https://developers.openai.com/api/docs/changelog"
+        },
+        "verified_date": "2026-09-07",
+        "release_date": "2025-11-13",
+        "translation_reasoning_effort": "none"
+      },
+      {
+        "id": "gpt-5",
+        "name": "GPT-5",
+        "context_length": 400000,
+        "pricing": {
+          "prompt": "0.00000125",
+          "completion": "0.00001",
+          "input_cache_read": "0.000000125"
+        },
+        "supported_parameters": [
+          "structured_outputs"
+        ],
+        "top_provider": {
+          "max_completion_tokens": 128000
+        },
+        "sources": {
+          "model": "https://developers.openai.com/api/docs/models/gpt-5",
+          "pricing": "https://developers.openai.com/api/docs/pricing",
+          "release": "https://developers.openai.com/api/docs/changelog"
+        },
+        "verified_date": "2026-09-07",
+        "release_date": "2025-08-07",
+        "translation_reasoning_effort": "low"
+      },
+      {
+        "id": "gpt-5-mini",
+        "name": "GPT-5 Mini",
+        "context_length": 400000,
+        "pricing": {
+          "prompt": "0.00000025",
+          "completion": "0.000002",
+          "input_cache_read": "0.000000025"
+        },
+        "supported_parameters": [
+          "structured_outputs"
+        ],
+        "top_provider": {
+          "max_completion_tokens": 128000
+        },
+        "sources": {
+          "model": "https://developers.openai.com/api/docs/models/gpt-5-mini",
+          "pricing": "https://developers.openai.com/api/docs/pricing",
+          "release": "https://developers.openai.com/api/docs/changelog"
+        },
+        "verified_date": "2026-09-07",
+        "release_date": "2025-08-07"
+      },
+      {
+        "id": "gpt-5-nano",
+        "name": "GPT-5 nano",
+        "context_length": 400000,
+        "pricing": {
+          "prompt": "0.00000005",
+          "completion": "0.0000004",
+          "input_cache_read": "0.000000005"
+        },
+        "supported_parameters": [
+          "structured_outputs"
+        ],
+        "top_provider": {
+          "max_completion_tokens": 128000
+        },
+        "sources": {
+          "model": "https://developers.openai.com/api/docs/models/gpt-5-nano",
+          "pricing": "https://developers.openai.com/api/docs/pricing",
+          "release": "https://developers.openai.com/api/docs/changelog"
+        },
+        "verified_date": "2026-09-07",
+        "release_date": "2025-08-07"
+      },
+      {
+        "id": "gpt-5-pro",
+        "name": "GPT-5 Pro",
+        "context_length": 400000,
+        "pricing": {
+          "prompt": "0.000015",
+          "completion": "0.00012"
+        },
+        "supported_parameters": [
+          "structured_outputs"
+        ],
+        "top_provider": {
+          "max_completion_tokens": 272000
+        },
+        "sources": {
+          "model": "https://developers.openai.com/api/docs/models/gpt-5-pro",
+          "pricing": "https://developers.openai.com/api/docs/pricing",
+          "release": "https://developers.openai.com/api/docs/changelog"
+        },
+        "verified_date": "2026-09-07",
+        "release_date": "2025-10-06",
+        "translation_reasoning_effort": "high"
+      },
+      {
+        "id": "o3-pro",
+        "name": "o3-pro",
+        "context_length": 200000,
+        "pricing": {
+          "prompt": "0.00002",
+          "completion": "0.00008"
+        },
+        "supported_parameters": [
+          "structured_outputs"
+        ],
+        "top_provider": {
+          "max_completion_tokens": 100000
+        },
+        "sources": {
+          "model": "https://developers.openai.com/api/docs/models/o3-pro",
+          "pricing": "https://developers.openai.com/api/docs/pricing",
+          "release": "https://developers.openai.com/api/docs/changelog"
+        },
+        "verified_date": "2026-09-07",
+        "release_date": "2025-06-10"
+      },
+      {
+        "id": "o3",
+        "name": "o3",
+        "context_length": 200000,
+        "pricing": {
+          "prompt": "0.000002",
+          "completion": "0.000008",
+          "input_cache_read": "0.0000005"
+        },
+        "supported_parameters": [
+          "structured_outputs"
+        ],
+        "top_provider": {
+          "max_completion_tokens": 100000
+        },
+        "sources": {
+          "model": "https://developers.openai.com/api/docs/models/o3",
+          "pricing": "https://developers.openai.com/api/docs/pricing",
+          "release": "https://developers.openai.com/api/docs/changelog"
+        },
+        "verified_date": "2026-09-07",
+        "release_date": "2025-04-16"
+      },
+      {
+        "id": "gpt-4.1",
+        "name": "GPT-4.1",
+        "context_length": 1047576,
+        "pricing": {
+          "prompt": "0.000002",
+          "completion": "0.000008",
+          "input_cache_read": "0.0000005"
+        },
+        "supported_parameters": [
+          "structured_outputs"
+        ],
+        "top_provider": {
+          "max_completion_tokens": 32768
+        },
+        "sources": {
+          "model": "https://developers.openai.com/api/docs/models/gpt-4.1",
+          "pricing": "https://developers.openai.com/api/docs/pricing",
+          "release": "https://developers.openai.com/api/docs/changelog"
+        },
+        "verified_date": "2026-09-07",
+        "release_date": "2025-04-14"
+      },
+      {
+        "id": "gpt-4.1-mini",
+        "name": "GPT-4.1 Mini",
+        "context_length": 1047576,
+        "pricing": {
+          "prompt": "0.0000004",
+          "completion": "0.0000016",
+          "input_cache_read": "0.0000001"
+        },
+        "supported_parameters": [
+          "structured_outputs"
+        ],
+        "top_provider": {
+          "max_completion_tokens": 32768
+        },
+        "sources": {
+          "model": "https://developers.openai.com/api/docs/models/gpt-4.1-mini",
+          "pricing": "https://developers.openai.com/api/docs/pricing",
+          "release": "https://developers.openai.com/api/docs/changelog"
+        },
+        "verified_date": "2026-09-07",
+        "release_date": "2025-04-14"
+      },
+      {
+        "id": "gpt-4o-mini",
+        "name": "GPT-4o Mini",
+        "context_length": 128000,
+        "pricing": {
+          "prompt": "0.00000015",
+          "completion": "0.0000006",
+          "input_cache_read": "0.000000075"
+        },
+        "supported_parameters": [
+          "structured_outputs"
+        ],
+        "top_provider": {
+          "max_completion_tokens": 16384
+        },
+        "sources": {
+          "model": "https://developers.openai.com/api/docs/models/gpt-4o-mini",
+          "pricing": "https://developers.openai.com/api/docs/pricing",
+          "release": "https://developers.openai.com/api/docs/changelog"
+        },
+        "verified_date": "2026-09-07",
+        "release_date": "2024-07-18"
+      },
+      {
+        "id": "gpt-4o",
+        "name": "GPT-4o",
+        "context_length": 128000,
+        "pricing": {
+          "prompt": "0.0000025",
+          "completion": "0.00001",
+          "input_cache_read": "0.00000125"
+        },
+        "supported_parameters": [
+          "structured_outputs"
+        ],
+        "top_provider": {
+          "max_completion_tokens": 16384
+        },
+        "sources": {
+          "model": "https://developers.openai.com/api/docs/models/gpt-4o",
+          "pricing": "https://developers.openai.com/api/docs/pricing",
+          "release": "https://developers.openai.com/api/docs/changelog"
+        },
+        "verified_date": "2026-09-07",
+        "release_date": "2024-05-13"
+      },
+      {
+        "id": "chat-latest",
+        "name": "Chat Latest",
+        "context_length": 400000,
+        "pricing": {
+          "prompt": "0.000005",
+          "completion": "0.00003",
+          "input_cache_read": "0.0000005"
+        },
+        "supported_parameters": [
+          "structured_outputs"
+        ],
+        "top_provider": {
+          "max_completion_tokens": 128000
+        },
+        "sources": {
+          "model": "https://developers.openai.com/api/docs/models/chat-latest",
+          "pricing": "https://developers.openai.com/api/docs/pricing",
+          "release": "https://developers.openai.com/api/docs/changelog"
+        },
+        "verified_date": "2026-09-07",
+        "version_date": "2026-08-06",
+        "pricing_note": "translation.models.chatAlias"
+      }
+    ],
+    "deepseek": [
+      {
+        "id": "deepseek-flash",
+        "name": "DeepSeek V4.1 Flash",
+        "release_date": "2026-09-10",
+        "context_length": 1000000,
+        "pricing": {
+          "prompt": "0.0000003",
+          "completion": "0.0000012",
+          "input_cache_read": "0.000000006"
+        },
+        "price_tiers": [
+          {
+            "kind": "offPeak",
+            "pricing": {
+              "prompt": "0.00000015",
+              "completion": "0.0000006",
+              "input_cache_read": "0.000000003"
+            }
+          }
+        ],
+        "pricing_note": "translation.models.deepseekPeak",
+        "supported_parameters": [
+          "response_format"
+        ],
+        "top_provider": {
+          "max_completion_tokens": 384000
+        },
+        "sources": {
+          "model": "https://api-docs.deepseek.com/quick_start/pricing/",
+          "pricing": "https://api-docs.deepseek.com/quick_start/pricing/",
+          "release": "https://api-docs.deepseek.com/updates/"
+        },
+        "verified_date": "2026-09-30",
+        "release_label": "version"
+      },
+      {
+        "id": "deepseek-v4-pro",
+        "name": "DeepSeek V4 Pro (0813)",
+        "release_date": "2026-08-13",
+        "context_length": 1000000,
+        "pricing": {
+          "prompt": "0.00000132",
+          "completion": "0.00000396",
+          "input_cache_read": "0.000000044"
+        },
+        "price_tiers": [
+          {
+            "kind": "offPeak",
+            "pricing": {
+              "prompt": "0.00000066",
+              "completion": "0.00000198",
+              "input_cache_read": "0.000000022"
+            }
+          }
+        ],
+        "pricing_note": "translation.models.deepseekPeak",
+        "supported_parameters": [
+          "response_format"
+        ],
+        "top_provider": {
+          "max_completion_tokens": 384000
+        },
+        "sources": {
+          "model": "https://api-docs.deepseek.com/quick_start/pricing/",
+          "pricing": "https://api-docs.deepseek.com/quick_start/pricing/",
+          "release": "https://api-docs.deepseek.com/updates/"
+        },
+        "verified_date": "2026-09-30",
+        "release_label": "version"
+      }
+    ]
+  }
+}

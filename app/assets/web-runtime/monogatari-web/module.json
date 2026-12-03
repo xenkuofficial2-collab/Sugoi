@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "engineID": "monogatari-web",
+  "displayName": "Monogatari",
+  "variants": [
+    "monogatari-v2",
+    "monogatari-v1"
+  ],
+  "exactSuppliedRuntime": true,
+  "bridgeNamespace": "monogatari",
+  "services": [
+    "detector",
+    "importer",
+    "executionBinding",
+    "launchPreparer",
+    "sessionFactory",
+    "metadata",
+    "gameData",
+    "saves",
+    "screenshots",
+    "controls",
+    "settings",
+    "diagnostics",
+    "persistentWebState"
+  ],
+  "capabilities": [
+    "canvas",
+    "webaudio",
+    "video",
+    "indexedDB",
+    "screenshots",
+    "controllers",
+    "keyboard",
+    "pointer",
+    "touch",
+    "ime"
+  ],
+  "profileCatalog": "profiles/catalog.json",
+  "overlayCatalog": "overlays/catalog.json",
+  "patchCatalog": "patches/catalog.json",
+  "settings": [
+    {
+      "key": "monogatari.platform",
+      "type": "enum",
+      "default": "desktop",
+      "values": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "key": "monogatari.consoleCapture",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "key": "monogatari.compatibilityFixes",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "key": "monogatari.screenFilter",
+      "type": "enum",
+      "default": "automatic",
+      "values": [
+        "automatic",
+        "nearest",
+        "bilinear",
+        "scanlines"
+      ]
+    }
+  ]
+}

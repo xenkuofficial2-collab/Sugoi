@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "engineID": "monogatari-web",
+  "profiles": [
+    {
+      "id": "monogatari-web/monogatari-v2/standard",
+      "variant": "monogatari-v2",
+      "overlays": []
+    },
+    {
+      "id": "monogatari-web/monogatari-v1/standard",
+      "variant": "monogatari-v1",
+      "overlays": []
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "provenance": "Known-issue fixes for Monogatari visual novels.",
+  "extensions": [
+    "js",
+    "mjs",
+    "html",
+    "htm",
+    "css",
+    "json"
+  ],
+  "pluginDirectories": [
+    "js"
+  ],
+  "patches": [],
+  "neutralizations": []
+}

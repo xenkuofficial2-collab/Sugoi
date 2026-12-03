@@ -1,0 +1,276 @@
+{
+  "schema": 1,
+  "provenance": "Rules marked joiplay- are ported from JoiPlay 1.21.000 (assets/patches.json key rpgmmv, and the script blocklist in the html request handler), used under the JoiPlay license.",
+  "patches": [
+    {
+      "id": "joiplay-fossil-priority",
+      "comment": "FOSSIL refuses to run unless it is the first plugin; injected runtime plugins can precede it.",
+      "match": "$plugins[0].name!=='FOSSIL'",
+      "replacement": "false"
+    },
+    {
+      "id": "joiplay-yanfly-display-error",
+      "comment": "Log Yanfly note-tag evaluation errors instead of opening desktop developer tools.",
+      "match": "Yanfly.Util.displayError(",
+      "replacement": "console.log("
+    },
+    {
+      "id": "joiplay-fps-meter",
+      "comment": "Some games do not ship js/libs/fpsmeter.js.",
+      "match": "this._createFPSMeter();",
+      "replacement": "try{this._createFPSMeter();}catch(e){}"
+    },
+    {
+      "id": "farmers-dream-last-save-index",
+      "comment": "Farmer's Dream reads a save index before it exists. JoiPlay's version joins the checks with ||, which still dereferences null.",
+      "match": "if (ConfigManager._lastSaveIndex[1] != null) {",
+      "replacement": "if (ConfigManager._lastSaveIndex != null && ConfigManager._lastSaveIndex[1] != null) {"
+    },
+    {
+      "id": "joiplay-nupu-loadidset",
+      "comment": "Define a variable the plugin uses but never declares.",
+      "match": "var configonFlg = false; //ロード表示",
+      "replacement": "var configonFlg = false; //ロード表示\nvar loadidset = 0;"
+    },
+    {
+      "id": "joiplay-nupu-save-load-menu-flag",
+      "comment": "Define a variable the plugin uses but never declares.",
+      "match": "var NupuAGActionFlg = false; //アクションパート時true;",
+      "replacement": "var NupuAGActionFlg = false; //アクションパート時true;\nvar SaveLoadMenuFlg = false;"
+    },
+    {
+      "id": "joiplay-pc-chrome",
+      "comment": "Take plugins' desktop Chrome branch.",
+      "match": "Utils.isPcChrome()",
+      "replacement": "true"
+    },
+    {
+      "id": "joiplay-game-switches-null",
+      "comment": "$gameSwitches is null before a game is created or loaded.",
+      "match": "|| $gameSwitches.value(133)",
+      "replacement": "|| ($gameSwitches && $gameSwitches.value(133))"
+    },
+    {
+      "id": "joiplay-frame-bitmap",
+      "comment": "Check this._bitmap before reading its members.",
+      "match": "(this._frame.width === 0 && this._frame.height === 0)",
+      "replacement": "(this._frame.width === 0 && this._frame.height === 0 && this._bitmap)"
+    },
+    {
+      "id": "joiplay-luna-fonts-parameter",
+      "comment": "LunaFonts parses an absent fonts parameter.",
+      "match": "let parsedFonts = JsonEx.parse(params[\"fonts\"])",
+      "replacement": "let fjson = \"[]\"; if(params[\"fonts\"]){fjson = params[\"fonts\"];} let parsedFonts = JsonEx.parse(fjson)"
+    },
+    {
+      "id": "joiplay-brython-node",
+      "comment": "Brython takes its Node.js path when process.release is present.",
+      "match": "$B.isNode=(typeof process !=='undefined')&&(process.release.name==='node')",
+      "replacement": "$B.isNode=false"
+    },
+    {
+      "id": "joiplay-decrypter-plaintext",
+      "comment": "Encrypted games often ship some unencrypted files under encrypted names; use their bytes as they are.",
+      "match": "throw new Error(\"Header is wrong\");",
+      "replacement": "return arrayBuffer;"
+    },
+    {
+      "id": "joiplay-movie-picture-draw-video",
+      "comment": "MoviePicture: draw video frames instead of using a video texture.",
+      "match": "return Bitmap_Video;",
+      "replacement": "return Bitmap_DrawVideo;"
+    },
+    {
+      "id": "joiplay-sex-ticket-light-alias",
+      "comment": "The plugin aliases Sprite_Light.prototype.update and then replaces the method that alias calls.",
+      "requires": ["let NupuSetting_Sprite_LightUpdate = Sprite_Light.prototype.update;"],
+      "match": "let NupuSetting_Sprite_LightUpdate = Sprite_Light.prototype.update;",
+      "replacement": ""
+    },
+    {
+      "id": "joiplay-sex-ticket-light-update",
+      "comment": "Second half of the fix above; only in the file that has the alias.",
+      "requires": ["let NupuSetting_Sprite_LightUpdate = Sprite_Light.prototype.update;"],
+      "match": "Sprite_Light.prototype.update = function () {",
+      "replacement": "Sprite_LightUpdate = function () {"
+    },
+    {
+      "id": "joiplay-make-font-name-text",
+      "comment": "Some window contents bitmaps lack _makeFontNameText.",
+      "match": "this.contents.context.font = this.contents._makeFontNameText();",
+      "replacement": "if(typeof this.contents._makeFontNameText == 'function' ) {this.contents.context.font = this.contents._makeFontNameText();} else {this.contents.context.font = '40px sans-serif'}"
+    },
+    {
+      "id": "x-eventlabels-mv-plugin-command-forwarding-v1",
+      "comment": "The alias drops the command argument when forwarding.",
+      "files": ["x_eventlabels_mv.js"],
+      "requires": [
+        "Game_Interpreter.prototype.pluginCommand = function (command, args)",
+        "const aliasPluginCommand = Game_Interpreter.prototype.pluginCommand"
+      ],
+      "match": "aliasPluginCommand.call(this, args);",
+      "replacement": "aliasPluginCommand.call(this, command, args);",
+      "occurrences": 1
+    },
+    {
+      "id": "cyclone-maps-mv-map-name-window-v1",
+      "comment": "MZ has mapNameWindowRect. MV's Window_MapName constructor ignores its argument, so undefined keeps the MV construction path.",
+      "files": ["cyclone-maps.js"],
+      "requires": ["class WindowRegionName extends Window_MapName", "createRegionNameWindow()"],
+      "match": "const rect = this.mapNameWindowRect();",
+      "replacement": "const rect = typeof this.mapNameWindowRect === 'function' ? this.mapNameWindowRect() : undefined;",
+      "occurrences": 1
+    },
+    {
+      "id": "mzui-runtime-http-document-v1",
+      "comment": "MZUIRuntime insists on a file: (or NW.js chrome-extension:) document before reading data/ui-scenes. Served over http, it takes its own working-directory path, which the desktop filesystem validates as the game folder.",
+      "files": ["mzuiruntime.js"],
+      "requires": ["function resolveDocumentEngineRoot(fs, path)"],
+      "match": "if (location.protocol && location.protocol !== 'file:') throw new Error('RPG Maker app document must use the file protocol.');",
+      "replacement": "if (location.protocol && location.protocol !== 'file:') return null;",
+      "occurrences": 1
+    },
+    {
+      "id": "android-webgl-fix-texture-cache-own-property-v1",
+      "comment": "PIXI's TextureCache is Object.create(null) and has no hasOwnProperty in any browser.",
+      "files": ["androidwebglfix.js"],
+      "match": "PIXI.utils.TextureCache.hasOwnProperty(key)",
+      "replacement": "Object.prototype.hasOwnProperty.call(PIXI.utils.TextureCache, key)"
+    },
+    {
+      "id": "title-video-late-metadata-v1",
+      "comment": "Scene_Title.terminate sets vid to null; metadata that arrives after leaving the title (a converted .webm is slower than NW.js) read vid.duration.",
+      "files": ["titlevideo.js"],
+      "requires": ["vid = null;"],
+      "match": "vid.addEventListener('loadedmetadata', function() {",
+      "replacement": "vid.addEventListener('loadedmetadata', function() { if (!vid) return;",
+      "occurrences": 1
+    },
+    {
+      "id": "movie-picture-replaced-video-v1",
+      "comment": "A video picture replaced by a still picture before its video loaded still ran prepareVideo on the still bitmap (setCurrentTime is not a function).",
+      "files": ["moviepicture.js"],
+      "requires": ["Bitmap.prototype.isVideo = function() {"],
+      "match": "Sprite_Picture.prototype.prepareVideo = function() {",
+      "replacement": "Sprite_Picture.prototype.prepareVideo = function() { if (!this.isVideoPicture()) return;",
+      "occurrences": 1
+    },
+    {
+      "id": "galv-gallery-web-shared-load-v1",
+      "comment": "The browser-storage branch of loadSharedData calls loadFromWebSharedStorage, which the plugin never defines (only the NW.js file branch was written). StorageManager.load then throws for every slot: the save index reads as empty, Continue and every load slot stay disabled, and loadGame fails right after a save. Read back the 'RPG Shared' key that saveToWebSharedStorage writes.",
+      "files": ["galv_gallery.js"],
+      "requires": ["StorageManager.saveToWebSharedStorage = function (json) {", "var key = 'RPG Shared';"],
+      "match": "Galv.LWG.tempSharedData = this.loadFromWebSharedStorage() || '';",
+      "replacement": "Galv.LWG.tempSharedData = (typeof this.loadFromWebSharedStorage === 'function' ? this.loadFromWebSharedStorage() : LZString.decompressFromBase64(localStorage.getItem('RPG Shared') || '')) || '';",
+      "occurrences": 1
+    },
+    {
+      "id": "galv-gallery-web-shared-save-v1",
+      "comment": "The browser-storage branch of saveSharedData passes the shared JSON to saveToWebStorage(savefileId, json) as the slot id, so the gallery unlocks are written to a junk key and never kept. Use the plugin's own saveToWebSharedStorage, which writes 'RPG Shared'.",
+      "files": ["galv_gallery.js"],
+      "requires": ["StorageManager.saveSharedData = function () {", "StorageManager.saveToWebSharedStorage = function (json) {"],
+      "match": "this.saveToWebStorage(json);",
+      "replacement": "this.saveToWebSharedStorage(json);",
+      "occurrences": 1
+    },
+    {
+      "id": "auramz-colored-names-empty-list-v1",
+      "comment": "AuraMZ colored_names parses its 'Name Color' list with JSON.parse at load. A game that leaves the list empty in plugins.js stores an empty string, so the parse throws 'Unexpected EOF' and the game stops at launch, also on desktop. Read an empty list as no name colors.",
+      "files": ["colored_names.js"],
+      "requires": ["PluginManager.parameters(\"colored_names\")"],
+      "match": "JSON.parse(PARAMS[\"Name Color\"]);",
+      "replacement": "JSON.parse(PARAMS[\"Name Color\"] || \"[]\");",
+      "occurrences": 1
+    },
+    {
+      "id": "auramz-standing-images-empty-name-map-v1",
+      "comment": "AuraMZ standing_images parses its 'Name Mappings' list with JSON.parse at load, and again for each setNameMap command. A game that leaves the list empty in plugins.js stores an empty string, so the parse throws 'Unexpected EOF' and the game stops at launch, also on desktop. Read an empty list as no name mappings.",
+      "files": ["standing_images.js"],
+      "requires": ["AuraMZ.StandingImages.setNameMap = function(nameMapString) {", "PARAMS[\"Name Mappings\"]"],
+      "match": "const NAME_MAP = JSON.parse(nameMapString);",
+      "replacement": "const NAME_MAP = JSON.parse(nameMapString || \"[]\");",
+      "occurrences": 1
+    },
+    {
+      "id": "sceneglossary-getmetavalue-null-guard-v1",
+      "comment": "Triacontane's SceneGlossary defines a closure-local getMetaValue(object, name) that reads object.meta.hasOwnProperty without guarding null/undefined item records (e.g. missing database slots or cleared glossary selection). Return undefined when object or object.meta is absent.",
+      "files": ["sceneglossary.js"],
+      "requires": ["var getMetaValue = function(object, name) {"],
+      "match": "return object.meta.hasOwnProperty(metaTagName) ? object.meta[metaTagName] : undefined;",
+      "replacement": "return object && object.meta && object.meta.hasOwnProperty(metaTagName) ? object.meta[metaTagName] : undefined;",
+      "occurrences": 1
+    },
+    {
+      "id": "chimaki-battleani-readdir-outer-guard-v1",
+      "comment": "ChimakiBattleAni.js calls fs.readdir(lastPath, (err, file) => ...) and immediately iterates file.forEach without checking err. Guard missing or unreadable img/ani directories so the callback returns cleanly instead of throwing TypeError.",
+      "files": ["chimakibattleani.js"],
+      "requires": ["fs.readdir(lastPath, (err, file ) => {", "file2List.forEach("],
+      "match": "fs.readdir(lastPath, (err, file ) => {",
+      "replacement": "fs.readdir(lastPath, (err, file ) => { if (err || !Array.isArray(file)) return;",
+      "occurrences": 1
+    },
+    {
+      "id": "chimaki-battleani-readdir-inner-guard-v1",
+      "comment": "ChimakiBattleAni.js calls fs.readdir(lastPath + '/' + f, (err, file2List) => ...) for every entry in img/ani, skipping only DS_Store. Regular files inside img/ani (such as .nomedia, Thumbs.db, or desktop.ini in repacks) fail with ENOTDIR, leaving file2List undefined and crashing line 293 (file2List.forEach). Guard err/undefined file2List and skip hidden or junk non-image entries.",
+      "files": ["chimakibattleani.js"],
+      "requires": ["fs.readdir(lastPath, (err, file ) => {", "file2List.forEach("],
+      "match": "fs.readdir(lastPath + \"/\" + f,  (err, file2List) => {",
+      "replacement": "fs.readdir(lastPath + \"/\" + f,  (err, file2List) => { if (err || !Array.isArray(file2List)) return;",
+      "occurrences": 1
+    },
+    {
+      "id": "chimaki-battleani-readdir-junk-entry-guard-v1",
+      "comment": "ChimakiBattleAni.js checks f.match(/DS_Store/) instead of pngName inside file2List.forEach, so dotfiles (.nomedia, .DS_Store) or desktop metadata files inside animation folders get passed to ImageManager.loadBattleAni. Skip dotfiles and OS metadata entries.",
+      "files": ["chimakibattleani.js"],
+      "requires": ["fs.readdir(lastPath, (err, file ) => {", "file2List.forEach("],
+      "match": "file2List.forEach( pngName => {",
+      "replacement": "file2List.forEach( pngName => { if (/(?:^\\.|DS_Store|Thumbs\\.db|desktop\\.ini)/i.test(pngName)) return;",
+      "occurrences": 1
+    },
+    {
+      "id": "commoneventequipment-previous-slot-guard-v1",
+      "comment": "Nerine's CommonEventEquipment.js dereferences this._equips[slotId].object() before delegating to Game_Actor.prototype.changeEquip without verifying that slotId exists on this._equips, crashing when plugins or older saves pass an out-of-range slotId.",
+      "files": ["commoneventequipment.js"],
+      "requires": ["Game_Actor.prototype.changeEquip = function(slotId, item) {", "<onEquipJS>"],
+      "match": "let previous = this._equips[slotId].object();",
+      "replacement": "let previous = this._equips && this._equips[slotId] ? this._equips[slotId].object() : null;",
+      "occurrences": 1
+    },
+    {
+      "id": "commoneventequipment-current-slot-guard-v1",
+      "comment": "Nerine's CommonEventEquipment.js dereferences this._equips[slotId].object() after delegating to Game_Actor.prototype.changeEquip without verifying that slotId exists on this._equips.",
+      "files": ["commoneventequipment.js"],
+      "requires": ["Game_Actor.prototype.changeEquip = function(slotId, item) {", "<onEquipJS>"],
+      "match": "let current = this._equips[slotId].object();",
+      "replacement": "let current = this._equips && this._equips[slotId] ? this._equips[slotId].object() : null;",
+      "occurrences": 1
+    }
+  ],
+  "neutralizations": [
+    {
+      "id": "joiplay-developer-tools",
+      "comment": "Desktop developer-tool hooks.",
+      "files": ["_devtools.js", "consoletrace.js"]
+    },
+    {
+      "id": "joiplay-preload-everything",
+      "comment": "Loads every asset at startup, which exhausts WebContent memory.",
+      "files": ["aetherflow_preloadeverything.js", "aetherflow_preloadeverythingx.js"]
+    },
+    {
+      "id": "joiplay-native-steam",
+      "comment": "Native Steam wrappers; require('greenworks') resolves to the runtime's Steam binding instead.",
+      "files": ["greenworks.js", "archeia_steamworks.js"]
+    },
+    {
+      "id": "joiplay-khas-lighting",
+      "comment": "Khas lighting, including renamed copies recognized by their namespace declarations.",
+      "files": ["khascore.js", "khasgraphics.js", "khasadvancedlighting.js", "khasultralighting.js"],
+      "markers": ["Khas.Core = {};", "Khas.Graphics = {};", "Khas.Lighting = {};"]
+    },
+    {
+      "id": "joiplay-aries-weather-control",
+      "files": ["aries003_weathercontrol.js"]
+    }
+  ]
+}

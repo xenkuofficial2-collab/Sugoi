@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "engineID": "tyrano-web",
+  "displayName": "TyranoScript",
+  "variants": [
+    "tyranoscript",
+    "tyranobuilder"
+  ],
+  "exactSuppliedRuntime": true,
+  "bridgeNamespace": "tyrano",
+  "services": [
+    "detector",
+    "importer",
+    "executionBinding",
+    "launchPreparer",
+    "sessionFactory",
+    "metadata",
+    "gameData",
+    "saves",
+    "screenshots",
+    "controls",
+    "settings",
+    "diagnostics",
+    "persistentWebState"
+  ],
+  "capabilities": [
+    "canvas",
+    "webaudio",
+    "video",
+    "indexedDB",
+    "screenshots",
+    "controllers",
+    "keyboard",
+    "pointer",
+    "touch",
+    "ime"
+  ],
+  "profileCatalog": "profiles/catalog.json",
+  "overlayCatalog": "overlays/catalog.json",
+  "patchCatalog": "patches/catalog.json",
+  "settings": [
+    {
+      "key": "tyrano.platform",
+      "type": "enum",
+      "default": "desktop",
+      "values": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "key": "tyrano.consoleCapture",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "key": "tyrano.compatibilityFixes",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "key": "tyrano.imageMemory",
+      "type": "enum",
+      "default": "full",
+      "values": [
+        "automatic",
+        "full",
+        "reduced",
+        "minimal"
+      ]
+    }
+  ]
+}

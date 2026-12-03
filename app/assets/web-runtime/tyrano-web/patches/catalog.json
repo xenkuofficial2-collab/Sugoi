@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "provenance": "Known-issue fixes for TyranoScript and TyranoBuilder exports. JoiPlay 1.21.000 ships none for this engine (assets/patches.json key tyrano is empty).",
+  "extensions": [
+    "js",
+    "ks",
+    "tjs",
+    "html",
+    "css",
+    "json"
+  ],
+  "pluginDirectories": [
+    "data/others/plugin/"
+  ],
+  "patches": [],
+  "neutralizations": []
+}

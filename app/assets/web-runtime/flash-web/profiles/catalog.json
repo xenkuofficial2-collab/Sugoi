@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "engineID": "flash-web",
+  "profiles": [
+    {
+      "id": "flash-web/swf/ruffle",
+      "variant": "swf",
+      "overlays": []
+    },
+    {
+      "id": "flash-web/html/ruffle",
+      "variant": "html",
+      "overlays": []
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "version": "670",
+  "upstream_project": "https://ja.osdn.net/projects/ume-font/",
+  "pristine_original_archive": "https://deb.debian.org/debian/pool/main/f/fonts-horai-umefont/fonts-horai-umefont_670.orig.tar.xz",
+  "archive_sha256": "49ecb8f556c2448687d27bb485009ce51b90df26bb4f0c24c9e63b170c647c81",
+  "archive_md5": "f64c5d138a2abae71ede11f49c4d0977",
+  "license": "UmeFont permissive original license, commercial use, modification/copy/redistribution allowed, no warranty",
+  "modified": false,
+  "files": [
+    {
+      "path": "ume-pmo3.ttf",
+      "sha256": "3e9f0583077c99f8aa423a5d4ff3120e7e4f10947276f0c959910834cba8ae86"
+    },
+    {
+      "path": "ume-tmo3.ttf",
+      "sha256": "d64794f37d3e467f3144387fca45736d618cfacbf9ad5f9fc6dd7afecea446b2"
+    },
+    {
+      "path": "UmeFont-license.html",
+      "sha256": "88d5d5a1bf928ff316e3f80d2e665b1a3ab0f46af80ae7d1ec0046b16ea64cdb"
+    }
+  ],
+  "reference_fonts": "Local Microsoft Word msmincho.ttc measured for validation only; never distributed",
+  "measurement": {
+    "rasterizer": "Independent FreeType probe using the pinned KiriKiri arithmetic and FT_GlyphSlot_Embolden; native regression validates actual shipping pinned FreeType path separately",
+    "ascii": "95 printable ASCII glyphs, heights10/12/14/18/20/22/25/32/48, regular+bold: proportional Ume vsMSPMincho all equal",
+    "baseline": "Ume3520/-576 per4096 exactly MS220/-36 per256",
+    "CJK": "12204 common CJK glyph advances equal across18 configurations",
+    "limits": "Proportional 14963 shared BMPglyphs with26-27 advance differences, including4-5 kana/punctuation;796 original glyphs absent use existing per-glyph fallback. No full glyph pixel identity to original claimed.",
+    "original_line_22_bold": 566,
+    "fixed": "14963 shared BMP glyphs have identical advances at all18 tested height/style configurations"
+  }
+}

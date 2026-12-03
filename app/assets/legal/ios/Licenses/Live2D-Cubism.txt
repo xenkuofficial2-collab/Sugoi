@@ -1,0 +1,8 @@
+Live2D Cubism SDK for Native
+Copyright (c) Live2D Inc. All rights reserved.
+
+This application incorporates the Live2D Cubism Native SDK:
+- Live2D Cubism Core is licensed under the Live2D Proprietary Software License Agreement
+  (https://www.live2d.com/eula/live2d-proprietary-software-license-agreement_en.html).
+- Live2D Cubism Native Framework is licensed under the Live2D Open Software License Agreement
+  (https://www.live2d.com/eula/live2d-open-software-license-agreement_en.html).

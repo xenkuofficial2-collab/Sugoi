@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "engineID": "html5-web",
+  "profiles": [
+    {
+      "id": "html5-web/html5/standard",
+      "variant": "html5",
+      "overlays": []
+    },
+    {
+      "id": "html5-web/twine/standard",
+      "variant": "twine",
+      "overlays": []
+    },
+    {
+      "id": "html5-web/construct/standard",
+      "variant": "construct",
+      "overlays": []
+    },
+    {
+      "id": "html5-web/godot-web/standard",
+      "variant": "godot-web",
+      "overlays": []
+    },
+    {
+      "id": "html5-web/cocos-web/standard",
+      "variant": "cocos-web",
+      "overlays": []
+    },
+    {
+      "id": "html5-web/nwjs/standard",
+      "variant": "nwjs",
+      "overlays": []
+    },
+    {
+      "id": "html5-web/electron/standard",
+      "variant": "electron",
+      "overlays": []
+    }
+  ]
+}

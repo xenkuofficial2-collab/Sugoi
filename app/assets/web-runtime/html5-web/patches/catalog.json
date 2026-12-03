@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "provenance": "Known-issue fixes for HTML5 web games.",
+  "extensions": [
+    "js",
+    "mjs",
+    "html",
+    "htm",
+    "css",
+    "json"
+  ],
+  "pluginDirectories": [],
+  "patches": [],
+  "neutralizations": []
+}

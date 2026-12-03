@@ -1,0 +1,4286 @@
+[
+  {
+    "name": "7-Zip",
+    "file": "7-Zip",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "ab_glyph",
+    "file": "ab_glyph",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "ab_glyph_rasterizer",
+    "file": "ab_glyph_rasterizer",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "adler",
+    "file": "adler",
+    "platform": "shared",
+    "engineID": "fvp",
+    "kind": "rust"
+  },
+  {
+    "name": "adler2",
+    "file": "adler2",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "aes",
+    "file": "aes",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "ahash",
+    "file": "ahash",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "aho-corasick",
+    "file": "aho-corasick",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "ai5-sdl2 (movie.c)",
+    "file": "ai5-sdl2-movie",
+    "platform": "shared",
+    "engineID": "ai5",
+    "kind": "curated"
+  },
+  {
+    "name": "allocator-api2",
+    "file": "allocator-api2",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "AMD FidelityFX Super Resolution 1",
+    "file": "AMD-FidelityFX-FSR1",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "anstream",
+    "file": "anstream",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "anstyle",
+    "file": "anstyle",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "anstyle-parse",
+    "file": "anstyle-parse",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "anstyle-query",
+    "file": "anstyle-query",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "anyhow",
+    "file": "anyhow",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "arrayref",
+    "file": "arrayref",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "arrayvec",
+    "file": "arrayvec",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "art3m1s",
+    "file": "Artemis",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "asb-decrypt",
+    "file": "asb-decrypt",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "ash",
+    "file": "ash",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "async-channel",
+    "file": "async-channel",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "atomic-arena",
+    "file": "atomic-arena",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "atomic_refcell",
+    "file": "atomic_refcell",
+    "platform": "shared",
+    "engineID": "fvp",
+    "kind": "rust"
+  },
+  {
+    "name": "base64",
+    "file": "base64",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "bcdec",
+    "file": "bcdec",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "bcdec_rs",
+    "file": "bcdec_rs",
+    "platform": "shared",
+    "engineID": "knife",
+    "kind": "rust"
+  },
+  {
+    "name": "Berkeley SoftFloat 3e",
+    "file": "SoftFloat",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "bevy_utils",
+    "file": "bevy_utils",
+    "platform": "shared",
+    "engineID": "fvp",
+    "kind": "rust"
+  },
+  {
+    "name": "bincode",
+    "file": "bincode",
+    "platform": "shared",
+    "engineID": "fvp",
+    "kind": "rust"
+  },
+  {
+    "name": "bit-set",
+    "file": "bit-set",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "bit-vec",
+    "file": "bit-vec",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "bit_field",
+    "file": "bit_field",
+    "platform": "shared",
+    "engineID": "fvp",
+    "kind": "rust"
+  },
+  {
+    "name": "bitflags",
+    "file": "bitflags",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "bitstream-io",
+    "file": "bitstream-io",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "Blend2D",
+    "file": "Blend2D",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "block",
+    "file": "block",
+    "platform": "ios",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "block-buffer",
+    "file": "block-buffer",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "block-padding",
+    "file": "block-padding",
+    "platform": "shared",
+    "engineID": "diesel",
+    "kind": "rust"
+  },
+  {
+    "name": "block2",
+    "file": "block2",
+    "platform": "ios",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "Boost",
+    "file": "Boost",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "borsh",
+    "file": "borsh",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "Brotli",
+    "file": "Brotli",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "BSD queue.h",
+    "file": "BSD-queue",
+    "platform": "shared",
+    "engineID": "ai5",
+    "kind": "curated"
+  },
+  {
+    "name": "bstr",
+    "file": "bstr",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "bumpalo",
+    "file": "bumpalo",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "bytemuck",
+    "file": "bytemuck",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "byteorder",
+    "file": "byteorder",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "byteorder-lite",
+    "file": "byteorder-lite",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "bytes",
+    "file": "bytes",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "cbc",
+    "file": "cbc",
+    "platform": "shared",
+    "engineID": "diesel",
+    "kind": "rust"
+  },
+  {
+    "name": "cfg-if",
+    "file": "cfg-if",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "chardetng",
+    "file": "chardetng",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "Chipmunk2D",
+    "file": "Chipmunk2D",
+    "platform": "shared",
+    "engineID": "pgmmv",
+    "kind": "curated"
+  },
+  {
+    "name": "Chromium (base)",
+    "file": "Chromium",
+    "platform": "shared",
+    "engineID": "zRealLive",
+    "kind": "curated"
+  },
+  {
+    "name": "chrono",
+    "file": "chrono",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "cipher",
+    "file": "cipher",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "clap",
+    "file": "clap",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "clap_builder",
+    "file": "clap_builder",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "clap_lex",
+    "file": "clap_lex",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "claxon",
+    "file": "claxon",
+    "platform": "shared",
+    "engineID": "diesel",
+    "kind": "rust"
+  },
+  {
+    "name": "Clock Signal (CLK)",
+    "file": "Clock-Signal",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "CMVS-Engine",
+    "file": "CMVS-Engine",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "cmvs-rs",
+    "file": "cmvs-rs",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "Cocos2d-x",
+    "file": "Cocos2d-x",
+    "platform": "shared",
+    "engineID": "pgmmv",
+    "kind": "curated"
+  },
+  {
+    "name": "codespan-reporting",
+    "file": "codespan-reporting",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "color_quant",
+    "file": "color_quant",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "colorchoice",
+    "file": "colorchoice",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "colored",
+    "file": "colored",
+    "platform": "shared",
+    "engineID": "fvp",
+    "kind": "rust"
+  },
+  {
+    "name": "combine",
+    "file": "combine",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "concurrent-queue",
+    "file": "concurrent-queue",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "const-oid",
+    "file": "const-oid",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "core-foundation",
+    "file": "core-foundation",
+    "platform": "ios",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "core-foundation-sys",
+    "file": "core-foundation-sys",
+    "platform": "ios",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "core-graphics-types",
+    "file": "core-graphics-types",
+    "platform": "ios",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "core_maths",
+    "file": "core_maths",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "coreaudio-rs",
+    "file": "coreaudio-rs",
+    "platform": "ios",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "coreaudio-sys",
+    "file": "coreaudio-sys",
+    "platform": "ios",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "cpal",
+    "file": "cpal",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "cpp-httplib",
+    "file": "cpp-httplib",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "cpufeatures",
+    "file": "cpufeatures",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "CPython",
+    "file": "CPython",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "crc",
+    "file": "crc",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "crc-catalog",
+    "file": "crc-catalog",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "crc32fast",
+    "file": "crc32fast",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "crossbeam-channel",
+    "file": "crossbeam-channel",
+    "platform": "shared",
+    "engineID": "fvp",
+    "kind": "rust"
+  },
+  {
+    "name": "crossbeam-deque",
+    "file": "crossbeam-deque",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "crossbeam-epoch",
+    "file": "crossbeam-epoch",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "crossbeam-utils",
+    "file": "crossbeam-utils",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "crypto-common",
+    "file": "crypto-common",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "ctt-astcenc",
+    "file": "ctt-astcenc",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "cursor-icon",
+    "file": "cursor-icon",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "dasp_sample",
+    "file": "dasp_sample",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "dataview",
+    "file": "dataview",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "deranged",
+    "file": "deranged",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "digest",
+    "file": "digest",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "dirent.h",
+    "file": "dirent-h",
+    "platform": "shared",
+    "engineID": "zRealLive",
+    "kind": "curated"
+  },
+  {
+    "name": "dirs",
+    "file": "dirs",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "dirs-sys",
+    "file": "dirs-sys",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "dispatch",
+    "file": "dispatch",
+    "platform": "ios",
+    "engineID": "fvp",
+    "kind": "rust"
+  },
+  {
+    "name": "dispatch2",
+    "file": "dispatch2",
+    "platform": "ios",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "dlib",
+    "file": "dlib",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "DotGothic16",
+    "file": "DotGothic16",
+    "platform": "shared",
+    "engineID": "ai5",
+    "kind": "curated"
+  },
+  {
+    "name": "dpi",
+    "file": "dpi",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "dr_flac",
+    "file": "dr_flac",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "dr_mp3",
+    "file": "dr_mp3",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "ecolor",
+    "file": "ecolor",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "egui",
+    "file": "egui",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "egui-wgpu",
+    "file": "egui-wgpu",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "either",
+    "file": "either",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "Eluna",
+    "file": "Eluna",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "emath",
+    "file": "emath",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "encoding_rs",
+    "file": "encoding_rs",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "EntisGLS",
+    "file": "EntisGLS",
+    "platform": "shared",
+    "engineID": "entisGLS",
+    "kind": "curated"
+  },
+  {
+    "name": "enum-map",
+    "file": "enum-map",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "enumset",
+    "file": "enumset",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "env_filter",
+    "file": "env_filter",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "env_logger",
+    "file": "env_logger",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "epaint",
+    "file": "epaint",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "equivalent",
+    "file": "equivalent",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "erased-serde",
+    "file": "erased-serde",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "ethornell-rs",
+    "file": "ethornell-rs",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "euclid",
+    "file": "euclid",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "event-listener",
+    "file": "event-listener",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "event-listener-strategy",
+    "file": "event-listener-strategy",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "Expat",
+    "file": "Expat",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "exr",
+    "file": "exr",
+    "platform": "shared",
+    "engineID": "fvp",
+    "kind": "rust"
+  },
+  {
+    "name": "extended",
+    "file": "extended",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "fax",
+    "file": "fax",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "fdeflate",
+    "file": "fdeflate",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "fern",
+    "file": "fern",
+    "platform": "shared",
+    "engineID": "fvp",
+    "kind": "rust"
+  },
+  {
+    "name": "FFmpeg",
+    "file": "FFmpeg",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "ffmpeg-next",
+    "file": "ffmpeg-next",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "ffmpeg-sys-next",
+    "file": "ffmpeg-sys-next",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "filetime",
+    "file": "filetime",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "fixedbitset",
+    "file": "fixedbitset",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "FLAC",
+    "file": "FLAC",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "flash-lso",
+    "file": "flash-lso",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "flate2",
+    "file": "flate2",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "float_next_after",
+    "file": "float_next_after",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "fluent-bundle",
+    "file": "fluent-bundle",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "fluent-langneg",
+    "file": "fluent-langneg",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "fluent-syntax",
+    "file": "fluent-syntax",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "fluent-templates",
+    "file": "fluent-templates",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "FluidR3Mono GM SoundFont",
+    "file": "FluidR3Mono-GM-SoundFont",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "flume",
+    "file": "flume",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "flv-rs",
+    "file": "flv-rs",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "FMGEN",
+    "file": "FMGEN",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "fmt",
+    "file": "fmt",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "fnv",
+    "file": "fnv",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "foldhash",
+    "file": "foldhash",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "font-types",
+    "file": "font-types",
+    "platform": "shared",
+    "engineID": "n2System",
+    "kind": "rust"
+  },
+  {
+    "name": "fontdue",
+    "file": "fontdue",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "foreign-types",
+    "file": "foreign-types",
+    "platform": "ios",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "foreign-types-shared",
+    "file": "foreign-types-shared",
+    "platform": "ios",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "form_urlencoded",
+    "file": "form_urlencoded",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "FreeBSD / Citrus wide-string routines",
+    "file": "FreeBSD-wcs",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "FreeType",
+    "file": "FreeType",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "FriBidi",
+    "file": "FriBidi",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "futures",
+    "file": "futures",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "futures-channel",
+    "file": "futures-channel",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "futures-core",
+    "file": "futures-core",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "futures-executor",
+    "file": "futures-executor",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "futures-io",
+    "file": "futures-io",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "futures-sink",
+    "file": "futures-sink",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "futures-task",
+    "file": "futures-task",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "futures-util",
+    "file": "futures-util",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "GARbro",
+    "file": "GARbro",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "gc-arena",
+    "file": "gc-arena",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "generic-array",
+    "file": "generic-array",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "getrandom",
+    "file": "getrandom",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "gif",
+    "file": "gif",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "glam",
+    "file": "glam",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "GLEW",
+    "file": "GLEW",
+    "platform": "shared",
+    "engineID": "zRealLive",
+    "kind": "curated"
+  },
+  {
+    "name": "glm",
+    "file": "glm",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "glob",
+    "file": "glob",
+    "platform": "shared",
+    "engineID": "fvp",
+    "kind": "rust"
+  },
+  {
+    "name": "globset",
+    "file": "globset",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "glow",
+    "file": "glow",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "glslang",
+    "file": "glslang",
+    "platform": "ios",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "gpu-alloc",
+    "file": "gpu-alloc",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "gpu-alloc-types",
+    "file": "gpu-alloc-types",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "gpu-allocator",
+    "file": "gpu-allocator",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "gpu-descriptor",
+    "file": "gpu-descriptor",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "gpu-descriptor-types",
+    "file": "gpu-descriptor-types",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "Guichan",
+    "file": "Guichan",
+    "platform": "shared",
+    "engineID": "zRealLive",
+    "kind": "curated"
+  },
+  {
+    "name": "h263-rs-yuv",
+    "file": "h263-rs-yuv",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "half",
+    "file": "half",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "Hanazono Mincho",
+    "file": "Hanazono-Mincho",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "HarfBuzz",
+    "file": "HarfBuzz",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "hashbrown",
+    "file": "hashbrown",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "hecs",
+    "file": "hecs",
+    "platform": "shared",
+    "engineID": "fvp",
+    "kind": "rust"
+  },
+  {
+    "name": "Helton Yan — Tranquility app sounds",
+    "file": "Tranquility",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "hex",
+    "file": "hex",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "hexf-parse",
+    "file": "hexf-parse",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "hound",
+    "file": "hound",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "hybrid-array",
+    "file": "hybrid-array",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "iana-time-zone",
+    "file": "iana-time-zone",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "iced-x86",
+    "file": "iced-x86",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "ico",
+    "file": "ico",
+    "platform": "shared",
+    "engineID": "fvp",
+    "kind": "rust"
+  },
+  {
+    "name": "icu_collections",
+    "file": "icu_collections",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "icu_locale_core",
+    "file": "icu_locale_core",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "icu_normalizer",
+    "file": "icu_normalizer",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "icu_normalizer_data",
+    "file": "icu_normalizer_data",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "icu_properties",
+    "file": "icu_properties",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "icu_properties_data",
+    "file": "icu_properties_data",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "icu_provider",
+    "file": "icu_provider",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "id3",
+    "file": "id3",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "idna",
+    "file": "idna",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "idna_adapter",
+    "file": "idna_adapter",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "ignore",
+    "file": "ignore",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "image",
+    "file": "image",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "image-webp",
+    "file": "image-webp",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "Impacto (MAGES.)",
+    "file": "Impacto",
+    "platform": "shared",
+    "engineID": "mages",
+    "kind": "curated"
+  },
+  {
+    "name": "indexmap",
+    "file": "indexmap",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "inih",
+    "file": "inih",
+    "platform": "shared",
+    "engineID": "ai5",
+    "kind": "curated"
+  },
+  {
+    "name": "innoextract",
+    "file": "innoextract",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "inout",
+    "file": "inout",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "intl-memoizer",
+    "file": "intl-memoizer",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "intl_pluralrules",
+    "file": "intl_pluralrules",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "InvertedPageCurl",
+    "file": "InvertedPageCurl",
+    "platform": "ios",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "IPA Font",
+    "file": "IPA-Font",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "is-terminal",
+    "file": "is-terminal",
+    "platform": "shared",
+    "engineID": "fvp",
+    "kind": "rust"
+  },
+  {
+    "name": "is_terminal_polyfill",
+    "file": "is_terminal_polyfill",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "itertools",
+    "file": "itertools",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "itoa",
+    "file": "itoa",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "jiff",
+    "file": "jiff",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "jpeg-decoder",
+    "file": "jpeg-decoder",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "json5pp",
+    "file": "json5pp",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "JsonCpp",
+    "file": "JsonCpp",
+    "platform": "ios",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "jxrlib",
+    "file": "jxrlib",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "keyboard-types",
+    "file": "keyboard-types",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "khash",
+    "file": "khash",
+    "platform": "shared",
+    "engineID": "ai5",
+    "kind": "curated"
+  },
+  {
+    "name": "Khronos headers",
+    "file": "Khronos",
+    "platform": "ios",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "khronos-egl",
+    "file": "khronos-egl",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "kira",
+    "file": "kira",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "KiriKiri Z",
+    "file": "KiriKiri-Z",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "Kosugi",
+    "file": "Kosugi",
+    "platform": "shared",
+    "engineID": "ai5",
+    "kind": "curated"
+  },
+  {
+    "name": "KrKrSDL2",
+    "file": "KrKrSDL2",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "kvec",
+    "file": "kvec",
+    "platform": "shared",
+    "engineID": "ai5",
+    "kind": "curated"
+  },
+  {
+    "name": "lazy_static",
+    "file": "lazy_static",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "lebe",
+    "file": "lebe",
+    "platform": "shared",
+    "engineID": "fvp",
+    "kind": "rust"
+  },
+  {
+    "name": "lewton",
+    "file": "lewton",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "libarchive",
+    "file": "libarchive",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "libass",
+    "file": "libass",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "LibAtrac9",
+    "file": "LibAtrac9",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "libbpg",
+    "file": "libbpg",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "libc",
+    "file": "libc",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "Liberation Sans",
+    "file": "Liberation-Sans",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "libjpeg-turbo",
+    "file": "libjpeg-turbo",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "libloading",
+    "file": "libloading",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "libm",
+    "file": "libm",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "libmimalloc-sys",
+    "file": "libmimalloc-sys",
+    "platform": "shared",
+    "engineID": "fvp",
+    "kind": "rust"
+  },
+  {
+    "name": "libmodplug",
+    "file": "libmodplug",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "libmspack",
+    "file": "libmspack",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "libnsgif",
+    "file": "libnsgif",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "libogg",
+    "file": "libogg",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "libpng",
+    "file": "libpng",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "libReallive",
+    "file": "libReallive",
+    "platform": "shared",
+    "engineID": "zRealLive",
+    "kind": "curated"
+  },
+  {
+    "name": "libsndfile",
+    "file": "libsndfile",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "libtheora",
+    "file": "libtheora",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "libvorbis",
+    "file": "libvorbis",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "libwebp",
+    "file": "libwebp",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "link-cplusplus",
+    "file": "link-cplusplus",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "litemap",
+    "file": "litemap",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "Live2D Cubism Native SDK",
+    "file": "Live2D-Cubism",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "LLVM compiler-rt",
+    "file": "LLVM-compiler-rt",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "lock_api",
+    "file": "lock_api",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "log",
+    "file": "log",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "Loquaty",
+    "file": "Loquaty",
+    "platform": "shared",
+    "engineID": "entisGLS",
+    "kind": "curated"
+  },
+  {
+    "name": "lru",
+    "file": "lru",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "Lua",
+    "file": "Lua",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "luabind",
+    "file": "luabind",
+    "platform": "shared",
+    "engineID": "zRealLive",
+    "kind": "curated"
+  },
+  {
+    "name": "LUrlParser",
+    "file": "LUrlParser",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "lyon",
+    "file": "lyon",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "lyon_algorithms",
+    "file": "lyon_algorithms",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "lyon_geom",
+    "file": "lyon_geom",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "lyon_path",
+    "file": "lyon_path",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "lyon_tessellation",
+    "file": "lyon_tessellation",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "lz4_flex",
+    "file": "lz4_flex",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "lzma-rs",
+    "file": "lzma-rs",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "mach2",
+    "file": "mach2",
+    "platform": "ios",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "Magic Enum",
+    "file": "magic_enum",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "malloc_buf",
+    "file": "malloc_buf",
+    "platform": "ios",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "matchers",
+    "file": "matchers",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "memchr",
+    "file": "memchr",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "memmap2",
+    "file": "memmap2",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "metal",
+    "file": "metal",
+    "platform": "ios",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "MetalANGLE",
+    "file": "MetalANGLE",
+    "platform": "ios",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "microui",
+    "file": "microui",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "mimalloc",
+    "file": "mimalloc",
+    "platform": "shared",
+    "engineID": "fvp",
+    "kind": "rust"
+  },
+  {
+    "name": "miniz",
+    "file": "miniz",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "miniz_oxide",
+    "file": "miniz_oxide",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "mint",
+    "file": "mint",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "mlua",
+    "file": "mlua",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "mlua-sys",
+    "file": "mlua-sys",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "mman",
+    "file": "mman",
+    "platform": "shared",
+    "engineID": "zRealLive",
+    "kind": "curated"
+  },
+  {
+    "name": "Monocypher",
+    "file": "Monocypher",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "Motoya L Cedar",
+    "file": "Motoya-L-Cedar",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "moxcms",
+    "file": "moxcms",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "mp4",
+    "file": "mp4",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "mpg123",
+    "file": "mpg123",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "MT19937",
+    "file": "MT19937",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "naga",
+    "file": "naga",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "naga-agal",
+    "file": "naga-agal",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "naga-pixelbender",
+    "file": "naga-pixelbender",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "naga-types",
+    "file": "naga-types",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "NanoJPEG",
+    "file": "NanoJPEG",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "NanoSVG",
+    "file": "NanoSVG",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "Neko Project II (NP21/W)",
+    "file": "Neko-Project-II",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "nellymoser-rs",
+    "file": "nellymoser-rs",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "nipa",
+    "file": "nipa",
+    "platform": "shared",
+    "engineID": "n2System",
+    "kind": "curated"
+  },
+  {
+    "name": "NitroSharp",
+    "file": "NitroSharp",
+    "platform": "shared",
+    "engineID": "n2System",
+    "kind": "curated"
+  },
+  {
+    "name": "no-std-compat",
+    "file": "no-std-compat",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "no_std_io2",
+    "file": "no_std_io2",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "nohash-hasher",
+    "file": "nohash-hasher",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "nom",
+    "file": "nom",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "nonmax",
+    "file": "nonmax",
+    "platform": "shared",
+    "engineID": "fvp",
+    "kind": "rust"
+  },
+  {
+    "name": "Noto Sans CJK",
+    "file": "Noto-Sans-CJK",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "Noto Serif CJK",
+    "file": "Noto-Serif-CJK",
+    "platform": "shared",
+    "engineID": "entisGLS",
+    "kind": "curated"
+  },
+  {
+    "name": "NP2kai",
+    "file": "NP2kai",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "nu-ansi-term",
+    "file": "nu-ansi-term",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "num-bigint",
+    "file": "num-bigint",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "num-complex",
+    "file": "num-complex",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "num-conv",
+    "file": "num-conv",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "num-integer",
+    "file": "num-integer",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "num-rational",
+    "file": "num-rational",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "num-traits",
+    "file": "num-traits",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "num_enum",
+    "file": "num_enum",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "nwatowav",
+    "file": "nwatowav",
+    "platform": "shared",
+    "engineID": "zRealLive",
+    "kind": "curated"
+  },
+  {
+    "name": "objc",
+    "file": "objc",
+    "platform": "ios",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "objc-sys",
+    "file": "objc-sys",
+    "platform": "ios",
+    "engineID": "fvp",
+    "kind": "rust"
+  },
+  {
+    "name": "objc2",
+    "file": "objc2",
+    "platform": "ios",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "objc2-cloud-kit",
+    "file": "objc2-cloud-kit",
+    "platform": "ios",
+    "engineID": "fvp",
+    "kind": "rust"
+  },
+  {
+    "name": "objc2-contacts",
+    "file": "objc2-contacts",
+    "platform": "ios",
+    "engineID": "fvp",
+    "kind": "rust"
+  },
+  {
+    "name": "objc2-core-data",
+    "file": "objc2-core-data",
+    "platform": "ios",
+    "engineID": "fvp",
+    "kind": "rust"
+  },
+  {
+    "name": "objc2-core-foundation",
+    "file": "objc2-core-foundation",
+    "platform": "ios",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "objc2-core-graphics",
+    "file": "objc2-core-graphics",
+    "platform": "ios",
+    "engineID": "diesel",
+    "kind": "rust"
+  },
+  {
+    "name": "objc2-core-image",
+    "file": "objc2-core-image",
+    "platform": "ios",
+    "engineID": "fvp",
+    "kind": "rust"
+  },
+  {
+    "name": "objc2-core-location",
+    "file": "objc2-core-location",
+    "platform": "ios",
+    "engineID": "fvp",
+    "kind": "rust"
+  },
+  {
+    "name": "objc2-encode",
+    "file": "objc2-encode",
+    "platform": "ios",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "objc2-foundation",
+    "file": "objc2-foundation",
+    "platform": "ios",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "objc2-io-surface",
+    "file": "objc2-io-surface",
+    "platform": "ios",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "objc2-link-presentation",
+    "file": "objc2-link-presentation",
+    "platform": "ios",
+    "engineID": "fvp",
+    "kind": "rust"
+  },
+  {
+    "name": "objc2-metal",
+    "file": "objc2-metal",
+    "platform": "ios",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "objc2-quartz-core",
+    "file": "objc2-quartz-core",
+    "platform": "ios",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "objc2-symbols",
+    "file": "objc2-symbols",
+    "platform": "ios",
+    "engineID": "fvp",
+    "kind": "rust"
+  },
+  {
+    "name": "objc2-ui-kit",
+    "file": "objc2-ui-kit",
+    "platform": "ios",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "objc2-uniform-type-identifiers",
+    "file": "objc2-uniform-type-identifiers",
+    "platform": "ios",
+    "engineID": "fvp",
+    "kind": "rust"
+  },
+  {
+    "name": "objc2-user-notifications",
+    "file": "objc2-user-notifications",
+    "platform": "ios",
+    "engineID": "fvp",
+    "kind": "rust"
+  },
+  {
+    "name": "objc_exception",
+    "file": "objc_exception",
+    "platform": "ios",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "ogg",
+    "file": "ogg",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "oggcodecs",
+    "file": "oggcodecs",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "once_cell",
+    "file": "once_cell",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "Oniguruma",
+    "file": "Oniguruma",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "OpenAL Soft",
+    "file": "OpenAL-Soft",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "OpenHSP",
+    "file": "OpenHSP",
+    "platform": "shared",
+    "engineID": "openHSP",
+    "kind": "curated"
+  },
+  {
+    "name": "OpenSSL",
+    "file": "OpenSSL",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "option-ext",
+    "file": "option-ext",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "Opus",
+    "file": "Opus",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "opus (Rust)",
+    "file": "opus-rs",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "opusfile",
+    "file": "opusfile",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "opusic-sys",
+    "file": "opusic-sys",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "ordered-float",
+    "file": "ordered-float",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "owned_ttf_parser",
+    "file": "owned_ttf_parser",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "oxideav-ac3",
+    "file": "oxideav-ac3",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "oxideav-cinepak",
+    "file": "oxideav-cinepak",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "oxideav-core",
+    "file": "oxideav-core",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "oxideav-theora",
+    "file": "oxideav-theora",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "PaperCrumple",
+    "file": "PaperCrumple",
+    "platform": "ios",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "parking",
+    "file": "parking",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "parking_lot",
+    "file": "parking_lot",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "parking_lot_core",
+    "file": "parking_lot_core",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "pelite",
+    "file": "pelite",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "percent-encoding",
+    "file": "percent-encoding",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "petgraph",
+    "file": "petgraph",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "petitset",
+    "file": "petitset",
+    "platform": "shared",
+    "engineID": "fvp",
+    "kind": "rust"
+  },
+  {
+    "name": "pfs-rs",
+    "file": "pfs-rs",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "PhysicsFS",
+    "file": "PhysicsFS",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "picojson",
+    "file": "picojson",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "pin-project-lite",
+    "file": "pin-project-lite",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "Pixel Game Maker MV",
+    "file": "Pixel-Game-Maker-MV",
+    "platform": "shared",
+    "engineID": "pgmmv",
+    "kind": "curated"
+  },
+  {
+    "name": "pixel_bender",
+    "file": "pixel_bender",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "PL_MPEG",
+    "file": "PL_MPEG",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "png",
+    "file": "png",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "pollster",
+    "file": "pollster",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "potential_utf",
+    "file": "potential_utf",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "powerfmt",
+    "file": "powerfmt",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "pp-rs",
+    "file": "pp-rs",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "ppv-lite86",
+    "file": "ppv-lite86",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "presser",
+    "file": "presser",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "primal-check",
+    "file": "primal-check",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "profiling",
+    "file": "profiling",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "Project ANISE",
+    "file": "Project-ANISE",
+    "platform": "shared",
+    "engineID": "ai5",
+    "kind": "curated"
+  },
+  {
+    "name": "pugixml",
+    "file": "pugixml",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "pulp",
+    "file": "pulp",
+    "platform": "shared",
+    "engineID": "fvp",
+    "kind": "rust"
+  },
+  {
+    "name": "pulp-wasm-simd-flag",
+    "file": "pulp-wasm-simd-flag",
+    "platform": "shared",
+    "engineID": "fvp",
+    "kind": "rust"
+  },
+  {
+    "name": "pxfm",
+    "file": "pxfm",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "pygame (alphablit)",
+    "file": "pygame-alphablit",
+    "platform": "shared",
+    "engineID": "zRealLive",
+    "kind": "curated"
+  },
+  {
+    "name": "QOI",
+    "file": "QOI",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "qoi (Rust)",
+    "file": "qoi-rs",
+    "platform": "shared",
+    "engineID": "fvp",
+    "kind": "rust"
+  },
+  {
+    "name": "quick-error",
+    "file": "quick-error",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "quick-xml",
+    "file": "quick-xml",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "QuickJS",
+    "file": "QuickJS",
+    "platform": "shared",
+    "engineID": "pgmmv",
+    "kind": "curated"
+  },
+  {
+    "name": "rand",
+    "file": "rand",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "rand_chacha",
+    "file": "rand_chacha",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "rand_core",
+    "file": "rand_core",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "rapidcsv",
+    "file": "rapidcsv",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "raw-window-handle",
+    "file": "raw-window-handle",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "raw-window-metal",
+    "file": "raw-window-metal",
+    "platform": "ios",
+    "engineID": "diesel",
+    "kind": "rust"
+  },
+  {
+    "name": "rayon",
+    "file": "rayon",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "rayon-core",
+    "file": "rayon-core",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "read-fonts",
+    "file": "read-fonts",
+    "platform": "shared",
+    "engineID": "n2System",
+    "kind": "rust"
+  },
+  {
+    "name": "realfft",
+    "file": "realfft",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "reborrow",
+    "file": "reborrow",
+    "platform": "shared",
+    "engineID": "fvp",
+    "kind": "rust"
+  },
+  {
+    "name": "regex",
+    "file": "regex",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "regex-automata",
+    "file": "regex-automata",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "regex-lite",
+    "file": "regex-lite",
+    "platform": "shared",
+    "engineID": "knife",
+    "kind": "rust"
+  },
+  {
+    "name": "regex-syntax",
+    "file": "regex-syntax",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "regress",
+    "file": "regress",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "Ren'Py",
+    "file": "Ren-Py",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "renderdoc-sys",
+    "file": "renderdoc-sys",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "rfvp",
+    "file": "rfvp",
+    "platform": "shared",
+    "engineID": "fvp",
+    "kind": "curated"
+  },
+  {
+    "name": "riff",
+    "file": "riff",
+    "platform": "shared",
+    "engineID": "fvp",
+    "kind": "rust"
+  },
+  {
+    "name": "ring",
+    "file": "ring",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "ringbuf",
+    "file": "ringbuf",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "rlBabel",
+    "file": "rlBabel",
+    "platform": "shared",
+    "engineID": "zRealLive",
+    "kind": "curated"
+  },
+  {
+    "name": "rodio",
+    "file": "rodio",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "rtrb",
+    "file": "rtrb",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "Ruby",
+    "file": "Ruby",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "Ruffle",
+    "file": "Ruffle",
+    "platform": "shared",
+    "engineID": "flashWeb",
+    "kind": "curated"
+  },
+  {
+    "name": "ruffle_common",
+    "file": "ruffle_common",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "ruffle_core",
+    "file": "ruffle_core",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "ruffle_render",
+    "file": "ruffle_render",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "ruffle_render_wgpu",
+    "file": "ruffle_render_wgpu",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "ruffle_video",
+    "file": "ruffle_video",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "ruffle_wstr",
+    "file": "ruffle_wstr",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "rustc-hash",
+    "file": "rustc-hash",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "rustdct",
+    "file": "rustdct",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "rustfft",
+    "file": "rustfft",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "rustls",
+    "file": "rustls",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "rustls-pki-types",
+    "file": "rustls-pki-types",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "rustls-webpki",
+    "file": "rustls-webpki",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "rustysynth",
+    "file": "rustysynth",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "ruzstd",
+    "file": "ruzstd",
+    "platform": "shared",
+    "engineID": "diesel",
+    "kind": "rust"
+  },
+  {
+    "name": "safe_arch",
+    "file": "safe_arch",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "same-file",
+    "file": "same-file",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "scopeguard",
+    "file": "scopeguard",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "SDL",
+    "file": "SDL",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "sdl2",
+    "file": "sdl2",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "sdl2-sys",
+    "file": "sdl2-sys",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "SDL_GameControllerDB",
+    "file": "SDL-GameControllerDB",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "SDL_image",
+    "file": "SDL-image",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "SDL_mixer",
+    "file": "SDL_mixer",
+    "platform": "shared",
+    "engineID": "zRealLive",
+    "kind": "curated"
+  },
+  {
+    "name": "SDL_sound",
+    "file": "SDL-sound",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "SDL_ttf",
+    "file": "SDL-ttf",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "SDSLib",
+    "file": "SDSLib",
+    "platform": "shared",
+    "engineID": "ai5",
+    "kind": "curated"
+  },
+  {
+    "name": "self_cell",
+    "file": "self_cell",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "serde",
+    "file": "serde",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "serde-value",
+    "file": "serde-value",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "serde_core",
+    "file": "serde_core",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "serde_json",
+    "file": "serde_json",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "sha1",
+    "file": "sha1",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "sha2",
+    "file": "sha2",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "shaderc",
+    "file": "shaderc",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "shaderc-sys",
+    "file": "shaderc-sys",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "sharded-slab",
+    "file": "sharded-slab",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "siglus_rs",
+    "file": "siglus_rs",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "simd-adler32",
+    "file": "simd-adler32",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "simdutf8",
+    "file": "simdutf8",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "simple_asn1",
+    "file": "simple_asn1",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "skrifa",
+    "file": "skrifa",
+    "platform": "shared",
+    "engineID": "n2System",
+    "kind": "rust"
+  },
+  {
+    "name": "slab",
+    "file": "slab",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "slotmap",
+    "file": "slotmap",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "smallvec",
+    "file": "smallvec",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "SMHasher",
+    "file": "SMHasher",
+    "platform": "ios",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "smol_str",
+    "file": "smol_str",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "spdlog",
+    "file": "spdlog",
+    "platform": "shared",
+    "engineID": "entisGLS",
+    "kind": "curated"
+  },
+  {
+    "name": "spin",
+    "file": "spin",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "spirv",
+    "file": "spirv",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "SPIRV-Cross",
+    "file": "SPIRV-Cross",
+    "platform": "ios",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "spirv-cross-sys",
+    "file": "spirv-cross-sys",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "spirv-cross2",
+    "file": "spirv-cross2",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "Squirrel",
+    "file": "Squirrel",
+    "platform": "shared",
+    "engineID": "diesel",
+    "kind": "curated"
+  },
+  {
+    "name": "stable_deref_trait",
+    "file": "stable_deref_trait",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "static_assertions",
+    "file": "static_assertions",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "stb_image",
+    "file": "stb_image",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "stb_vorbis",
+    "file": "stb_vorbis",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "strength_reduce",
+    "file": "strength_reduce",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "strict-num",
+    "file": "strict-num",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "strsim",
+    "file": "strsim",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "sts_mixer",
+    "file": "sts_mixer",
+    "platform": "shared",
+    "engineID": "ai5",
+    "kind": "curated"
+  },
+  {
+    "name": "subtle",
+    "file": "subtle",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "swf",
+    "file": "swf",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "symphonia",
+    "file": "symphonia",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "symphonia-bundle-flac",
+    "file": "symphonia-bundle-flac",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "symphonia-bundle-mp3",
+    "file": "symphonia-bundle-mp3",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "symphonia-codec-aac",
+    "file": "symphonia-codec-aac",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "symphonia-codec-adpcm",
+    "file": "symphonia-codec-adpcm",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "symphonia-codec-pcm",
+    "file": "symphonia-codec-pcm",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "symphonia-codec-vorbis",
+    "file": "symphonia-codec-vorbis",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "symphonia-common",
+    "file": "symphonia-common",
+    "platform": "shared",
+    "engineID": "knife",
+    "kind": "rust"
+  },
+  {
+    "name": "symphonia-core",
+    "file": "symphonia-core",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "symphonia-format-isomp4",
+    "file": "symphonia-format-isomp4",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "symphonia-format-mkv",
+    "file": "symphonia-format-mkv",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "symphonia-format-ogg",
+    "file": "symphonia-format-ogg",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "symphonia-format-riff",
+    "file": "symphonia-format-riff",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "symphonia-metadata",
+    "file": "symphonia-metadata",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "symphonia-utils-xiph",
+    "file": "symphonia-utils-xiph",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "sys-locale",
+    "file": "sys-locale",
+    "platform": "shared",
+    "engineID": "knife",
+    "kind": "rust"
+  },
+  {
+    "name": "tar",
+    "file": "tar",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "termcolor",
+    "file": "termcolor",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "The Mana World",
+    "file": "The-Mana-World",
+    "platform": "shared",
+    "engineID": "zRealLive",
+    "kind": "curated"
+  },
+  {
+    "name": "TheoraPlay",
+    "file": "TheoraPlay",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "thiserror",
+    "file": "thiserror",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "thread_local",
+    "file": "thread_local",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "tiff",
+    "file": "tiff",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "time",
+    "file": "time",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "time-core",
+    "file": "time-core",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "tiny-skia",
+    "file": "tiny-skia",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "tiny-skia-path",
+    "file": "tiny-skia-path",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "tiny_jpeg",
+    "file": "tiny_jpeg",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "tinygltf",
+    "file": "tinygltf",
+    "platform": "shared",
+    "engineID": "entisGLS",
+    "kind": "curated"
+  },
+  {
+    "name": "TinySoundFont",
+    "file": "TinySoundFont",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "tinystr",
+    "file": "tinystr",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "tinyvec",
+    "file": "tinyvec",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "tinyvec_macros",
+    "file": "tinyvec_macros",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "toml11",
+    "file": "toml11",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "tracing",
+    "file": "tracing",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "tracing-core",
+    "file": "tracing-core",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "tracing-log",
+    "file": "tracing-log",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "tracing-subscriber",
+    "file": "tracing-subscriber",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "transpose",
+    "file": "transpose",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "triple_buffer",
+    "file": "triple_buffer",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "ttf-parser",
+    "file": "ttf-parser",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "TUT",
+    "file": "TUT",
+    "platform": "shared",
+    "engineID": "zRealLive",
+    "kind": "curated"
+  },
+  {
+    "name": "twofloat",
+    "file": "twofloat",
+    "platform": "shared",
+    "engineID": "fvp",
+    "kind": "rust"
+  },
+  {
+    "name": "twox-hash",
+    "file": "twox-hash",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "type-map",
+    "file": "type-map",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "typed-path",
+    "file": "typed-path",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "typeid",
+    "file": "typeid",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "typenum",
+    "file": "typenum",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "uchardet",
+    "file": "uchardet",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "ultraviolet",
+    "file": "ultraviolet",
+    "platform": "shared",
+    "engineID": "fvp",
+    "kind": "rust"
+  },
+  {
+    "name": "unic-langid",
+    "file": "unic-langid",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "unic-langid-impl",
+    "file": "unic-langid-impl",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "unic-langid-macros",
+    "file": "unic-langid-macros",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "Unicode",
+    "file": "Unicode",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "unicode-ident",
+    "file": "unicode-ident",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "unicode-normalization",
+    "file": "unicode-normalization",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "unicode-segmentation",
+    "file": "unicode-segmentation",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "unicode-width",
+    "file": "unicode-width",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "unicode-xid",
+    "file": "unicode-xid",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "untrusted",
+    "file": "untrusted",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "ureq",
+    "file": "ureq",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "url",
+    "file": "url",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "UTF8-CPP",
+    "file": "UTF8-CPP",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "utf8_iter",
+    "file": "utf8_iter",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "utf8parse",
+    "file": "utf8parse",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "uuid",
+    "file": "uuid",
+    "platform": "shared",
+    "engineID": "fvp",
+    "kind": "rust"
+  },
+  {
+    "name": "VelocityTracker",
+    "file": "VelocityTracker",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "vgmstream (clHCA)",
+    "file": "vgmstream-clHCA",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "video-sys",
+    "file": "video-sys",
+    "platform": "shared",
+    "engineID": "fvp",
+    "kind": "rust"
+  },
+  {
+    "name": "VL Gothic",
+    "file": "VL-Gothic",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "walkdir",
+    "file": "walkdir",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "wayland-sys",
+    "file": "wayland-sys",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "weak-table",
+    "file": "weak-table",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "web-time",
+    "file": "web-time",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "webpki-roots",
+    "file": "webpki-roots",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "weezl",
+    "file": "weezl",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "wgpu",
+    "file": "wgpu",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "wgpu-core",
+    "file": "wgpu-core",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "wgpu-core-deps-apple",
+    "file": "wgpu-core-deps-apple",
+    "platform": "ios",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "wgpu-core-deps-windows-linux-android",
+    "file": "wgpu-core-deps-windows-linux-android",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "wgpu-hal",
+    "file": "wgpu-hal",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "wgpu-naga-bridge",
+    "file": "wgpu-naga-bridge",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "wgpu-types",
+    "file": "wgpu-types",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "wide",
+    "file": "wide",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "Wine Tahoma",
+    "file": "Wine-Tahoma",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "winit",
+    "file": "winit",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "winit-android",
+    "file": "winit-android",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "winit-common",
+    "file": "winit-common",
+    "platform": "ios",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "winit-core",
+    "file": "winit-core",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "winit-uikit",
+    "file": "winit-uikit",
+    "platform": "ios",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "writeable",
+    "file": "writeable",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "x11-dl",
+    "file": "x11-dl",
+    "platform": "ios",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "xattr",
+    "file": "xattr",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "xBRZ",
+    "file": "xBRZ",
+    "platform": "shared",
+    "engineID": "rgss",
+    "kind": "curated"
+  },
+  {
+    "name": "xclannad",
+    "file": "xclannad",
+    "platform": "shared",
+    "engineID": "zRealLive",
+    "kind": "curated"
+  },
+  {
+    "name": "xkanon",
+    "file": "xkanon",
+    "platform": "shared",
+    "engineID": "zRealLive",
+    "kind": "curated"
+  },
+  {
+    "name": "xkbcommon-dl",
+    "file": "xkbcommon-dl",
+    "platform": "ios",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "xkeysym",
+    "file": "xkeysym",
+    "platform": "ios",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "xp3-brute",
+    "file": "xp3-brute",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "XPaint (GIF)",
+    "file": "XPaint-GIF",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "xxHash",
+    "file": "xxHash",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "XZ Utils",
+    "file": "XZ-Utils",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "ymfm",
+    "file": "ymfm",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "yoke",
+    "file": "yoke",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "zerocopy",
+    "file": "zerocopy",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "zerofrom",
+    "file": "zerofrom",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "zeroize",
+    "file": "zeroize",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "zerotrie",
+    "file": "zerotrie",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "zerovec",
+    "file": "zerovec",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "zip",
+    "file": "zip",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "zita-resampler",
+    "file": "zita-resampler",
+    "platform": "shared",
+    "engineID": "zRealLive",
+    "kind": "curated"
+  },
+  {
+    "name": "zknife",
+    "file": "zknife",
+    "platform": "shared",
+    "engineID": "knife",
+    "kind": "curated"
+  },
+  {
+    "name": "zlib",
+    "file": "zlib",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "curated"
+  },
+  {
+    "name": "zlib-rs",
+    "file": "zlib-rs",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "zmij",
+    "file": "zmij",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "zopfli",
+    "file": "zopfli",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "zune-core",
+    "file": "zune-core",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  },
+  {
+    "name": "zune-inflate",
+    "file": "zune-inflate",
+    "platform": "shared",
+    "engineID": "fvp",
+    "kind": "rust"
+  },
+  {
+    "name": "zune-jpeg",
+    "file": "zune-jpeg",
+    "platform": "shared",
+    "engineID": null,
+    "kind": "rust"
+  }
+]

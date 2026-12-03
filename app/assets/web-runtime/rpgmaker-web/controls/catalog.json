@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "profileID": "rpgmaker-default",
+  "actions": [
+    {
+      "id": "rpgmaker.up",
+      "symbol": "up",
+      "code": "ArrowUp"
+    },
+    {
+      "id": "rpgmaker.down",
+      "symbol": "down",
+      "code": "ArrowDown"
+    },
+    {
+      "id": "rpgmaker.left",
+      "symbol": "left",
+      "code": "ArrowLeft"
+    },
+    {
+      "id": "rpgmaker.right",
+      "symbol": "right",
+      "code": "ArrowRight"
+    },
+    {
+      "id": "rpgmaker.ok",
+      "symbol": "ok",
+      "code": "KeyZ"
+    },
+    {
+      "id": "rpgmaker.cancel",
+      "symbol": "escape",
+      "code": "KeyX"
+    },
+    {
+      "id": "rpgmaker.menu",
+      "symbol": "menu",
+      "code": "KeyX"
+    },
+    {
+      "id": "rpgmaker.dash",
+      "symbol": "shift",
+      "code": "ShiftLeft"
+    },
+    {
+      "id": "rpgmaker.pageUp",
+      "symbol": "pageup",
+      "code": "PageUp"
+    },
+    {
+      "id": "rpgmaker.pageDown",
+      "symbol": "pagedown",
+      "code": "PageDown"
+    },
+    {
+      "id": "rpgmaker.shift",
+      "symbol": "shift",
+      "code": "ShiftLeft"
+    },
+    {
+      "id": "rpgmaker.control",
+      "code": "ControlLeft"
+    },
+    {
+      "id": "rpgmaker.alt",
+      "code": "AltLeft"
+    },
+    {
+      "id": "rpgmaker.tab",
+      "code": "Tab"
+    },
+    {
+      "id": "rpgmaker.escape",
+      "symbol": "escape",
+      "code": "Escape"
+    },
+    {
+      "id": "rpgmaker.enter",
+      "symbol": "ok",
+      "code": "Enter"
+    },
+    {
+      "id": "rpgmaker.space",
+      "symbol": "ok",
+      "code": "Space"
+    },
+    {
+      "id": "rpgmaker.f2",
+      "code": "F2"
+    },
+    {
+      "id": "rpgmaker.f3",
+      "code": "F3"
+    },
+    {
+      "id": "rpgmaker.f4",
+      "code": "F4"
+    },
+    {
+      "id": "rpgmaker.f5",
+      "code": "F5"
+    },
+    {
+      "id": "rpgmaker.f8",
+      "code": "F8"
+    },
+    {
+      "id": "rpgmaker.f9",
+      "code": "F9"
+    },
+    {
+      "id": "rpgmaker.screenshot",
+      "delivery": "native"
+    },
+    {
+      "id": "rpgmaker.showKeyboard",
+      "delivery": "native"
+    }
+  ]
+}

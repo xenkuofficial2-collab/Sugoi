@@ -1,0 +1,3 @@
+ai5-sdl2 (movie.c)
+Copyright (C) 2023 kichikuou <KichikuouChrome@gmail.com>
+Copyright (C) 2024 Nunuhara Cabbage <nunuhara@haniwa.technology>

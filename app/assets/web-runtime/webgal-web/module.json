@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "engineID": "webgal-web",
+  "displayName": "WebGAL",
+  "variants": [
+    "webgal",
+    "webgal-electron"
+  ],
+  "exactSuppliedRuntime": true,
+  "bridgeNamespace": "webgal",
+  "services": [
+    "detector",
+    "importer",
+    "executionBinding",
+    "launchPreparer",
+    "sessionFactory",
+    "metadata",
+    "gameData",
+    "saves",
+    "screenshots",
+    "controls",
+    "settings",
+    "diagnostics",
+    "persistentWebState"
+  ],
+  "capabilities": [
+    "canvas",
+    "webaudio",
+    "video",
+    "indexedDB",
+    "screenshots",
+    "controllers",
+    "keyboard",
+    "pointer",
+    "touch",
+    "ime"
+  ],
+  "profileCatalog": "profiles/catalog.json",
+  "overlayCatalog": "overlays/catalog.json",
+  "patchCatalog": "patches/catalog.json",
+  "settings": [
+    {
+      "key": "webgal.platform",
+      "type": "enum",
+      "default": "desktop",
+      "values": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    {
+      "key": "webgal.consoleCapture",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "key": "webgal.compatibilityFixes",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "key": "webgal.screenFilter",
+      "type": "enum",
+      "default": "automatic",
+      "values": [
+        "automatic",
+        "nearest",
+        "bilinear",
+        "scanlines"
+      ]
+    }
+  ]
+}

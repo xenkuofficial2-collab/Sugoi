@@ -1,0 +1,134 @@
+{
+  "schema": 1,
+  "engineID": "rpgmaker-web",
+  "profiles": [
+    {
+      "id": "rpgmaker-web/mv/legacy",
+      "variant": "mv",
+      "versions": "1.0-1.2",
+      "hostProfile": "legacy",
+      "originMode": "asset-loader",
+      "storageAdapter": "mv-runtime",
+      "encryptionAdapter": "mv-system-json",
+      "caseFallback": false,
+      "overlays": []
+    },
+    {
+      "id": "rpgmaker-web/mv/mid-generation",
+      "variant": "mv",
+      "versions": "1.3-1.5",
+      "hostProfile": "standard",
+      "originMode": "asset-loader",
+      "storageAdapter": "mv-runtime",
+      "encryptionAdapter": "mv-system-json",
+      "caseFallback": false,
+      "overlays": []
+    },
+    {
+      "id": "rpgmaker-web/mv/1.6x",
+      "variant": "mv",
+      "versions": "1.6.x",
+      "hostProfile": "modern",
+      "originMode": "asset-loader",
+      "storageAdapter": "mv-runtime",
+      "encryptionAdapter": "mv-system-json",
+      "caseFallback": false,
+      "overlays": []
+    },
+    {
+      "id": "rpgmaker-web/mv/community",
+      "variant": "mv",
+      "hostProfile": "modern",
+      "originMode": "asset-loader",
+      "storageAdapter": "mv-runtime",
+      "encryptionAdapter": "runtime",
+      "caseFallback": false,
+      "overlays": []
+    },
+    {
+      "id": "rpgmaker-web/mv/modified",
+      "variant": "mv",
+      "hostProfile": "permissive",
+      "originMode": "asset-loader",
+      "storageAdapter": "exact-runtime",
+      "encryptionAdapter": "runtime",
+      "caseFallback": false,
+      "overlays": []
+    },
+    {
+      "id": "rpgmaker-web/mv/generic",
+      "variant": "mv",
+      "fallback": true,
+      "hostProfile": "permissive",
+      "originMode": "asset-loader",
+      "storageAdapter": "exact-runtime",
+      "encryptionAdapter": "runtime",
+      "caseFallback": false,
+      "overlays": []
+    },
+    {
+      "id": "rpgmaker-web/mz/early",
+      "variant": "mz",
+      "versions": "1.0-1.2",
+      "hostProfile": "modern",
+      "originMode": "asset-loader",
+      "storageAdapter": "mz-runtime",
+      "encryptionAdapter": "mz-system-json",
+      "caseFallback": false,
+      "overlays": []
+    },
+    {
+      "id": "rpgmaker-web/mz/middle",
+      "variant": "mz",
+      "versions": "1.3-1.6",
+      "hostProfile": "modern",
+      "originMode": "asset-loader",
+      "storageAdapter": "mz-runtime",
+      "encryptionAdapter": "mz-system-json",
+      "caseFallback": false,
+      "overlays": []
+    },
+    {
+      "id": "rpgmaker-web/mz/current",
+      "variant": "mz",
+      "versions": "1.7+",
+      "hostProfile": "modern-effects",
+      "originMode": "loopback-https",
+      "storageAdapter": "mz-runtime",
+      "encryptionAdapter": "mz-system-json",
+      "caseFallback": false,
+      "overlays": []
+    },
+    {
+      "id": "rpgmaker-web/mz/community",
+      "variant": "mz",
+      "hostProfile": "modern-effects",
+      "originMode": "asset-loader",
+      "storageAdapter": "mz-runtime",
+      "encryptionAdapter": "runtime",
+      "caseFallback": false,
+      "overlays": []
+    },
+    {
+      "id": "rpgmaker-web/mz/modified",
+      "variant": "mz",
+      "hostProfile": "permissive-effects",
+      "originMode": "loopback-https",
+      "storageAdapter": "exact-runtime",
+      "encryptionAdapter": "runtime",
+      "caseFallback": false,
+      "overlays": []
+    },
+    {
+      "id": "rpgmaker-web/mz/generic",
+      "variant": "mz",
+      "fallback": true,
+      "hostProfile": "permissive-effects",
+      "originMode": "asset-loader",
+      "storageAdapter": "exact-runtime",
+      "encryptionAdapter": "runtime",
+      "caseFallback": false,
+      "overlays": []
+    }
+  ]
+}

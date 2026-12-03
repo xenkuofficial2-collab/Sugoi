@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "engineID": "webgal-web",
+  "profiles": [
+    {
+      "id": "webgal-web/webgal/standard",
+      "variant": "webgal",
+      "overlays": []
+    },
+    {
+      "id": "webgal-web/webgal-electron/standard",
+      "variant": "webgal-electron",
+      "overlays": []
+    }
+  ]
+}

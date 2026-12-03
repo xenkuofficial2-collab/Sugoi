@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "engineID": "rpgmaker-web",
+  "formats": [
+    {"id":"rpgmaker.mv.localstorage","variant":"mv","store":"localStorage","keys":["RPG Config","RPG Global","RPG FileN"],"codec":"game-runtime-or-LZString-JsonEx"},
+    {"id":"rpgmaker.mv.rpgsave","variant":"mv","store":"managedFiles","extensions":[".rpgsave",".bak"],"names":["config.rpgsave","global.rpgsave","fileN.rpgsave"],"codec":"game-runtime-or-LZString-JsonEx"},
+    {"id":"rpgmaker.mz.localforage","variant":"mz","store":"indexedDB","entries":["config","global","autosave","fileN"],"codec":"game-runtime-or-StorageManager"},
+    {"id":"rpgmaker.mz.rmmzsave","variant":"mz","store":"managedFiles","extensions":[".rmmzsave",".bak"],"names":["config.rmmzsave","global.rmmzsave","autosave.rmmzsave","fileN.rmmzsave"],"codec":"game-runtime-or-StorageManager"},
+    {"id":"rpgmaker.plugin-save","variants":["mv","mz"],"stores":["localStorage","indexedDB","pluginFiles"],"opaque":true}
+  ],
+  "exports": ["zs.web-persistent-state.v1","rpgmaker.mv.desktop-directory","rpgmaker.mz.desktop-directory","raw-browser-store","individual-native-save","plugin-files"]
+}

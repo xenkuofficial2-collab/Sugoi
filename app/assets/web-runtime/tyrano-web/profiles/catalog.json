@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "engineID": "tyrano-web",
+  "profiles": [
+    {
+      "id": "tyrano-web/tyranoscript/legacy",
+      "variant": "tyranoscript",
+      "versions": "before 4.00",
+      "overlays": []
+    },
+    {
+      "id": "tyrano-web/tyranoscript/v4",
+      "variant": "tyranoscript",
+      "versions": "4.00-4.99",
+      "overlays": []
+    },
+    {
+      "id": "tyrano-web/tyranoscript/v5",
+      "variant": "tyranoscript",
+      "versions": "5.00 and later",
+      "overlays": []
+    },
+    {
+      "id": "tyrano-web/tyranobuilder/legacy",
+      "variant": "tyranobuilder",
+      "versions": "before 4.00",
+      "overlays": []
+    },
+    {
+      "id": "tyrano-web/tyranobuilder/v4",
+      "variant": "tyranobuilder",
+      "versions": "4.00-4.99",
+      "overlays": []
+    },
+    {
+      "id": "tyrano-web/tyranobuilder/v5",
+      "variant": "tyranobuilder",
+      "versions": "5.00 and later",
+      "overlays": []
+    }
+  ]
+}

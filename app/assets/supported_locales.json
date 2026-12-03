@@ -1,0 +1,1062 @@
+{
+  "schemaVersion": 1,
+  "totalCount": 97,
+  "rtlLocales": [
+    "ar",
+    "fa",
+    "he",
+    "ur"
+  ],
+  "locales": [
+    {
+      "code": "en",
+      "playStoreCode": "en-US",
+      "nativeName": "English",
+      "englishName": "English",
+      "isRtl": false,
+      "valuesDir": "values",
+      "source": "ios_lproj",
+      "aliases": [
+        "en-US"
+      ]
+    },
+    {
+      "code": "en-AU",
+      "playStoreCode": "en-AU",
+      "nativeName": "English (Australia)",
+      "englishName": "English (Australia)",
+      "isRtl": false,
+      "valuesDir": "values-en-rAU",
+      "source": "ios_lproj",
+      "aliases": []
+    },
+    {
+      "code": "en-CA",
+      "playStoreCode": "en-CA",
+      "nativeName": "English (Canada)",
+      "englishName": "English (Canada)",
+      "isRtl": false,
+      "valuesDir": "values-en-rCA",
+      "source": "ios_lproj",
+      "aliases": []
+    },
+    {
+      "code": "en-GB",
+      "playStoreCode": "en-GB",
+      "nativeName": "English (United Kingdom)",
+      "englishName": "English (United Kingdom)",
+      "isRtl": false,
+      "valuesDir": "values-en-rGB",
+      "source": "ios_lproj",
+      "aliases": []
+    },
+    {
+      "code": "en-IN",
+      "playStoreCode": "en-IN",
+      "nativeName": "English (India)",
+      "englishName": "English (India)",
+      "isRtl": false,
+      "valuesDir": "values-en-rIN",
+      "source": "google_play_regional",
+      "aliases": []
+    },
+    {
+      "code": "en-SG",
+      "playStoreCode": "en-SG",
+      "nativeName": "English (Singapore)",
+      "englishName": "English (Singapore)",
+      "isRtl": false,
+      "valuesDir": "values-en-rSG",
+      "source": "google_play_regional",
+      "aliases": []
+    },
+    {
+      "code": "en-ZA",
+      "playStoreCode": "en-ZA",
+      "nativeName": "English (South Africa)",
+      "englishName": "English (South Africa)",
+      "isRtl": false,
+      "valuesDir": "values-en-rZA",
+      "source": "google_play_regional",
+      "aliases": []
+    },
+    {
+      "code": "af",
+      "playStoreCode": "af",
+      "nativeName": "Afrikaans",
+      "englishName": "Afrikaans",
+      "isRtl": false,
+      "valuesDir": "values-af",
+      "source": "google_play_translated",
+      "aliases": []
+    },
+    {
+      "code": "am",
+      "playStoreCode": "am",
+      "nativeName": "አማርኛ",
+      "englishName": "Amharic",
+      "isRtl": false,
+      "valuesDir": "values-am",
+      "source": "google_play_translated",
+      "aliases": []
+    },
+    {
+      "code": "ar",
+      "playStoreCode": "ar",
+      "nativeName": "العربية",
+      "englishName": "Arabic",
+      "isRtl": true,
+      "valuesDir": "values-ar",
+      "source": "ios_lproj",
+      "aliases": []
+    },
+    {
+      "code": "az",
+      "playStoreCode": "az-AZ",
+      "nativeName": "Azərbaycan dili",
+      "englishName": "Azerbaijani",
+      "isRtl": false,
+      "valuesDir": "values-az",
+      "source": "google_play_translated",
+      "aliases": [
+        "az-AZ"
+      ]
+    },
+    {
+      "code": "be",
+      "playStoreCode": "be",
+      "nativeName": "Беларуская",
+      "englishName": "Belarusian",
+      "isRtl": false,
+      "valuesDir": "values-be",
+      "source": "google_play_translated",
+      "aliases": []
+    },
+    {
+      "code": "bg",
+      "playStoreCode": "bg",
+      "nativeName": "Български",
+      "englishName": "Bulgarian",
+      "isRtl": false,
+      "valuesDir": "values-bg",
+      "source": "google_play_translated",
+      "aliases": []
+    },
+    {
+      "code": "bn",
+      "playStoreCode": "bn-BD",
+      "nativeName": "বাংলা",
+      "englishName": "Bengali",
+      "isRtl": false,
+      "valuesDir": "values-bn",
+      "source": "ios_lproj",
+      "aliases": []
+    },
+    {
+      "code": "bn-BD",
+      "playStoreCode": "bn-BD",
+      "nativeName": "বাংলা (বাংলাদেশ)",
+      "englishName": "Bengali (Bangladesh)",
+      "isRtl": false,
+      "valuesDir": "values-bn-rBD",
+      "source": "google_play_regional",
+      "aliases": []
+    },
+    {
+      "code": "ca",
+      "playStoreCode": "ca",
+      "nativeName": "Català",
+      "englishName": "Catalan",
+      "isRtl": false,
+      "valuesDir": "values-ca",
+      "source": "ios_lproj",
+      "aliases": []
+    },
+    {
+      "code": "cs",
+      "playStoreCode": "cs-CZ",
+      "nativeName": "Čeština",
+      "englishName": "Czech",
+      "isRtl": false,
+      "valuesDir": "values-cs",
+      "source": "ios_lproj",
+      "aliases": [
+        "cs-CZ"
+      ]
+    },
+    {
+      "code": "da",
+      "playStoreCode": "da-DK",
+      "nativeName": "Dansk",
+      "englishName": "Danish",
+      "isRtl": false,
+      "valuesDir": "values-da",
+      "source": "ios_lproj",
+      "aliases": [
+        "da-DK"
+      ]
+    },
+    {
+      "code": "de",
+      "playStoreCode": "de-DE",
+      "nativeName": "Deutsch",
+      "englishName": "German",
+      "isRtl": false,
+      "valuesDir": "values-de",
+      "source": "ios_lproj",
+      "aliases": [
+        "de-DE"
+      ]
+    },
+    {
+      "code": "de-AT",
+      "playStoreCode": "de-AT",
+      "nativeName": "Deutsch (Österreich)",
+      "englishName": "German (Austria)",
+      "isRtl": false,
+      "valuesDir": "values-de-rAT",
+      "source": "google_play_regional",
+      "aliases": []
+    },
+    {
+      "code": "de-CH",
+      "playStoreCode": "de-CH",
+      "nativeName": "Deutsch (Schweiz)",
+      "englishName": "German (Switzerland)",
+      "isRtl": false,
+      "valuesDir": "values-de-rCH",
+      "source": "google_play_regional",
+      "aliases": []
+    },
+    {
+      "code": "el",
+      "playStoreCode": "el-GR",
+      "nativeName": "Ελληνικά",
+      "englishName": "Greek",
+      "isRtl": false,
+      "valuesDir": "values-el",
+      "source": "ios_lproj",
+      "aliases": [
+        "el-GR"
+      ]
+    },
+    {
+      "code": "es",
+      "playStoreCode": "es-ES",
+      "nativeName": "Español (España)",
+      "englishName": "Spanish (Spain)",
+      "isRtl": false,
+      "valuesDir": "values-es",
+      "source": "ios_lproj",
+      "aliases": [
+        "es-ES"
+      ]
+    },
+    {
+      "code": "es-419",
+      "playStoreCode": "es-419",
+      "nativeName": "Español (Latinoamérica)",
+      "englishName": "Spanish (Latin America)",
+      "isRtl": false,
+      "valuesDir": "values-b+es+419",
+      "source": "google_play_regional",
+      "aliases": []
+    },
+    {
+      "code": "es-MX",
+      "playStoreCode": "es-MX",
+      "nativeName": "Español (México)",
+      "englishName": "Spanish (Mexico)",
+      "isRtl": false,
+      "valuesDir": "values-es-rMX",
+      "source": "ios_lproj",
+      "aliases": []
+    },
+    {
+      "code": "es-US",
+      "playStoreCode": "es-US",
+      "nativeName": "Español (Estados Unidos)",
+      "englishName": "Spanish (United States)",
+      "isRtl": false,
+      "valuesDir": "values-es-rUS",
+      "source": "google_play_regional",
+      "aliases": []
+    },
+    {
+      "code": "et",
+      "playStoreCode": "et",
+      "nativeName": "Eesti",
+      "englishName": "Estonian",
+      "isRtl": false,
+      "valuesDir": "values-et",
+      "source": "google_play_translated",
+      "aliases": []
+    },
+    {
+      "code": "eu",
+      "playStoreCode": "eu-ES",
+      "nativeName": "Euskara",
+      "englishName": "Basque",
+      "isRtl": false,
+      "valuesDir": "values-eu",
+      "source": "google_play_translated",
+      "aliases": [
+        "eu-ES"
+      ]
+    },
+    {
+      "code": "fa",
+      "playStoreCode": "fa",
+      "nativeName": "فارسی",
+      "englishName": "Persian",
+      "isRtl": true,
+      "valuesDir": "values-fa",
+      "source": "google_play_translated",
+      "aliases": []
+    },
+    {
+      "code": "fi",
+      "playStoreCode": "fi-FI",
+      "nativeName": "Suomi",
+      "englishName": "Finnish",
+      "isRtl": false,
+      "valuesDir": "values-fi",
+      "source": "ios_lproj",
+      "aliases": [
+        "fi-FI"
+      ]
+    },
+    {
+      "code": "fil",
+      "playStoreCode": "fil",
+      "nativeName": "Filipino",
+      "englishName": "Filipino",
+      "isRtl": false,
+      "valuesDir": "values-b+fil",
+      "source": "ios_lproj",
+      "aliases": [
+        "tl"
+      ]
+    },
+    {
+      "code": "fr",
+      "playStoreCode": "fr-FR",
+      "nativeName": "Français",
+      "englishName": "French",
+      "isRtl": false,
+      "valuesDir": "values-fr",
+      "source": "ios_lproj",
+      "aliases": [
+        "fr-FR"
+      ]
+    },
+    {
+      "code": "fr-CA",
+      "playStoreCode": "fr-CA",
+      "nativeName": "Français (Canada)",
+      "englishName": "French (Canada)",
+      "isRtl": false,
+      "valuesDir": "values-fr-rCA",
+      "source": "ios_lproj",
+      "aliases": []
+    },
+    {
+      "code": "fr-CH",
+      "playStoreCode": "fr-CH",
+      "nativeName": "Français (Suisse)",
+      "englishName": "French (Switzerland)",
+      "isRtl": false,
+      "valuesDir": "values-fr-rCH",
+      "source": "google_play_regional",
+      "aliases": []
+    },
+    {
+      "code": "gl",
+      "playStoreCode": "gl-ES",
+      "nativeName": "Galego",
+      "englishName": "Galician",
+      "isRtl": false,
+      "valuesDir": "values-gl",
+      "source": "google_play_translated",
+      "aliases": [
+        "gl-ES"
+      ]
+    },
+    {
+      "code": "gu",
+      "playStoreCode": "gu",
+      "nativeName": "ગુજરાતી",
+      "englishName": "Gujarati",
+      "isRtl": false,
+      "valuesDir": "values-gu",
+      "source": "ios_lproj",
+      "aliases": []
+    },
+    {
+      "code": "gu-IN",
+      "playStoreCode": "gu-IN",
+      "nativeName": "ગુજરાતી (ભારત)",
+      "englishName": "Gujarati (India)",
+      "isRtl": false,
+      "valuesDir": "values-gu-rIN",
+      "source": "google_play_regional",
+      "aliases": []
+    },
+    {
+      "code": "he",
+      "playStoreCode": "iw-IL",
+      "nativeName": "עברית",
+      "englishName": "Hebrew",
+      "isRtl": true,
+      "valuesDir": "values-he",
+      "source": "ios_lproj",
+      "aliases": [
+        "iw",
+        "iw-IL"
+      ]
+    },
+    {
+      "code": "hi",
+      "playStoreCode": "hi-IN",
+      "nativeName": "हिन्दी",
+      "englishName": "Hindi",
+      "isRtl": false,
+      "valuesDir": "values-hi",
+      "source": "ios_lproj",
+      "aliases": [
+        "hi-IN"
+      ]
+    },
+    {
+      "code": "hr",
+      "playStoreCode": "hr",
+      "nativeName": "Hrvatski",
+      "englishName": "Croatian",
+      "isRtl": false,
+      "valuesDir": "values-hr",
+      "source": "ios_lproj",
+      "aliases": []
+    },
+    {
+      "code": "hu",
+      "playStoreCode": "hu-HU",
+      "nativeName": "Magyar",
+      "englishName": "Hungarian",
+      "isRtl": false,
+      "valuesDir": "values-hu",
+      "source": "ios_lproj",
+      "aliases": [
+        "hu-HU"
+      ]
+    },
+    {
+      "code": "hy",
+      "playStoreCode": "hy-AM",
+      "nativeName": "Հայերեն",
+      "englishName": "Armenian",
+      "isRtl": false,
+      "valuesDir": "values-hy",
+      "source": "google_play_translated",
+      "aliases": [
+        "hy-AM"
+      ]
+    },
+    {
+      "code": "id",
+      "playStoreCode": "id",
+      "nativeName": "Bahasa Indonesia",
+      "englishName": "Indonesian",
+      "isRtl": false,
+      "valuesDir": "values-id",
+      "source": "ios_lproj",
+      "aliases": [
+        "in"
+      ]
+    },
+    {
+      "code": "is",
+      "playStoreCode": "is-IS",
+      "nativeName": "Íslenska",
+      "englishName": "Icelandic",
+      "isRtl": false,
+      "valuesDir": "values-is",
+      "source": "google_play_translated",
+      "aliases": [
+        "is-IS"
+      ]
+    },
+    {
+      "code": "it",
+      "playStoreCode": "it-IT",
+      "nativeName": "Italiano",
+      "englishName": "Italian",
+      "isRtl": false,
+      "valuesDir": "values-it",
+      "source": "ios_lproj",
+      "aliases": [
+        "it-IT"
+      ]
+    },
+    {
+      "code": "ja",
+      "playStoreCode": "ja-JP",
+      "nativeName": "日本語",
+      "englishName": "Japanese",
+      "isRtl": false,
+      "valuesDir": "values-ja",
+      "source": "ios_lproj",
+      "aliases": [
+        "ja-JP"
+      ]
+    },
+    {
+      "code": "ka",
+      "playStoreCode": "ka-GE",
+      "nativeName": "ქართული",
+      "englishName": "Georgian",
+      "isRtl": false,
+      "valuesDir": "values-ka",
+      "source": "google_play_translated",
+      "aliases": [
+        "ka-GE"
+      ]
+    },
+    {
+      "code": "kk",
+      "playStoreCode": "kk",
+      "nativeName": "Қазақ тілі",
+      "englishName": "Kazakh",
+      "isRtl": false,
+      "valuesDir": "values-kk",
+      "source": "google_play_translated",
+      "aliases": []
+    },
+    {
+      "code": "km",
+      "playStoreCode": "km-KH",
+      "nativeName": "ខ្មែរ",
+      "englishName": "Khmer",
+      "isRtl": false,
+      "valuesDir": "values-km",
+      "source": "google_play_translated",
+      "aliases": [
+        "km-KH"
+      ]
+    },
+    {
+      "code": "kn",
+      "playStoreCode": "kn-IN",
+      "nativeName": "ಕನ್ನಡ",
+      "englishName": "Kannada",
+      "isRtl": false,
+      "valuesDir": "values-kn",
+      "source": "ios_lproj",
+      "aliases": []
+    },
+    {
+      "code": "kn-IN",
+      "playStoreCode": "kn-IN",
+      "nativeName": "ಕನ್ನಡ (ಭಾರತ)",
+      "englishName": "Kannada (India)",
+      "isRtl": false,
+      "valuesDir": "values-kn-rIN",
+      "source": "google_play_regional",
+      "aliases": []
+    },
+    {
+      "code": "ko",
+      "playStoreCode": "ko-KR",
+      "nativeName": "한국어",
+      "englishName": "Korean",
+      "isRtl": false,
+      "valuesDir": "values-ko",
+      "source": "ios_lproj",
+      "aliases": [
+        "ko-KR"
+      ]
+    },
+    {
+      "code": "ky",
+      "playStoreCode": "ky-KG",
+      "nativeName": "Кыргызча",
+      "englishName": "Kyrgyz",
+      "isRtl": false,
+      "valuesDir": "values-ky",
+      "source": "google_play_translated",
+      "aliases": [
+        "ky-KG"
+      ]
+    },
+    {
+      "code": "lo",
+      "playStoreCode": "lo-LA",
+      "nativeName": "ລາວ",
+      "englishName": "Lao",
+      "isRtl": false,
+      "valuesDir": "values-lo",
+      "source": "google_play_translated",
+      "aliases": [
+        "lo-LA"
+      ]
+    },
+    {
+      "code": "lt",
+      "playStoreCode": "lt",
+      "nativeName": "Lietuvių",
+      "englishName": "Lithuanian",
+      "isRtl": false,
+      "valuesDir": "values-lt",
+      "source": "google_play_translated",
+      "aliases": []
+    },
+    {
+      "code": "lv",
+      "playStoreCode": "lv",
+      "nativeName": "Latviešu",
+      "englishName": "Latvian",
+      "isRtl": false,
+      "valuesDir": "values-lv",
+      "source": "google_play_translated",
+      "aliases": []
+    },
+    {
+      "code": "mk",
+      "playStoreCode": "mk-MK",
+      "nativeName": "Македонски",
+      "englishName": "Macedonian",
+      "isRtl": false,
+      "valuesDir": "values-mk",
+      "source": "google_play_translated",
+      "aliases": [
+        "mk-MK"
+      ]
+    },
+    {
+      "code": "ml",
+      "playStoreCode": "ml-IN",
+      "nativeName": "മലയാളം",
+      "englishName": "Malayalam",
+      "isRtl": false,
+      "valuesDir": "values-ml",
+      "source": "ios_lproj",
+      "aliases": []
+    },
+    {
+      "code": "ml-IN",
+      "playStoreCode": "ml-IN",
+      "nativeName": "മലയാളം (ഇന്ത്യ)",
+      "englishName": "Malayalam (India)",
+      "isRtl": false,
+      "valuesDir": "values-ml-rIN",
+      "source": "google_play_regional",
+      "aliases": []
+    },
+    {
+      "code": "mn",
+      "playStoreCode": "mn-MN",
+      "nativeName": "Монгол",
+      "englishName": "Mongolian",
+      "isRtl": false,
+      "valuesDir": "values-mn",
+      "source": "google_play_translated",
+      "aliases": [
+        "mn-MN"
+      ]
+    },
+    {
+      "code": "mr",
+      "playStoreCode": "mr-IN",
+      "nativeName": "मराठी",
+      "englishName": "Marathi",
+      "isRtl": false,
+      "valuesDir": "values-mr",
+      "source": "ios_lproj",
+      "aliases": []
+    },
+    {
+      "code": "mr-IN",
+      "playStoreCode": "mr-IN",
+      "nativeName": "मराठी (भारत)",
+      "englishName": "Marathi (India)",
+      "isRtl": false,
+      "valuesDir": "values-mr-rIN",
+      "source": "google_play_regional",
+      "aliases": []
+    },
+    {
+      "code": "ms",
+      "playStoreCode": "ms",
+      "nativeName": "Bahasa Melayu",
+      "englishName": "Malay",
+      "isRtl": false,
+      "valuesDir": "values-ms",
+      "source": "ios_lproj",
+      "aliases": [
+        "ms-MY"
+      ]
+    },
+    {
+      "code": "my",
+      "playStoreCode": "my-MM",
+      "nativeName": "မြန်မာ",
+      "englishName": "Burmese",
+      "isRtl": false,
+      "valuesDir": "values-my",
+      "source": "google_play_translated",
+      "aliases": [
+        "my-MM"
+      ]
+    },
+    {
+      "code": "nb",
+      "playStoreCode": "no-NO",
+      "nativeName": "Norsk Bokmål",
+      "englishName": "Norwegian Bokmål",
+      "isRtl": false,
+      "valuesDir": "values-nb",
+      "source": "ios_lproj",
+      "aliases": [
+        "no",
+        "no-NO"
+      ]
+    },
+    {
+      "code": "ne",
+      "playStoreCode": "ne-NP",
+      "nativeName": "नेपाली",
+      "englishName": "Nepali",
+      "isRtl": false,
+      "valuesDir": "values-ne",
+      "source": "google_play_translated",
+      "aliases": [
+        "ne-NP"
+      ]
+    },
+    {
+      "code": "nl",
+      "playStoreCode": "nl-NL",
+      "nativeName": "Nederlands",
+      "englishName": "Dutch",
+      "isRtl": false,
+      "valuesDir": "values-nl",
+      "source": "ios_lproj",
+      "aliases": [
+        "nl-NL"
+      ]
+    },
+    {
+      "code": "or",
+      "playStoreCode": "or",
+      "nativeName": "ଓଡ଼ିଆ",
+      "englishName": "Odia",
+      "isRtl": false,
+      "valuesDir": "values-or",
+      "source": "ios_lproj",
+      "aliases": []
+    },
+    {
+      "code": "pa",
+      "playStoreCode": "pa",
+      "nativeName": "ਪੰਜਾਬੀ",
+      "englishName": "Punjabi",
+      "isRtl": false,
+      "valuesDir": "values-pa",
+      "source": "ios_lproj",
+      "aliases": []
+    },
+    {
+      "code": "pa-IN",
+      "playStoreCode": "pa-IN",
+      "nativeName": "ਪੰਜਾਬੀ (ਭਾਰਤ)",
+      "englishName": "Punjabi (India)",
+      "isRtl": false,
+      "valuesDir": "values-pa-rIN",
+      "source": "google_play_regional",
+      "aliases": []
+    },
+    {
+      "code": "pl",
+      "playStoreCode": "pl-PL",
+      "nativeName": "Polski",
+      "englishName": "Polish",
+      "isRtl": false,
+      "valuesDir": "values-pl",
+      "source": "ios_lproj",
+      "aliases": [
+        "pl-PL"
+      ]
+    },
+    {
+      "code": "pt",
+      "playStoreCode": "pt-BR",
+      "nativeName": "Português",
+      "englishName": "Portuguese",
+      "isRtl": false,
+      "valuesDir": "values-pt",
+      "source": "google_play_regional",
+      "aliases": []
+    },
+    {
+      "code": "pt-BR",
+      "playStoreCode": "pt-BR",
+      "nativeName": "Português (Brasil)",
+      "englishName": "Portuguese (Brazil)",
+      "isRtl": false,
+      "valuesDir": "values-pt-rBR",
+      "source": "ios_lproj",
+      "aliases": []
+    },
+    {
+      "code": "pt-PT",
+      "playStoreCode": "pt-PT",
+      "nativeName": "Português (Portugal)",
+      "englishName": "Portuguese (Portugal)",
+      "isRtl": false,
+      "valuesDir": "values-pt-rPT",
+      "source": "ios_lproj",
+      "aliases": []
+    },
+    {
+      "code": "rm",
+      "playStoreCode": "rm",
+      "nativeName": "Rumantsch",
+      "englishName": "Romansh",
+      "isRtl": false,
+      "valuesDir": "values-rm",
+      "source": "google_play_translated",
+      "aliases": []
+    },
+    {
+      "code": "ro",
+      "playStoreCode": "ro",
+      "nativeName": "Română",
+      "englishName": "Romanian",
+      "isRtl": false,
+      "valuesDir": "values-ro",
+      "source": "ios_lproj",
+      "aliases": []
+    },
+    {
+      "code": "ru",
+      "playStoreCode": "ru-RU",
+      "nativeName": "Русский",
+      "englishName": "Russian",
+      "isRtl": false,
+      "valuesDir": "values-ru",
+      "source": "ios_lproj",
+      "aliases": [
+        "ru-RU"
+      ]
+    },
+    {
+      "code": "si",
+      "playStoreCode": "si-LK",
+      "nativeName": "සිංහල",
+      "englishName": "Sinhala",
+      "isRtl": false,
+      "valuesDir": "values-si",
+      "source": "google_play_translated",
+      "aliases": [
+        "si-LK"
+      ]
+    },
+    {
+      "code": "sk",
+      "playStoreCode": "sk",
+      "nativeName": "Slovenčina",
+      "englishName": "Slovak",
+      "isRtl": false,
+      "valuesDir": "values-sk",
+      "source": "ios_lproj",
+      "aliases": []
+    },
+    {
+      "code": "sl",
+      "playStoreCode": "sl",
+      "nativeName": "Slovenščina",
+      "englishName": "Slovenian",
+      "isRtl": false,
+      "valuesDir": "values-sl",
+      "source": "ios_lproj",
+      "aliases": []
+    },
+    {
+      "code": "sq",
+      "playStoreCode": "sq",
+      "nativeName": "Shqip",
+      "englishName": "Albanian",
+      "isRtl": false,
+      "valuesDir": "values-sq",
+      "source": "google_play_translated",
+      "aliases": []
+    },
+    {
+      "code": "sr",
+      "playStoreCode": "sr",
+      "nativeName": "Српски",
+      "englishName": "Serbian",
+      "isRtl": false,
+      "valuesDir": "values-sr",
+      "source": "google_play_translated",
+      "aliases": []
+    },
+    {
+      "code": "sv",
+      "playStoreCode": "sv-SE",
+      "nativeName": "Svenska",
+      "englishName": "Swedish",
+      "isRtl": false,
+      "valuesDir": "values-sv",
+      "source": "ios_lproj",
+      "aliases": [
+        "sv-SE"
+      ]
+    },
+    {
+      "code": "sw",
+      "playStoreCode": "sw",
+      "nativeName": "Kiswahili",
+      "englishName": "Swahili",
+      "isRtl": false,
+      "valuesDir": "values-sw",
+      "source": "google_play_translated",
+      "aliases": []
+    },
+    {
+      "code": "ta",
+      "playStoreCode": "ta-IN",
+      "nativeName": "தமிழ்",
+      "englishName": "Tamil",
+      "isRtl": false,
+      "valuesDir": "values-ta",
+      "source": "ios_lproj",
+      "aliases": []
+    },
+    {
+      "code": "ta-IN",
+      "playStoreCode": "ta-IN",
+      "nativeName": "தமிழ் (இந்தியா)",
+      "englishName": "Tamil (India)",
+      "isRtl": false,
+      "valuesDir": "values-ta-rIN",
+      "source": "google_play_regional",
+      "aliases": []
+    },
+    {
+      "code": "te",
+      "playStoreCode": "te-IN",
+      "nativeName": "తెలుగు",
+      "englishName": "Telugu",
+      "isRtl": false,
+      "valuesDir": "values-te",
+      "source": "ios_lproj",
+      "aliases": []
+    },
+    {
+      "code": "te-IN",
+      "playStoreCode": "te-IN",
+      "nativeName": "తెలుగు (భారతదేశం)",
+      "englishName": "Telugu (India)",
+      "isRtl": false,
+      "valuesDir": "values-te-rIN",
+      "source": "google_play_regional",
+      "aliases": []
+    },
+    {
+      "code": "th",
+      "playStoreCode": "th",
+      "nativeName": "ไทย",
+      "englishName": "Thai",
+      "isRtl": false,
+      "valuesDir": "values-th",
+      "source": "ios_lproj",
+      "aliases": []
+    },
+    {
+      "code": "tr",
+      "playStoreCode": "tr-TR",
+      "nativeName": "Türkçe",
+      "englishName": "Turkish",
+      "isRtl": false,
+      "valuesDir": "values-tr",
+      "source": "ios_lproj",
+      "aliases": [
+        "tr-TR"
+      ]
+    },
+    {
+      "code": "uk",
+      "playStoreCode": "uk",
+      "nativeName": "Українська",
+      "englishName": "Ukrainian",
+      "isRtl": false,
+      "valuesDir": "values-uk",
+      "source": "ios_lproj",
+      "aliases": []
+    },
+    {
+      "code": "ur",
+      "playStoreCode": "ur",
+      "nativeName": "اردو",
+      "englishName": "Urdu",
+      "isRtl": true,
+      "valuesDir": "values-ur",
+      "source": "ios_lproj",
+      "aliases": []
+    },
+    {
+      "code": "vi",
+      "playStoreCode": "vi",
+      "nativeName": "Tiếng Việt",
+      "englishName": "Vietnamese",
+      "isRtl": false,
+      "valuesDir": "values-vi",
+      "source": "ios_lproj",
+      "aliases": []
+    },
+    {
+      "code": "zh-Hans",
+      "playStoreCode": "zh-CN",
+      "nativeName": "简体中文",
+      "englishName": "Chinese (Simplified)",
+      "isRtl": false,
+      "valuesDir": "values-b+zh+Hans",
+      "source": "ios_lproj",
+      "aliases": [
+        "zh-CN"
+      ]
+    },
+    {
+      "code": "zh-Hant",
+      "playStoreCode": "zh-TW",
+      "nativeName": "繁體中文",
+      "englishName": "Chinese (Traditional)",
+      "isRtl": false,
+      "valuesDir": "values-b+zh+Hant",
+      "source": "ios_lproj",
+      "aliases": [
+        "zh-TW"
+      ]
+    },
+    {
+      "code": "zh-HK",
+      "playStoreCode": "zh-HK",
+      "nativeName": "繁體中文（香港）",
+      "englishName": "Chinese (Hong Kong)",
+      "isRtl": false,
+      "valuesDir": "values-b+zh+HK",
+      "source": "google_play_regional",
+      "aliases": []
+    },
+    {
+      "code": "zu",
+      "playStoreCode": "zu",
+      "nativeName": "isiZulu",
+      "englishName": "Zulu",
+      "isRtl": false,
+      "valuesDir": "values-zu",
+      "source": "google_play_translated",
+      "aliases": []
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "schema": 1,
+  "engineID": "flash-web",
+  "displayName": "Adobe Flash",
+  "variants": [
+    "swf",
+    "html"
+  ],
+  "exactSuppliedRuntime": false,
+  "bridgeNamespace": "flash",
+  "services": [
+    "detector",
+    "importer",
+    "executionBinding",
+    "launchPreparer",
+    "sessionFactory",
+    "metadata",
+    "gameData",
+    "saves",
+    "screenshots",
+    "controls",
+    "settings",
+    "diagnostics",
+    "persistentWebState"
+  ],
+  "capabilities": [
+    "canvas",
+    "webaudio",
+    "screenshots",
+    "controllers",
+    "keyboard",
+    "pointer",
+    "touch",
+    "ime"
+  ],
+  "profileCatalog": "profiles/catalog.json",
+  "overlayCatalog": "overlays/catalog.json",
+  "patchCatalog": "patches/catalog.json",
+  "settings": [
+    {
+      "key": "flash.renderer",
+      "type": "enum",
+      "default": "automatic",
+      "values": [
+        "automatic",
+        "webgl",
+        "canvas"
+      ]
+    },
+    {
+      "key": "flash.quality",
+      "type": "enum",
+      "default": "high",
+      "values": [
+        "low",
+        "medium",
+        "high",
+        "best"
+      ]
+    },
+    {
+      "key": "flash.letterbox",
+      "type": "enum",
+      "default": "on",
+      "values": [
+        "on",
+        "fullscreen",
+        "off"
+      ]
+    },
+    {
+      "key": "flash.maxExecutionDuration",
+      "type": "enum",
+      "default": "15",
+      "values": [
+        "15",
+        "30",
+        "60"
+      ]
+    },
+    {
+      "key": "flash.consoleCapture",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "key": "flash.compatibilityFixes",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "key": "flash.screenFilter",
+      "type": "enum",
+      "default": "automatic",
+      "values": [
+        "automatic",
+        "nearest",
+        "bilinear",
+        "scanlines"
+      ]
+    }
+  ]
+}

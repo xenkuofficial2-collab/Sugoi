@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "engineID": "rpgmaker-web",
+  "displayName": "RPG Maker MV/MZ",
+  "variants": [
+    "mv",
+    "mz"
+  ],
+  "exactSuppliedRuntime": true,
+  "bridgeNamespace": "rpgmaker",
+  "services": [
+    "detector",
+    "importer",
+    "executionBinding",
+    "launchPreparer",
+    "sessionFactory",
+    "metadata",
+    "gameData",
+    "saves",
+    "localContent",
+    "screenshots",
+    "controls",
+    "settings",
+    "diagnostics",
+    "persistentWebState"
+  ],
+  "capabilities": [
+    "webgl",
+    "canvas",
+    "webaudio",
+    "video",
+    "encryptedAssets",
+    "indexedDB",
+    "localContentLayers",
+    "replacementBase",
+    "portableSaveBundle",
+    "screenshots",
+    "controllers",
+    "keyboard",
+    "pointer",
+    "touch",
+    "ime"
+  ],
+  "profileCatalog": "profiles/catalog.json",
+  "controlCatalog": "controls/catalog.json",
+  "saveCatalog": "saves/catalog.json",
+  "overlayCatalog": "overlays/catalog.json",
+  "settings": [
+    {
+      "key": "rpgmaker.originMode",
+      "type": "enum",
+      "default": "profile",
+      "values": [
+        "profile",
+        "custom-scheme",
+        "asset-loader",
+        "loopback-http",
+        "loopback-https"
+      ]
+    },
+    {
+      "key": "rpgmaker.consoleCapture",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "key": "rpgmaker.compatibilityFixes",
+      "type": "boolean",
+      "default": true
+    }
+  ]
+}
