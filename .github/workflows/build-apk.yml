@@ -190,14 +190,6 @@ jobs:
           fi
           "$ANDROID_HOME/build-tools/35.0.0/zipalign" -c -v 4 Sugoi-debug-signed.apk
 
-      - name: Upload installable APK
-        uses: actions/upload-artifact@v4
-        with:
-          name: sugoi-debug-apk
-          path: Sugoi-debug-signed.apk
-          if-no-files-found: error
-          retention-days: 14
-
       - name: Decode APK for source investigation (best effort)
         continue-on-error: true
         shell: bash
@@ -230,3 +222,14 @@ jobs:
           path: inspection/
           if-no-files-found: ignore
           retention-days: 7
+
+
+      # Publish the APK last so it does not appear while the source-inspection
+      # stage is still running. The APK was already built and signed above.
+      - name: Upload installable APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: sugoi-debug-apk
+          path: Sugoi-debug-signed.apk
+          if-no-files-found: error
+          retention-days: 14
