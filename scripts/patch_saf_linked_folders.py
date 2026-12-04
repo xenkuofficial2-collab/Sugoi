@@ -1,9 +1,8 @@
 #!/usr/bin/env python3
-"""Patch Sugoi's folder importer with an opt-in direct-path mode.
+"""Patch Sugoi's folder importer to use direct local filesystem access only.
 
-Only Android's local external-storage DocumentsProvider is eligible, and only
-when MANAGE_EXTERNAL_STORAGE is already granted. All other SAF providers and
-devices keep the original copy-to-staging behavior.
+Folder import must not duplicate the selected game into app storage. Unsupported
+SAF providers fail rather than silently falling back to a recursive copy.
 """
 from pathlib import Path
 import sys
@@ -92,8 +91,11 @@ new_capacity_target = """    move-object/from16 v37, v4
 
     # wa1.a uses this File only for its copy-space reservation check.
     # Folder import is now direct-access only; never reserve space for a duplicate.
-    invoke-static {}, Landroid/os/Environment;->getExternalStorageDirectory()Ljava/io/File;
-    move-result-object v4
+    # Use a fixed /storage sentinel: some OEMs return /mnt/... from
+    # getExternalStorageDirectory(), which misses wa1.d's /storage guard.
+    new-instance v4, Ljava/io/File;
+    const-string v0, "/storage/"
+    invoke-direct {v4, v0}, Ljava/io/File;-><init>(Ljava/lang/String;)V
 
     move-object/from16 v0, v37
 """
