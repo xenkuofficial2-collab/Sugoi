@@ -278,12 +278,20 @@ helper.write_text(r""".class public final Lcom/zky/zscripter/storage/SafDirectPa
     invoke-virtual {v8}, Ljava/io/File;->isDirectory()Z
     move-result v0
     if-eqz v0, :return_null
+    # Prefer the explicit all-files access grant over File.canRead().
+    # Android builds can report canRead=false for a SAF-selected path even
+    # after the user enabled MANAGE_EXTERNAL_STORAGE. In that case the path
+    # is still the correct native filesystem path and should not fall back
+    # into a multi-gigabyte staging copy.
+    invoke-static {}, Landroid/os/Environment;->isExternalStorageManager()Z
+    move-result v0
+    if-eqz v0, :saf_check_readable_fallback
+    goto :saf_path_access_confirmed
+    :saf_check_readable_fallback
     invoke-virtual {v8}, Ljava/io/File;->canRead()Z
     move-result v0
     if-eqz v0, :return_null
-    # MANAGE_EXTERNAL_STORAGE is already required above. File.canWrite()
-    # can incorrectly report false for SAF-backed folders on some Android
-    # builds even when direct path access is granted; do not force staging.
+    :saf_path_access_confirmed
     # Return the absolute, non-canonical path rooted at /storage. The
     # canonical v8 above was only used to verify containment and readability.
     new-instance v0, Ljava/io/File;
