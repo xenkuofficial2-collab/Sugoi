@@ -90,7 +90,10 @@ old_capacity_target = """    move-object/from16 v37, v4
 """
 new_capacity_target = """    move-object/from16 v37, v4
 
-    move-object v4, v12
+    # wa1.a uses this File only for its copy-space reservation check.
+    # Folder import is now direct-access only; never reserve space for a duplicate.
+    invoke-static {}, Landroid/os/Environment;->getExternalStorageDirectory()Ljava/io/File;
+    move-result-object v4
 
     move-object/from16 v0, v37
 """
@@ -105,18 +108,16 @@ old_copy = """    :try_start_19
     move-result-object v0
 """
 new_copy = """    :try_start_19
+    # Direct-folder-only mode: a failed resolver must NOT fall back to a
+    # recursive SAF copy. Report failure through the existing Boolean result path.
     invoke-static {v1, v2}, Lcom/zky/zscripter/storage/SafDirectPath;->resolve(Landroid/content/Context;Landroid/net/Uri;)Ljava/io/File;
     move-result-object v37
-    if-eqz v37, :saf_copy_from_tree
+    const/4 v0, 0x0
+    if-eqz v37, :saf_direct_import_result
     const/4 v0, 0x1
+    :saf_direct_import_result
     invoke-static {v0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
     move-result-object v0
-    goto :saf_copy_complete
-    :saf_copy_from_tree
-    invoke-virtual/range {v0 .. v9}, Ls73;->H(Landroid/content/Context;Landroid/net/Uri;Ljava/io/File;Ljava/lang/String;IJLe32;Lll0;)Ljava/lang/Object;
-
-    move-result-object v0
-    :saf_copy_complete
 """
 if source.count(old_copy) != 1:
     raise SystemExit(f"Expected exactly one SAF copy call site; found {source.count(old_copy)}")
@@ -194,12 +195,10 @@ helper.write_text(r""".class public final Lcom/zky/zscripter/storage/SafDirectPa
     :try_start_0
     sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
     const/16 v1, 0x1e
-    if-lt v0, v1, :return_null
 
-    # Do not trust the special-access status API as the sole gate here.
-    # Some Android builds report it inconsistently after the user grants access.
-    # The canonical-path containment and actual filesystem checks below remain
-    # mandatory, so a path is returned only when this process can really use it.
+    # Android 10 and older have no MANAGE_EXTERNAL_STORAGE API. They may still
+    # access a SAF-selected local folder through legacy filesystem permissions,
+    # so allow them to reach the canRead() check instead of rejecting them here.
 
     invoke-virtual {p1}, Landroid/net/Uri;->getAuthority()Ljava/lang/String;
     move-result-object v0
@@ -283,6 +282,9 @@ helper.write_text(r""".class public final Lcom/zky/zscripter/storage/SafDirectPa
     # after the user enabled MANAGE_EXTERNAL_STORAGE. In that case the path
     # is still the correct native filesystem path and should not fall back
     # into a multi-gigabyte staging copy.
+    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
+    const/16 v1, 0x1e
+    if-lt v0, v1, :saf_check_readable_fallback
     invoke-static {}, Landroid/os/Environment;->isExternalStorageManager()Z
     move-result v0
     if-eqz v0, :saf_check_readable_fallback
@@ -319,6 +321,6 @@ helper.write_text(r""".class public final Lcom/zky/zscripter/storage/SafDirectPa
 .end method
 """, encoding="utf-8")
 
-print("Patched manifest and folder importer: local SAF folder direct-path mode is opt-in; all other sources retain the original staging copy.")
+print("Patched folder importer for direct-filesystem-only access: no game-folder copy fallback and no duplicate-space reservation.")
 
 # Keep the diagnostic patch in the workflow-triggered source set.
