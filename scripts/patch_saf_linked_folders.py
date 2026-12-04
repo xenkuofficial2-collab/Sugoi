@@ -238,6 +238,11 @@ helper.write_text(r""".class public final Lcom/zky/zscripter/storage/SafDirectPa
     invoke-direct {v7, v8, v4}, Ljava/io/File;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     :base_ready
+    # Keep the user-visible /storage/... path for File APIs and native engines.
+    # Validate using canonical paths below, but don't return the canonical path:
+    # Android may resolve emulated storage symlinks to /mnt/user/... which
+    # breaks the /storage direct-path and cleanup checks in the importer.
+    move-object v6, v7
     invoke-virtual {v7}, Ljava/io/File;->getCanonicalFile()Ljava/io/File;
     move-result-object v7
     new-instance v8, Ljava/io/File;
@@ -278,7 +283,12 @@ helper.write_text(r""".class public final Lcom/zky/zscripter/storage/SafDirectPa
     # MANAGE_EXTERNAL_STORAGE is already required above. File.canWrite()
     # can incorrectly report false for SAF-backed folders on some Android
     # builds even when direct path access is granted; do not force staging.
-    move-object v0, v8
+    # Return the absolute, non-canonical path rooted at /storage. The
+    # canonical v8 above was only used to verify containment and readability.
+    new-instance v0, Ljava/io/File;
+    invoke-direct {v0, v6, v5}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
+    invoke-virtual {v0}, Ljava/io/File;->getAbsoluteFile()Ljava/io/File;
+    move-result-object v0
     :try_end_0
     .catch Ljava/lang/Throwable; {:try_start_0 .. :try_end_0} :catch_all
     return-object v0
