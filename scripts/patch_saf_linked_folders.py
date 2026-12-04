@@ -303,11 +303,17 @@ helper.write_text(r""".class public final Lcom/zky/zscripter/storage/SafDirectPa
     return-object v0
 
     :return_null
+    const-string v0, "SugoiSafPath"
+    const-string v1, "Direct SAF path unavailable; importer would otherwise fall back to copying"
+    invoke-static {v0, v1}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
     const/4 v0, 0x0
     return-object v0
 
     :catch_all
     move-exception v0
+    const-string v1, "SugoiSafPath"
+    const-string v2, "Direct SAF path resolution threw an exception"
+    invoke-static {v1, v2, v0}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
     const/4 v0, 0x0
     return-object v0
 .end method
