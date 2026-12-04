@@ -90,26 +90,25 @@ jobs:
           set -euo pipefail
           python3 scripts/patch_saf_linked_folders.py patchwork/apktool
 
-      - name: Rebuild patched APK
+      - name: Verify patched sources and rebuild APK
         shell: bash
         run: |
           set -euo pipefail
+          # Verify the actual decoded files that will be assembled. Re-decoding
+          # the entire 100+ MB rebuilt APK here was unstable and added no coverage.
+          grep -q "android.permission.MANAGE_EXTERNAL_STORAGE" patchwork/apktool/AndroidManifest.xml
+          test -s patchwork/apktool/smali/com/zky/zscripter/storage/SafDirectPath.smali
+          grep -q "SafDirectPath;->resolve" patchwork/apktool/smali/hj1.smali
+          if grep -q "Environment;->isExternalStorageManager" patchwork/apktool/smali/com/zky/zscripter/storage/SafDirectPath.smali; then
+            echo "::error::Resolver still rejects access based only on the special-access status API"
+            exit 1
+          fi
+          grep -q '"/storage/"' patchwork/apktool/smali/com/zky/zscripter/storage/SafDirectPath.smali
+          grep -q "getCanonicalFile" patchwork/apktool/smali/com/zky/zscripter/storage/SafDirectPath.smali
+          grep -q "saf_copy_from_tree" patchwork/apktool/smali/hj1.smali
           java -jar "$RUNNER_TEMP/apktool.jar" b patchwork/apktool -o Sugoi-patched-unsigned.apk
           test -s Sugoi-patched-unsigned.apk
           unzip -t Sugoi-patched-unsigned.apk
-          java -jar "$RUNNER_TEMP/apktool.jar" d -f Sugoi-patched-unsigned.apk -o patchwork/verify
-          grep -q "android.permission.MANAGE_EXTERNAL_STORAGE" patchwork/verify/AndroidManifest.xml
-          test -s patchwork/verify/smali/com/zky/zscripter/storage/SafDirectPath.smali
-          grep -q "SafDirectPath;->resolve" patchwork/verify/smali/hj1.smali
-          # Ensure the shipped resolver does not reject a valid SAF folder solely
-          # because Android reports the all-files special-access flag inconsistently.
-          if grep -q "Environment;->isExternalStorageManager" patchwork/verify/smali/com/zky/zscripter/storage/SafDirectPath.smali; then
-            echo "::error::Direct-path resolver still has the all-files status gate"
-            exit 1
-          fi
-          grep -q '"/storage/"' patchwork/verify/smali/com/zky/zscripter/storage/SafDirectPath.smali
-          grep -q "getCanonicalFile" patchwork/verify/smali/com/zky/zscripter/storage/SafDirectPath.smali
-
       - name: Normalize Android-required uncompressed entries
         shell: bash
         run: |
