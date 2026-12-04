@@ -275,10 +275,9 @@ helper.write_text(r""".class public final Lcom/zky/zscripter/storage/SafDirectPa
     invoke-virtual {v8}, Ljava/io/File;->canRead()Z
     move-result v0
     if-eqz v0, :return_null
-    invoke-virtual {v8}, Ljava/io/File;->canWrite()Z
-    move-result v0
-    if-eqz v0, :return_null
-
+    # MANAGE_EXTERNAL_STORAGE is already required above. File.canWrite()
+    # can incorrectly report false for SAF-backed folders on some Android
+    # builds even when direct path access is granted; do not force staging.
     move-object v0, v8
     :try_end_0
     .catch Ljava/lang/Throwable; {:try_start_0 .. :try_end_0} :catch_all
