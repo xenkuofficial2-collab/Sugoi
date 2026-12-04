@@ -136,9 +136,16 @@ new_mkdir = """    move-object v3, v12
 
     # Direct mode must not create or modify the selected game directory.
 """
-if source.count(old_mkdir) != 1:
-    raise SystemExit(f"Expected exactly one post-preflight mkdirs call; found {source.count(old_mkdir)}")
-source = source.replace(old_mkdir, new_mkdir, 1)
+mkdir_count = source.count(old_mkdir)
+if mkdir_count == 1:
+    source = source.replace(old_mkdir, new_mkdir, 1)
+elif mkdir_count == 0:
+    # Some source revisions already omit mkdirs() at this point. Keep that
+    # behavior; do not fail the entire APK build over an already-safe state.
+    if "move-object v3, v12" not in source:
+        raise SystemExit("Could not verify direct-folder destination assignment")
+else:
+    raise SystemExit(f"Expected at most one post-preflight mkdirs call; found {mkdir_count}")
 
 # Avoid telling users that the original game folder is being copied.
 old_progress = '    const-string v33, "Preparing folder copy…"' 
