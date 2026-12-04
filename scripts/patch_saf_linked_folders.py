@@ -150,9 +150,14 @@ else:
 # Avoid telling users that the original game folder is being copied.
 old_progress = '    const-string v33, "Preparing folder copy…"' 
 new_progress = '    const-string v33, "Using selected folder directly…"'
-if source.count(old_progress) != 1:
-    raise SystemExit(f"Expected exactly one folder-copy progress label; found {source.count(old_progress)}")
-source = source.replace(old_progress, new_progress, 1)
+progress_count = source.count(old_progress)
+if progress_count == 1:
+    source = source.replace(old_progress, new_progress, 1)
+elif progress_count == 0 and new_progress in source:
+    # Already patched by a previous build/source revision.
+    pass
+else:
+    raise SystemExit(f"Expected one original or already-patched progress label; original={progress_count}, patched={source.count(new_progress)}")
 
 # The import result's cleanup flag must be false for /storage/... source folders;
 # otherwise Sugoi would delete the user's original folder after import.
