@@ -196,9 +196,10 @@ helper.write_text(r""".class public final Lcom/zky/zscripter/storage/SafDirectPa
     const/16 v1, 0x1e
     if-lt v0, v1, :return_null
 
-    invoke-static {}, Landroid/os/Environment;->isExternalStorageManager()Z
-    move-result v0
-    if-eqz v0, :return_null
+    # Do not trust the special-access status API as the sole gate here.
+    # Some Android builds report it inconsistently after the user grants access.
+    # The canonical-path containment and actual filesystem checks below remain
+    # mandatory, so a path is returned only when this process can really use it.
 
     invoke-virtual {p1}, Landroid/net/Uri;->getAuthority()Ljava/lang/String;
     move-result-object v0
