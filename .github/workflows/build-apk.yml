@@ -77,10 +77,10 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          APKTOOL_RELEASE="$(curl -fsSL https://api.github.com/repos/iBotPeaches/Apktool/releases/latest)"
-          APKTOOL_URL="$(printf '%s' "$APKTOOL_RELEASE" | jq -r '.assets[] | select(.name | test("^apktool.*\\.jar$")) | .browser_download_url' | head -n 1)"
-          test -n "$APKTOOL_URL" || { echo "::error::No Apktool JAR found"; exit 1; }
-          curl -fsSL "$APKTOOL_URL" -o "$RUNNER_TEMP/apktool.jar"
+          # Pin known-good Apktool 3.0.3; avoid unauthenticated GitHub API rate limits.
+          APKTOOL_URL="https://github.com/iBotPeaches/Apktool/releases/download/v3.0.3/apktool_3.0.3.jar"
+          curl --retry 4 --retry-all-errors -fsSL "$APKTOOL_URL" -o "$RUNNER_TEMP/apktool.jar"
+          test -s "$RUNNER_TEMP/apktool.jar"
           mkdir -p patchwork
           java -jar "$RUNNER_TEMP/apktool.jar" d -f Sugoi-unsigned.apk -o patchwork/apktool
 
@@ -196,10 +196,10 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p inspection
-          APKTOOL_RELEASE="$(curl -fsSL https://api.github.com/repos/iBotPeaches/Apktool/releases/latest)"
-          APKTOOL_URL="$(printf '%s' "$APKTOOL_RELEASE" | jq -r '.assets[] | select(.name | test("^apktool.*\\.jar$")) | .browser_download_url' | head -n 1)"
-          test -n "$APKTOOL_URL" || { echo "No Apktool JAR found in latest release"; exit 1; }
-          curl -fsSL "$APKTOOL_URL" -o "$RUNNER_TEMP/apktool.jar"
+          # Pin known-good Apktool 3.0.3; avoid unauthenticated GitHub API rate limits.
+          APKTOOL_URL="https://github.com/iBotPeaches/Apktool/releases/download/v3.0.3/apktool_3.0.3.jar"
+          curl --retry 4 --retry-all-errors -fsSL "$APKTOOL_URL" -o "$RUNNER_TEMP/apktool.jar"
+          test -s "$RUNNER_TEMP/apktool.jar"
           java -jar "$RUNNER_TEMP/apktool.jar" d -f Sugoi-debug-signed.apk -o inspection/apktool
           JADX_RELEASE="$(curl -fsSL https://api.github.com/repos/skylot/jadx/releases/latest)"
           JADX_URL="$(printf '%s' "$JADX_RELEASE" | jq -r '.assets[] | select(.name | test("^jadx-[0-9].*\\.zip$")) | .browser_download_url' | head -n 1)"
