@@ -103,15 +103,16 @@ if source.count(old_capacity_target) != 1:
     raise SystemExit(f"Expected exactly one capacity-check destination argument; found {source.count(old_capacity_target)}")
 source = source.replace(old_capacity_target, new_capacity_target, 1)
 
-# A direct path is already the game folder. Skip recursive SAF->File copying.
+# A direct path is already the game folder. Never invoke the recursive
+# SAF->File copier from this folder-import coroutine. The Boolean result keeps
+# the existing downstream success/cleanup handling, but only after resolution.
 old_copy = """    :try_start_19
     invoke-virtual/range {v0 .. v9}, Ls73;->H(Landroid/content/Context;Landroid/net/Uri;Ljava/io/File;Ljava/lang/String;IJLe32;Lll0;)Ljava/lang/Object;
 
     move-result-object v0
 """
 new_copy = """    :try_start_19
-    # Direct-folder-only mode: a failed resolver must NOT fall back to a
-    # recursive SAF copy. Report failure through the existing Boolean result path.
+    # Direct-folder-only mode: there is deliberately no copy call here.
     invoke-static {v1, v2}, Lcom/zky/zscripter/storage/SafDirectPath;->resolve(Landroid/content/Context;Landroid/net/Uri;)Ljava/io/File;
     move-result-object v37
     const/4 v0, 0x0
@@ -124,6 +125,27 @@ new_copy = """    :try_start_19
 if source.count(old_copy) != 1:
     raise SystemExit(f"Expected exactly one SAF copy call site; found {source.count(old_copy)}")
 source = source.replace(old_copy, new_copy, 1)
+
+# The folder is already present. Do not call mkdirs() on the user's original
+# game directory; it is not a staging destination and must remain untouched.
+old_mkdir = """    move-object v3, v12
+
+    invoke-virtual {v3}, Ljava/io/File;->mkdirs()Z
+"""
+new_mkdir = """    move-object v3, v12
+
+    # Direct mode must not create or modify the selected game directory.
+"""
+if source.count(old_mkdir) != 1:
+    raise SystemExit(f"Expected exactly one post-preflight mkdirs call; found {source.count(old_mkdir)}")
+source = source.replace(old_mkdir, new_mkdir, 1)
+
+# Avoid telling users that the original game folder is being copied.
+old_progress = '    const-string v33, "Preparing folder copy…"' 
+new_progress = '    const-string v33, "Using selected folder directly…"'
+if source.count(old_progress) != 1:
+    raise SystemExit(f"Expected exactly one folder-copy progress label; found {source.count(old_progress)}")
+source = source.replace(old_progress, new_progress, 1)
 
 # The import result's cleanup flag must be false for /storage/... source folders;
 # otherwise Sugoi would delete the user's original folder after import.
