@@ -101,6 +101,14 @@ jobs:
           grep -q "android.permission.MANAGE_EXTERNAL_STORAGE" patchwork/verify/AndroidManifest.xml
           test -s patchwork/verify/smali/com/zky/zscripter/storage/SafDirectPath.smali
           grep -q "SafDirectPath;->resolve" patchwork/verify/smali/hj1.smali
+          # Ensure the shipped resolver does not reject a valid SAF folder solely
+          # because Android reports the all-files special-access flag inconsistently.
+          if grep -q "Environment;->isExternalStorageManager" patchwork/verify/smali/com/zky/zscripter/storage/SafDirectPath.smali; then
+            echo "::error::Direct-path resolver still has the all-files status gate"
+            exit 1
+          fi
+          grep -q '"/storage/"' patchwork/verify/smali/com/zky/zscripter/storage/SafDirectPath.smali
+          grep -q "getCanonicalFile" patchwork/verify/smali/com/zky/zscripter/storage/SafDirectPath.smali
 
       - name: Normalize Android-required uncompressed entries
         shell: bash
