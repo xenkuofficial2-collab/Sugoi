@@ -320,3 +320,5 @@ helper.write_text(r""".class public final Lcom/zky/zscripter/storage/SafDirectPa
 """, encoding="utf-8")
 
 print("Patched manifest and folder importer: local SAF folder direct-path mode is opt-in; all other sources retain the original staging copy.")
+
+# Keep the diagnostic patch in the workflow-triggered source set.
