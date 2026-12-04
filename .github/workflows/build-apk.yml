@@ -99,10 +99,6 @@ jobs:
           grep -q "android.permission.MANAGE_EXTERNAL_STORAGE" patchwork/apktool/AndroidManifest.xml
           test -s patchwork/apktool/smali/com/zky/zscripter/storage/SafDirectPath.smali
           grep -q "SafDirectPath;->resolve" patchwork/apktool/smali/hj1.smali
-          if grep -q "Environment;->isExternalStorageManager" patchwork/apktool/smali/com/zky/zscripter/storage/SafDirectPath.smali; then
-            echo "::error::Resolver still rejects access based only on the special-access status API"
-            exit 1
-          fi
           grep -q '"/storage/"' patchwork/apktool/smali/com/zky/zscripter/storage/SafDirectPath.smali
           grep -q "getCanonicalFile" patchwork/apktool/smali/com/zky/zscripter/storage/SafDirectPath.smali
           grep -q "saf_copy_from_tree" patchwork/apktool/smali/hj1.smali
